@@ -5,6 +5,11 @@
 "card": "Garchomp Spirit Link (Non-Holo) XY Promos XY169",
 "until": "2027-01-23"
 },
+"019c975b-48df-7359-bc81-72be8391ef00": {
+"auto": true,
+"card": "Blastoise (Holo) Platinum 2/127",
+"until": "2027-01-06"
+},
 "019c975b-48e7-71d6-a885-cc2eaa21041f": {
 "card": "Blastoise (Holo) Plasma Blast 16/101",
 "until": "2027-01-23"
@@ -12,6 +17,11 @@
 "019c975b-4a21-7949-8089-ff83cbd64f57": {
 "card": "Bulbasaur (Reverse Holo) Dark Explorers 1/108",
 "until": "2027-01-23"
+},
+"019c975d-5f6b-7b0b-bad8-4fa52ab6bf04": {
+"auto": true,
+"card": "Charizard (Reverse Holo) EX Power Keepers 6/108",
+"until": "2027-01-06"
 },
 "019c975d-60b9-7eb6-a791-de37c9c530ec": {
 "card": "Clefairy (Reverse Holo) Call of Legends 54/95",
@@ -34,7 +44,12 @@
 "019c9763-c02f-79d3-984e-d433bb7b599d": {
 "auto": true,
 "card": "Espeon (Delta Species) (Reverse Holo) EX Delta Species 4/113",
-"until": "2026-12-02"
+"until": "2027-01-06"
+},
+"019c9765-d95b-7ece-9c81-a93d4874ff1c": {
+"auto": true,
+"card": "Flygon ex (Holo) EX Power Keepers 94/108",
+"until": "2027-01-06"
 },
 "019c9768-6e07-7500-bd2f-2816ff8a6a67": {
 "card": "Growlithe (11) (Reverse Holo) Next Destinies 11/99",
@@ -45,6 +60,11 @@
 "card": "Hitmonchan (Reverse Holo) Aquapolis 081/147",
 "until": "2026-12-02"
 },
+"019c9768-6fac-7251-ba57-caeea7741160": {
+"auto": true,
+"card": "Ho-Oh ex (Holo) EX Unseen Forces 104/115",
+"until": "2027-01-06"
+},
 "019c976e-bc8a-7ed7-bfd0-c441008bb8e2": {
 "auto": true,
 "card": "Lugia (Holo) Aquapolis 149/147",
@@ -54,6 +74,21 @@
 "card": "Oshawott (Reverse Holo) Boundaries Crossed 39/149",
 "until": "2027-01-23"
 },
+"019c9776-f809-7a13-bb96-519f216382f2": {
+"auto": true,
+"card": "Raichu (25) (Reverse Holo) Expedition 025/165",
+"until": "2027-01-06"
+},
+"019c9779-0ff5-7cbe-a99a-f2b8048bd038": {
+"auto": true,
+"card": "Rayquaza (Reverse Holo) Legends Awakened 14/146",
+"until": "2027-01-06"
+},
+"019c9779-1007-7505-94d6-7533e0cdc1f5": {
+"auto": true,
+"card": "Rayquaza (Delta Species) (Reverse Holo) EX Delta Species 13/113",
+"until": "2027-01-06"
+},
 "019c9779-10f0-7f04-8b36-dfc1bebf4595": {
 "card": "Reshiram - BW23 (Holo) Black and White Promos BW23",
 "until": "2027-01-23"
@@ -62,24 +97,84 @@
 "card": "Reshiram EX (Holo) Next Destinies 22/99",
 "until": "2027-01-23"
 },
+"019c9779-11b3-74cd-a2fa-4acbf6eb0e4f": {
+"auto": true,
+"card": "Rocket's Moltres (1st Edition Holo) Gym Heroes 012/132",
+"until": "2027-01-06"
+},
+"019c9779-12a4-7540-8fee-9be2eb17dbd0": {
+"auto": true,
+"card": "Sabrina's Gengar (Unlimited Holo) Gym Heroes 014/132",
+"until": "2027-01-06"
+},
+"019c977b-1e60-7e07-9264-96fa2c879ab5": {
+"auto": true,
+"card": "Salamence ex (Delta Species) (Holo) EX Dragon Frontiers 98/101",
+"until": "2027-01-06"
+},
 "019c977f-817d-799a-83c6-726874f1b197": {
 "auto": true,
 "card": "Suicune (Reverse Holo) Aquapolis 037/147",
 "until": "2026-12-02"
+},
+"019c9781-a187-7400-9f1d-b8d4a8827f29": {
+"auto": true,
+"card": "Typhlosion (Reverse Holo) EX Unseen Forces 17/115",
+"until": "2027-01-06"
 },
 "019c9785-bd62-749d-a548-e429622a12ec": {
 "auto": true,
 "card": "Zapdos (Reverse Holo) Aquapolis 044/147",
 "until": "2026-12-02"
 },
+"019c978d-e4ef-7b8b-951d-0d2dcd475424": {
+"auto": true,
+"card": "Ampharos ex (Holo) EX Dragon 89/97",
+"until": "2027-01-06"
+},
+"019c978e-243e-7552-8db4-9eb47f0e1d4d": {
+"auto": true,
+"card": "Blastoise (Holo) POP Series 3 001/017",
+"until": "2027-01-06"
+},
+"019c978e-2470-78ca-8af1-ad9c5d92e51a": {
+"auto": true,
+"card": "Blaziken ex (Holo) EX Team Magma vs Team Aqua 89/95",
+"until": "2027-01-06"
+},
+"019c9790-64c1-7b48-9a3d-f27e9891c8fc": {
+"auto": true,
+"card": "Gengar (Holo) EX Legend Maker 5/92",
+"until": "2027-01-06"
+},
+"019c9790-c49e-72ce-850c-a14533b11be9": {
+"auto": true,
+"card": "Groudon ex (Holo) EX Crystal Guardians 93/100",
+"until": "2027-01-06"
+},
 "019c9791-e474-7799-978b-052dce264e4b": {
 "card": "Larvitar (51) (Reverse Holo) Unleashed 51/95",
 "until": "2027-01-23"
+},
+"019c9792-c103-7ce4-9e94-404112fc68d4": {
+"auto": true,
+"card": "Mew (Reverse Holo) EX Legend Maker 10/92",
+"until": "2027-01-06"
+},
+"019c979b-2258-7dea-aa1c-04dcaaf93c6f": {
+"auto": true,
+"card": "Tyranitar ex (Non-Holo) (Non-Holo) POP Series 1 017/017",
+"until": "2027-01-06"
 },
 "019c97a1-f231-72ed-898c-77b45f53d069": {
 "auto": true,
 "card": "Gyarados (1st Edition Holo) Base Set (Shadowless) 006/102",
 "until": "2026-12-02"
+},
+"019fbe7e-cecd-7094-97de-27f32804a565": {
+"auto": true,
+"card": "Kingdra (Non-Holo) EX Team Rocket Returns 12/109",
+"until": "2027-01-06"
 }
 },
 "dismissed": [],
@@ -1220,80 +1315,80 @@
 },
 "sets": {
 "pokemon--aquapolis": {
-"found": 0,
+"found": 5,
 "name": "Aquapolis",
 "records": 339,
-"scanned": "2026-11-30",
-"sleepers": 0
+"scanned": "2026-12-07",
+"sleepers": 1
 },
 "pokemon--arceus": {
 "found": 0,
 "name": "Arceus",
 "records": 216,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--base-set": {
 "found": 0,
 "name": "Base Set",
 "records": 110,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--base-set-2": {
 "found": 0,
 "name": "Base Set 2",
 "records": 138,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--base-set-shadowless": {
-"found": 0,
+"found": 3,
 "name": "Base Set (Shadowless)",
 "records": 213,
-"scanned": "2026-11-30",
-"sleepers": 0
+"scanned": "2026-12-07",
+"sleepers": 3
 },
 "pokemon--best-of-promos": {
-"found": 0,
+"found": 1,
 "name": "Best of Promos",
 "records": 15,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--black-and-white": {
 "found": 0,
 "name": "Black and White",
 "records": 242,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--black-and-white-promos": {
-"found": 0,
+"found": 1,
 "name": "Black and White Promos",
 "records": 149,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--boundaries-crossed": {
 "found": 0,
 "name": "Boundaries Crossed",
 "records": 292,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--burger-king-promos": {
 "found": 0,
 "name": "Burger King Promos",
 "records": 24,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--call-of-legends": {
 "found": 0,
 "name": "Call of Legends",
 "records": 205,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--champions-path": {
@@ -1306,7 +1401,7 @@
 "found": 0,
 "name": "Dark Explorers",
 "records": 213,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--detective-pikachu": {
@@ -1319,7 +1414,7 @@
 "found": 0,
 "name": "Diamond and Pearl",
 "records": 261,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--diamond-and-pearl-promos": {
@@ -1333,7 +1428,7 @@
 "found": 0,
 "name": "Double Crisis",
 "records": 71,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--dragon-majesty": {
@@ -1346,21 +1441,21 @@
 "found": 0,
 "name": "Dragon Vault",
 "records": 24,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--dragons-exalted": {
 "found": 0,
 "name": "Dragons Exalted",
 "records": 243,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--emerging-powers": {
 "found": 0,
 "name": "Emerging Powers",
 "records": 217,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--ex-battle-stadium": {
@@ -1500,7 +1595,7 @@
 "found": 0,
 "name": "Generations",
 "records": 188,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--great-encounters": {
@@ -1528,14 +1623,14 @@
 "found": 0,
 "name": "HeartGold SoulSilver",
 "records": 237,
-"scanned": "2026-11-30",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--hgss-promos": {
 "found": 0,
 "name": "HGSS Promos",
 "records": 38,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--hidden-fates": {
@@ -1754,10 +1849,10 @@
 "scanned": "2026-10-28"
 },
 "pokemon--skyridge": {
-"found": 0,
+"found": 1,
 "name": "Skyridge",
 "records": 335,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 1
 },
 "pokemon--sm-promos": {
@@ -1770,28 +1865,28 @@
 "found": 0,
 "name": "Southern Islands",
 "records": 19,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--stormfront": {
 "found": 0,
 "name": "Stormfront",
 "records": 203,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--supreme-victors": {
 "found": 0,
 "name": "Supreme Victors",
 "records": 297,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--team-rocket": {
 "found": 0,
 "name": "Team Rocket",
 "records": 174,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--triumphant": {
@@ -1819,14 +1914,14 @@
 "found": 0,
 "name": "WoTC Promo",
 "records": 72,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--xy-ancient-origins": {
 "found": 0,
 "name": "XY - Ancient Origins",
 "records": 206,
-"scanned": "2026-11-26",
+"scanned": "2026-12-07",
 "sleepers": 0
 },
 "pokemon--xy-base-set": {
@@ -6784,6 +6879,206 @@
 "price:$20-50"
 ],
 "v": 1
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:kingdra",
+"set:EX Team Rocket Returns",
+"kind:holo",
+"price:under $20"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:blastoise",
+"set:POP Series 3",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:flygon",
+"set:EX Power Keepers",
+"kind:holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:tyranitar",
+"set:POP Series 1",
+"kind:holo",
+"price:$20-50"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:groudon",
+"set:EX Crystal Guardians",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:blastoise",
+"set:Platinum",
+"kind:holo",
+"price:$20-50"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:raichu",
+"set:Expedition",
+"kind:reverse holo",
+"price:$20-50"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:ampharos",
+"set:EX Dragon",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:ho-oh",
+"set:EX Unseen Forces",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:rayquaza",
+"set:EX Delta Species",
+"kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:salamence",
+"set:EX Dragon Frontiers",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:gengar",
+"set:EX Legend Maker",
+"kind:holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:rayquaza",
+"set:Legends Awakened",
+"kind:reverse holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:charizard",
+"set:EX Power Keepers",
+"kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:typhlosion",
+"set:EX Unseen Forces",
+"kind:reverse holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:mew",
+"set:EX Legend Maker",
+"kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:sabrina's gengar",
+"set:Gym Heroes",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:rocket's moltres",
+"set:Gym Heroes",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:espeon",
+"set:EX Delta Species",
+"kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-07",
+"f": [
+"pokemon:blaziken",
+"set:EX Team Magma vs Team Aqua",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
 }
 ]
 }
