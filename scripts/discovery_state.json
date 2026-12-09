@@ -1421,7 +1421,7 @@
 "found": 0,
 "name": "Diamond and Pearl Promos",
 "records": 66,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--double-crisis": {
@@ -1462,63 +1462,63 @@
 "found": 0,
 "name": "EX Battle Stadium",
 "records": 52,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-crystal-guardians": {
-"found": 1,
+"found": 0,
 "name": "EX Crystal Guardians",
 "records": 191,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-delta-species": {
-"found": 2,
+"found": 0,
 "name": "EX Delta Species",
 "records": 225,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-deoxys": {
 "found": 0,
 "name": "EX Deoxys",
 "records": 230,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-dragon": {
-"found": 1,
+"found": 0,
 "name": "EX Dragon",
 "records": 191,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-dragon-frontiers": {
 "found": 1,
 "name": "EX Dragon Frontiers",
 "records": 193,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-emerald": {
-"found": 0,
+"found": 1,
 "name": "EX Emerald",
 "records": 226,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-firered-and-leafgreen": {
 "found": 0,
 "name": "EX FireRed & LeafGreen",
 "records": 252,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-hidden-legends": {
 "found": 0,
 "name": "EX Hidden Legends",
 "records": 199,
-"scanned": "2026-12-02",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--ex-holon-phantoms": {
@@ -1657,7 +1657,7 @@
 "found": 0,
 "name": "Legendary Treasures",
 "records": 220,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
@@ -1713,7 +1713,7 @@
 "found": 0,
 "name": "Next Destinies",
 "records": 207,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--nintendo-promos": {
@@ -1727,21 +1727,21 @@
 "found": 0,
 "name": "Noble Victories",
 "records": 215,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--plasma-blast": {
 "found": 0,
 "name": "Plasma Blast",
 "records": 201,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--plasma-freeze": {
 "found": 0,
 "name": "Plasma Freeze",
 "records": 228,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--plasma-storm": {
@@ -1935,56 +1935,56 @@
 "found": 0,
 "name": "XY - BREAKpoint",
 "records": 252,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-breakthrough": {
 "found": 0,
 "name": "XY - BREAKthrough",
 "records": 365,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-evolutions": {
 "found": 0,
 "name": "XY - Evolutions",
 "records": 259,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-fates-collide": {
 "found": 0,
 "name": "XY - Fates Collide",
 "records": 264,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-flashfire": {
 "found": 0,
 "name": "XY - Flashfire",
 "records": 238,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-furious-fists": {
 "found": 0,
 "name": "XY - Furious Fists",
 "records": 255,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-phantom-forces": {
 "found": 0,
 "name": "XY - Phantom Forces",
 "records": 259,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-primal-clash": {
 "found": 0,
 "name": "XY - Primal Clash",
 "records": 328,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-promos": {
@@ -1998,7 +1998,7 @@
 "found": 0,
 "name": "XY - Roaring Skies",
 "records": 231,
-"scanned": "2026-11-30",
+"scanned": "2026-12-08",
 "sleepers": 0
 },
 "pokemon--xy-steam-siege": {
