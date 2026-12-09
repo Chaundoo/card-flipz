@@ -68,49 +68,49 @@
 },
 "101520|holofoil": {
 "card": "M Rayquaza EX (Secret Rare (Shiny)) — Ancient Origins 98/98",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-12",
+"date": "2026-11-30",
 "est": false,
-"price": 242.55,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"price": 241.65,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-27",
+"date": "2026-11-29",
 "est": false,
-"price": 678.97,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 687.44,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-25",
+"date": "2026-11-27",
 "est": false,
 "price": 400.0,
 "src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-11-15",
+"date": "2026-11-17",
 "est": false,
 "price": 1400.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $350.00)"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sales: $500.00, $350.00)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-7,
+6,
 240.0,
 250.0
 ],
 "hp": [
 5,
-322.99,
-349.99
+293.3,
+329.99
 ],
 "lp": [
-5,
-601.42,
+4,
+675.99,
 700.0
 ],
 "mp": [
@@ -119,69 +119,134 @@
 500.0
 ],
 "nm": [
-4,
+5,
 350.0,
 1499.99
 ]
 },
-"last": "2026-11-27",
-"n": 26
+"last": "2026-11-30",
+"n": 25
 },
 "why": [
 "top flip"
 ]
 },
-"106520|1st edition holofoil": {
-"card": "Dragonite (4) (1st Edition Holo) — Fossil 04/62",
-"checked": "2026-11-12",
+"106519|1st edition holofoil": {
+"card": "Ditto (3) (1st Edition Holo) — Fossil 03/62",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-29",
 "est": false,
-"price": 150.27,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
-},
-"lp": {
-"date": "2026-10-25",
-"est": false,
-"price": 306.4,
+"price": 43.81,
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
-"mp": {
-"date": "2026-11-07",
+"lp": {
+"date": "2026-12-04",
 "est": false,
-"price": 248.5,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 99.99,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $33.75)"
+},
+"mp": {
+"date": "2026-11-25",
+"est": false,
+"price": 81.42,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-15",
+"date": "2026-11-15",
+"est": false,
+"price": 172.47,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+4,
+40.09,
+47.55
+],
+"hp": [
+4,
+46.6,
+50.0
+],
+"lp": [
+6,
+33.75,
+100.28
+],
+"mp": [
+8,
+72.96,
+87.74
+],
+"nm": [
+4,
+119.0,
+224.99
+]
+},
+"last": "2026-12-04",
+"n": 26
+},
+"why": [
+"sleeper"
+]
+},
+"106520|1st edition holofoil": {
+"card": "Dragonite (4) (1st Edition Holo) — Fossil 04/62",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-10-30",
+"est": false,
+"price": 151.26,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-12-03",
+"est": false,
+"price": 292.0,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-26",
+"est": false,
+"price": 256.25,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-10-17",
 "est": false,
 "price": 790.0,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-12",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-7,
+5,
 79.99,
 161.97
 ],
 "hp": [
-2,
+9,
 212.16,
-244.37
+250.15
 ],
 "lp": [
-4,
-290.85,
+7,
+275.0,
 479.99
 ],
 "mp": [
-5,
-223.04,
-389.98
+4,
+244.99,
+277.79
 ],
 "nm": [
 3,
@@ -189,11 +254,11 @@
 963.69
 ]
 },
-"last": "2026-11-07",
-"n": 21
+"last": "2026-12-03",
+"n": 28
 },
 "why": [
-"older card sales"
+"top flip"
 ]
 },
 "106521|1st edition holofoil": {
@@ -458,64 +523,53 @@
 },
 "106997|unlimited holofoil": {
 "card": "Blastoise (Unlimited Holo) — Base Set (Shadowless) 002/102",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-14",
 "est": false,
-"price": 180.49,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 178.99,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-08-31",
+"date": "2026-11-28",
 "est": false,
-"price": 549.49,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 500.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
 "date": "2026-10-12",
 "est": false,
-"price": 323.98,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $802.90)"
-},
-"nm": {
-"date": "2026-08-23",
-"est": false,
-"price": 972.12,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 333.47,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-5,
+4,
 159.99,
-205.0
+195.0
 ],
 "hp": [
-2,
-225.66,
-259.87
+3,
+259.87,
+269.99
 ],
 "lp": [
-2,
-499.0,
-599.98
+1,
+500.0,
+500.0
 ],
 "mp": [
-4,
+2,
 316.94,
-802.9
-],
-"nm": [
-1,
-972.12,
-972.12
+350.0
 ]
 },
-"last": "2026-10-14",
-"n": 14
+"last": "2026-11-28",
+"n": 10
 },
 "why": [
 "older card sales"
@@ -533,7 +587,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -542,12 +596,131 @@
 "sleeper"
 ]
 },
+"107000|1st edition holofoil": {
+"card": "Gyarados (1st Edition Holo) — Base Set (Shadowless) 006/102",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-10-20",
+"est": false,
+"price": 200.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+200.0,
+200.0
+]
+},
+"last": "2026-10-20",
+"n": 1
+},
+"why": [
+"Flip Finder"
+]
+},
+"107001|1st edition holofoil": {
+"card": "Clefairy (1st Edition Holo) — Base Set (Shadowless) 005/102",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-10-06",
+"est": false,
+"price": 239.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+239.99,
+239.99
+]
+},
+"last": "2026-10-06",
+"n": 1
+},
+"why": [
+"Flip Finder"
+]
+},
+"107001|unlimited holofoil": {
+"card": "Clefairy (Unlimited Holo) — Base Set (Shadowless) 005/102",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-30",
+"est": false,
+"price": 20.88,
+"src": "TCGplayer sales: median of 10 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-27",
+"est": false,
+"price": 98.6,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"mp": {
+"date": "2026-12-06",
+"est": false,
+"price": 45.79,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-11-29",
+"est": false,
+"price": 161.48,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+10,
+19.92,
+22.0
+],
+"hp": [
+11,
+26.96,
+34.61
+],
+"lp": [
+1,
+98.6,
+98.6
+],
+"mp": [
+8,
+42.0,
+49.99
+],
+"nm": [
+5,
+129.99,
+180.0
+]
+},
+"last": "2026-12-06",
+"n": 35
+},
+"why": [
+"Flip Finder"
+]
+},
 "107005|1st edition holofoil": {
 "card": "Mewtwo (1st Edition Holo) — Base Set (Shadowless) 010/102",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -578,45 +751,45 @@
 },
 "107010|unlimited holofoil": {
 "card": "Venusaur (Unlimited Holofoil) — Base Set (Shadowless) 015/102",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-24",
+"date": "2026-12-01",
 "est": false,
-"price": 122.44,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 119.89,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-13",
+"date": "2026-09-12",
 "est": false,
 "price": 490.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-30",
+"date": "2026-12-01",
 "est": false,
-"price": 206.85,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 219.99,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-03",
+"date": "2026-10-02",
 "est": false,
 "price": 480.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
-119.89,
+7,
+110.0,
 130.0
 ],
 "hp": [
-9,
+10,
 151.0,
-159.35
+170.0
 ],
 "lp": [
 1,
@@ -624,8 +797,8 @@
 490.0
 ],
 "mp": [
-4,
-179.99,
+3,
+199.99,
 251.46
 ],
 "nm": [
@@ -634,11 +807,11 @@
 480.0
 ]
 },
-"last": "2026-10-30",
-"n": 19
+"last": "2026-12-01",
+"n": 22
 },
 "why": [
-"older card sales"
+"estimate"
 ]
 },
 "107011|1st edition holofoil": {
@@ -749,6 +922,71 @@
 "older card sales"
 ]
 },
+"107018|1st edition": {
+"card": "Arcanine (1st Edition) — Base Set (Shadowless) 023/102",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-01",
+"est": false,
+"price": 41.44,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-12",
+"est": false,
+"price": 109.99,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-09-28",
+"est": false,
+"price": 99.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"nm": {
+"date": "2026-12-03",
+"est": false,
+"price": 125.78,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+3,
+22.0,
+41.44
+],
+"hp": [
+3,
+30.0,
+70.51
+],
+"lp": [
+8,
+105.8,
+119.99
+],
+"mp": [
+1,
+99.99,
+99.99
+],
+"nm": [
+2,
+91.56,
+160.0
+]
+},
+"last": "2026-12-03",
+"n": 17
+},
+"why": [
+"sleeper"
+]
+},
 "107021|1st edition": {
 "card": "Charmeleon (1st Edition) — Base Set (Shadowless) 024/102",
 "checked": "2026-11-05",
@@ -849,25 +1087,25 @@
 },
 "107032|1st edition": {
 "card": "Magikarp (1st Edition) — Base Set (Shadowless) 035/102",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-13",
+"date": "2026-12-06",
 "est": false,
-"price": 57.28,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 60.89,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-28",
+"date": "2026-12-01",
 "est": false,
-"price": 120.0,
-"src": "TCGplayer sales: median of 15 sales in the last 90 days"
+"price": 117.0,
+"src": "TCGplayer sales: median of 17 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-09-29",
+"date": "2026-11-29",
 "est": false,
-"price": 85.85,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 90.91,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-25",
@@ -877,22 +1115,22 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
+4,
 56.79,
-57.78
+65.0
 ],
 "lp": [
-15,
-114.0,
+17,
+99.72,
 149.99
 ],
 "mp": [
-3,
+4,
 83.04,
-95.96
+99.16
 ],
 "nm": [
 2,
@@ -900,11 +1138,11 @@
 199.97
 ]
 },
-"last": "2026-10-28",
-"n": 22
+"last": "2026-12-06",
+"n": 27
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "107039|1st edition": {
@@ -974,7 +1212,7 @@
 },
 "107041|1st edition": {
 "card": "Bulbasaur (1st Edition) — Base Set (Shadowless) 044/102",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-31",
@@ -983,26 +1221,26 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-10-31",
+"date": "2026-12-01",
 "est": false,
 "price": 194.0,
 "src": "TCGplayer sales: median of 17 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-24",
+"date": "2026-10-25",
 "est": false,
-"price": 157.19,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"price": 161.0,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-30",
+"date": "2026-10-31",
 "est": false,
 "price": 290.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -1016,25 +1254,25 @@
 ],
 "lp": [
 17,
-140.0,
-202.99
+150.0,
+250.0
 ],
 "mp": [
-6,
+5,
 102.78,
 179.99
 ],
 "nm": [
-4,
+3,
 283.04,
-298.19
+290.0
 ]
 },
-"last": "2026-10-31",
-"n": 29
+"last": "2026-12-01",
+"n": 27
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "107043|1st edition": {
@@ -1432,19 +1670,19 @@
 },
 "123436|holofoil": {
 "card": "Pikachu EX (Promo · Holo) — XY Promos XY124",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-28",
 "est": false,
 "price": 98.45,
-"src": "TCGplayer sales: median of 29 sales in the last 90 days"
+"src": "TCGplayer sales: median of 22 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-27",
+"date": "2026-12-04",
 "est": false,
-"price": 295.02,
-"src": "TCGplayer sales: median of 24 sales in the last 90 days"
+"price": 282.35,
+"src": "TCGplayer sales: median of 22 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-11-26",
@@ -1453,29 +1691,29 @@
 "src": "TCGplayer sales: median of 30 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-11-23",
+"date": "2026-11-25",
 "est": false,
 "price": 892.27,
 "src": "TCGplayer sales: median of 6 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-29,
-81.09,
+22,
+88.57,
 101.99
 ],
 "hp": [
-13,
-98.49,
+9,
+110.69,
 145.0
 ],
 "lp": [
-24,
+22,
 250.99,
-475.99
+476.0
 ],
 "mp": [
 30,
@@ -1488,8 +1726,8 @@
 1197.67
 ]
 },
-"last": "2026-11-28",
-"n": 102
+"last": "2026-12-04",
+"n": 89
 },
 "why": [
 "top flip"
@@ -1710,44 +1948,39 @@
 },
 "138497|holofoil": {
 "card": "Charizard GX (Secret Rare (Rainbow)) — Burning Shadows 150/147",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-16",
 "est": false,
-"price": 389.0,
-"src": "TCGplayer sales: median of 9 sales in the last 90 days"
+"price": 390.5,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-28",
 "est": false,
-"price": 205.25,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 185.51,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-11-23",
+"date": "2026-12-06",
 "est": false,
 "price": 987.99,
 "src": "TCGplayer sales: median of 7 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
-"hp": [
-1,
-205.0,
-205.0
-],
 "lp": [
-9,
-356.99,
+8,
+358.5,
 399.99
 ],
 "mp": [
-4,
+3,
 185.51,
-294.72
+225.0
 ],
 "nm": [
 7,
@@ -1755,8 +1988,8 @@
 999.95
 ]
 },
-"last": "2026-11-23",
-"n": 21
+"last": "2026-12-06",
+"n": 18
 },
 "why": [
 "top flip"
@@ -1830,10 +2063,10 @@
 },
 "147229|1st edition": {
 "card": "Pikachu (Red Cheeks) (1st Edition) — Base Set (Shadowless) 058/102",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-19",
+"date": "2026-11-21",
 "est": false,
 "price": 129.99,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
@@ -1846,7 +2079,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -1859,7 +2092,7 @@
 369.99
 ]
 },
-"last": "2026-11-19",
+"last": "2026-11-21",
 "n": 5
 },
 "why": [
@@ -2114,41 +2347,29 @@
 },
 "172931|holofoil": {
 "card": "Kyogre - SM129 (Prerelease) [Staff] (Holo) — SM Promos SM129",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-21",
 "est": false,
 "price": 124.64,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"nm": {
-"date": "2026-09-07",
-"est": false,
-"price": 499.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
 124.64,
 124.64
-],
-"nm": [
-1,
-499.0,
-499.0
 ]
 },
 "last": "2026-09-21",
-"n": 2
+"n": 1
 },
 "why": [
-"estimate",
-"top flip"
+"estimate"
 ]
 },
 "174489|holofoil": {
@@ -3283,64 +3504,64 @@
 },
 "45123|1st edition holofoil": {
 "card": "Vaporeon (1st Edition Holofoil · 12) — Jungle 12/64",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-10",
+"date": "2026-11-25",
 "est": false,
-"price": 61.36,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 64.15,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-20",
+"date": "2026-12-03",
 "est": false,
-"price": 148.25,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days (ignored odd sales: $54.97, $54.97, $54.97)"
+"price": 150.0,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days (ignored odd sale: $15.19)"
 },
 "mp": {
-"date": "2026-11-02",
+"date": "2026-11-23",
 "est": false,
-"price": 104.96,
+"price": 109.99,
 "src": "TCGplayer sales: median of 11 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-28",
+"date": "2026-11-28",
 "est": false,
-"price": 300.49,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 300.98,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $42.99)"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-61.36,
-61.36
+7,
+39.99,
+66.3
 ],
 "hp": [
-5,
+11,
 25.97,
-70.0
+76.77
 ],
 "lp": [
-7,
-54.97,
+8,
+15.19,
 165.0
 ],
 "mp": [
 11,
 100.0,
-110.19
+127.97
 ],
 "nm": [
-4,
-200.0,
+6,
+42.99,
 400.0
 ]
 },
-"last": "2026-11-02",
-"n": 28
+"last": "2026-12-03",
+"n": 43
 },
 "why": [
 "older card sales"
@@ -4137,19 +4358,19 @@
 },
 "83451|reverse holofoil": {
 "card": "Absol (Reverse Holo) — EX Legend Maker 15/92",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-28",
 "est": false,
-"price": 13.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 18.09,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-11-03",
+"date": "2026-11-30",
 "est": false,
-"price": 85.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 87.99,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-23",
@@ -4165,11 +4386,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-12.99,
+1,
+18.09,
 18.09
 ],
 "hp": [
@@ -4178,9 +4399,9 @@
 21.45
 ],
 "lp": [
-3,
+4,
 84.7,
-89.99
+90.0
 ],
 "mp": [
 4,
@@ -4193,8 +4414,8 @@
 120.0
 ]
 },
-"last": "2026-11-28",
-"n": 12
+"last": "2026-11-30",
+"n": 11
 },
 "why": [
 "top flip"
@@ -4532,6 +4753,71 @@
 "older card sales"
 ]
 },
+"83549|reverse holofoil": {
+"card": "Ampharos (Delta Species) (Reverse Holo) — EX Dragon Frontiers 1/101",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-23",
+"est": false,
+"price": 23.62,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-10-14",
+"est": false,
+"price": 54.12,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $149.99)"
+},
+"mp": {
+"date": "2026-11-26",
+"est": false,
+"price": 38.83,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-10-11",
+"est": false,
+"price": 148.2,
+"src": "TCGplayer market price before an odd $249.98 sale (only sale in 90 days)"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+8,
+23.18,
+24.95
+],
+"hp": [
+4,
+27.77,
+33.99
+],
+"lp": [
+3,
+53.64,
+149.99
+],
+"mp": [
+4,
+33.87,
+44.99
+],
+"nm": [
+1,
+249.98,
+249.98
+]
+},
+"last": "2026-12-04",
+"n": 20
+},
+"why": [
+"Flip Finder"
+]
+},
 "83576|holofoil": {
 "card": "Arcanine (H2) (Holo) — Aquapolis H02/H32",
 "checked": "2026-11-30",
@@ -4580,56 +4866,56 @@
 },
 "83579|reverse holofoil": {
 "card": "Arcanine (Reverse Holo) — EX Sandstorm 15/100",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"lp": {
-"date": "2026-10-17",
+"dmg": {
+"date": "2026-11-22",
 "est": false,
-"price": 109.47,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-08-25",
-"est": false,
-"price": 79.99,
+"price": 39.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"lp": {
+"date": "2026-12-01",
+"est": false,
+"price": 115.97,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"lp": [
-2,
-102.98,
-115.97
-],
-"mp": [
+"dmg": [
 1,
-79.99,
-79.99
+39.99,
+39.99
+],
+"lp": [
+3,
+102.98,
+125.0
 ]
 },
-"last": "2026-10-17",
-"n": 3
+"last": "2026-12-01",
+"n": 4
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "83582|reverse holofoil": {
 "card": "Arcanine (Reverse Holo) — EX FireRed & LeafGreen 18/112",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-07",
 "est": false,
 "price": 13.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-18",
+"date": "2026-12-06",
 "est": false,
-"price": 77.5,
+"price": 71.66,
 "src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "mp": {
@@ -4640,17 +4926,17 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+3,
 9.99,
 13.19
 ],
 "hp": [
 3,
-22.4,
-34.5
+23.7,
+36.19
 ],
 "lp": [
 6,
@@ -4663,8 +4949,8 @@
 59.99
 ]
 },
-"last": "2026-11-28",
-"n": 14
+"last": "2026-12-06",
+"n": 13
 },
 "why": [
 "top flip"
@@ -4672,48 +4958,37 @@
 },
 "83590|holofoil": {
 "card": "Arcanine ex (Holo) — EX Legend Maker 83/92",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-07",
+"date": "2026-12-01",
 "est": false,
-"price": 130.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 149.99,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-25",
+"date": "2026-11-28",
 "est": false,
 "price": 505.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"nm": {
-"date": "2026-09-07",
-"est": false,
-"price": 482.49,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
+5,
 120.0,
-140.0
+172.0
 ],
 "lp": [
-1,
-505.0,
+3,
+502.71,
 505.0
-],
-"nm": [
-2,
-464.99,
-499.99
 ]
 },
-"last": "2026-10-07",
-"n": 5
+"last": "2026-12-01",
+"n": 8
 },
 "why": [
 "estimate"
@@ -5064,16 +5339,16 @@
 },
 "83768|reverse holofoil": {
 "card": "Beedrill (Reverse Holo) — Legendary Collection 020/110",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-03",
+"date": "2026-10-05",
 "est": true,
 "price": 60.33,
-"src": "Estimated: TCGplayer sales showed $83.37, above a better condition, so capped"
+"src": "Estimated: TCGplayer sales showed $103.99, above a better condition, so capped"
 },
 "lp": {
-"date": "2026-10-04",
+"date": "2026-10-05",
 "est": false,
 "price": 164.13,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
@@ -5092,11 +5367,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-62.75,
+1,
+103.99,
 103.99
 ],
 "hp": [
@@ -5121,7 +5396,7 @@
 ]
 },
 "last": "2026-10-14",
-"n": 7
+"n": 6
 },
 "why": [
 "estimate"
@@ -5129,10 +5404,10 @@
 },
 "83857|holofoil": {
 "card": "Black Kyurem EX (145 Full Art) (Holo) — Boundaries Crossed 145/149",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-21",
+"date": "2026-11-22",
 "est": false,
 "price": 84.0,
 "src": "TCGplayer sales: median of 9 sales in the last 90 days"
@@ -5145,7 +5420,7 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 9,
@@ -5153,9 +5428,9 @@
 85.99
 ],
 "hp": [
-6,
+5,
 126.3,
-135.98
+135.97
 ],
 "lp": [
 1,
@@ -5164,7 +5439,7 @@
 ]
 },
 "last": "2026-11-22",
-"n": 16
+"n": 15
 },
 "why": [
 "top flip"
@@ -5318,13 +5593,13 @@
 },
 "83888|holofoil": {
 "card": "Blastoise (4) (Holo) — Expedition 004/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
 "est": false,
-"price": 165.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 179.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
 "date": "2026-11-25",
@@ -5339,18 +5614,18 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 1109.55,
+"price": 1100.14,
 "src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $96.21)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-150.0,
+1,
+179.99,
 179.99
 ],
 "hp": [
@@ -5375,7 +5650,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 10
+"n": 9
 },
 "why": [
 "estimate"
@@ -5448,45 +5723,34 @@
 },
 "83889|reverse holofoil": {
 "card": "Blastoise (36) (Reverse Holo) — Expedition 036/165",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-23",
+"date": "2026-11-28",
 "est": false,
-"price": 59.63,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
-},
-"lp": {
-"date": "2026-08-31",
-"est": true,
-"price": 165.0,
-"src": "Estimated: TCGplayer sales showed $180.00, above a better condition, so capped"
+"price": 60.0,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-09",
-"est": false,
-"price": 125.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"date": "2026-12-08",
+"est": true,
+"price": 313.69,
+"src": "Estimated: TCGplayer sales showed $382.67, above a better condition, so capped"
 },
 "nm": {
-"date": "2026-11-03",
-"est": false,
-"price": 165.0,
-"src": "TCGplayer market price before an odd $1,649.68 sale (only sale in 90 days)"
+"date": "2026-12-08",
+"est": true,
+"price": 313.69,
+"src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $1,649.68)"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+5,
 56.98,
-60.81
-],
-"lp": [
-1,
-180.0,
-180.0
+60.99
 ],
 "mp": [
 1,
@@ -5499,7 +5763,7 @@
 1649.68
 ]
 },
-"last": "2026-11-23",
+"last": "2026-11-28",
 "n": 7
 },
 "why": [
@@ -5557,7 +5821,7 @@
 },
 "83897|holofoil": {
 "card": "Blastoise (Holo) — Plasma Storm 137/135",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-09",
@@ -5585,7 +5849,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -5862,6 +6126,71 @@
 },
 "why": [
 "older card sales"
+]
+},
+"83906|holofoil": {
+"card": "Blaziken (Holo) — EX Emerald 1/106",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-12-05",
+"est": false,
+"price": 19.64,
+"src": "TCGplayer sales: median of 10 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-22",
+"est": false,
+"price": 46.1,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-27",
+"est": false,
+"price": 29.7,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-11-16",
+"est": false,
+"price": 65.99,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days (ignored odd sale: $628.45)"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+10,
+17.95,
+22.43
+],
+"hp": [
+2,
+15.92,
+24.29
+],
+"lp": [
+4,
+42.05,
+49.99
+],
+"mp": [
+3,
+24.0,
+29.98
+],
+"nm": [
+8,
+57.49,
+628.45
+]
+},
+"last": "2026-12-05",
+"n": 27
+},
+"why": [
+"Flip Finder"
 ]
 },
 "83906|reverse holofoil": {
@@ -6219,19 +6548,19 @@
 },
 "84027|reverse holofoil": {
 "card": "Bulbasaur (95) (Reverse Holo) — Expedition 095/165",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-20",
+"date": "2026-11-26",
 "est": false,
 "price": 150.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-12",
+"date": "2026-09-13",
 "est": false,
 "price": 399.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
 "date": "2026-10-25",
@@ -6247,20 +6576,20 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-150.0,
+2,
+149.99,
 150.0
 ],
 "hp": [
-3,
-139.99,
+2,
+142.72,
 180.0
 ],
 "lp": [
-2,
+1,
 399.99,
 399.99
 ],
@@ -6275,22 +6604,22 @@
 600.0
 ]
 },
-"last": "2026-10-25",
-"n": 8
+"last": "2026-11-26",
+"n": 7
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "84028|reverse holofoil": {
 "card": "Bulbasaur (Reverse Holo) — EX Team Magma vs Team Aqua 39/95",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-25",
+"date": "2026-12-06",
 "est": false,
-"price": 44.02,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 52.99,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-20",
@@ -6299,10 +6628,10 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-03",
+"date": "2026-10-04",
 "est": false,
-"price": 109.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 69.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
 "date": "2026-10-31",
@@ -6312,12 +6641,17 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
+3,
 44.02,
-44.02
+55.0
+],
+"hp": [
+1,
+69.99,
+69.99
 ],
 "lp": [
 2,
@@ -6325,9 +6659,9 @@
 290.0
 ],
 "mp": [
-2,
+1,
 69.0,
-150.0
+69.0
 ],
 "nm": [
 2,
@@ -6335,8 +6669,8 @@
 350.98
 ]
 },
-"last": "2026-10-31",
-"n": 7
+"last": "2026-12-06",
+"n": 9
 },
 "why": [
 "older card sales"
@@ -6665,7 +6999,7 @@
 },
 "84183|holofoil": {
 "card": "Charizard (6) (Holo) — Expedition 006/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-14",
@@ -6674,9 +7008,9 @@
 "src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 846.7,
+"price": 850.46,
 "src": "Estimated from the other conditions' TCGplayer sales (the only LP sale was odd: $110.00)"
 },
 "mp": {
@@ -6687,7 +7021,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 6,
@@ -6719,7 +7053,7 @@
 },
 "84184|reverse holofoil": {
 "card": "Charizard (39) (Reverse Holo) — Expedition 039/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-22",
@@ -6729,7 +7063,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -6746,7 +7080,7 @@
 },
 "84185|reverse holofoil": {
 "card": "Charizard (40) (Reverse Holo) — Expedition 040/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
 "date": "2026-10-17",
@@ -6756,7 +7090,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "mp": [
 1,
@@ -6768,7 +7102,7 @@
 "n": 1
 },
 "why": [
-"older card sales"
+"top flip"
 ]
 },
 "84186|reverse holofoil": {
@@ -6783,16 +7117,10 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
-"c": {
-"dmg": [
-1,
-2999.99,
-2999.99
-]
-},
-"last": "2026-09-07",
-"n": 1
+"at": "2026-12-08",
+"c": {},
+"last": null,
+"n": 0
 },
 "why": [
 "older card sales"
@@ -7000,12 +7328,12 @@
 },
 "84195|holofoil": {
 "card": "Charizard (Delta Species) (Holo) — EX Crystal Guardians 4/100",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-10",
+"date": "2026-12-04",
 "est": false,
-"price": 167.35,
+"price": 165.69,
 "src": "TCGplayer sales: median of 16 sales in the last 90 days"
 },
 "lp": {
@@ -7015,19 +7343,19 @@
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-30",
+"date": "2026-10-31",
 "est": true,
 "price": 475.16,
 "src": "Estimated: TCGplayer sales showed $600.00, above a better condition, so capped"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 16,
 134.99,
-200.0
+239.27
 ],
 "hp": [
 4,
@@ -7045,7 +7373,7 @@
 650.0
 ]
 },
-"last": "2026-11-10",
+"last": "2026-12-04",
 "n": 26
 },
 "why": [
@@ -7054,25 +7382,25 @@
 },
 "84195|reverse holofoil": {
 "card": "Charizard (Delta Species) (Reverse Holo) — EX Crystal Guardians 4/100",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-26",
+"date": "2026-11-30",
 "est": false,
 "price": 249.48,
 "src": "TCGplayer sales: median of 7 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 7,
-248.97,
-250.0
+175.0,
+249.99
 ]
 },
-"last": "2026-11-26",
+"last": "2026-11-30",
 "n": 7
 },
 "why": [
@@ -7081,13 +7409,13 @@
 },
 "84201|holofoil": {
 "card": "Charizard G Lv.X (Holo) — Supreme Victors 143",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-07",
+"date": "2026-12-05",
 "est": false,
-"price": 64.99,
-"src": "TCGplayer sales: median of 11 sales in the last 90 days (ignored odd sale: $140.00)"
+"price": 67.28,
+"src": "TCGplayer sales: median of 12 sales in the last 90 days (ignored odd sale: $140.00)"
 },
 "lp": {
 "date": "2026-11-28",
@@ -7099,7 +7427,7 @@
 "date": "2026-10-30",
 "est": false,
 "price": 358.29,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $450.00)"
 },
 "nm": {
 "date": "2026-09-22",
@@ -7109,10 +7437,10 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-12,
+13,
 58.5,
 140.0
 ],
@@ -7127,8 +7455,8 @@
 1859.37
 ],
 "mp": [
-3,
-225.0,
+2,
+358.29,
 450.0
 ],
 "nm": [
@@ -7137,11 +7465,11 @@
 450.72
 ]
 },
-"last": "2026-11-28",
+"last": "2026-12-05",
 "n": 26
 },
 "why": [
-"older card sales"
+"top flip"
 ]
 },
 "84202|holofoil": {
@@ -7265,32 +7593,26 @@
 },
 "84207|reverse holofoil": {
 "card": "Charmander (98) (Reverse Holo) — Expedition 098/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-25",
+"date": "2026-12-01",
 "est": false,
 "price": 100.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-11-18",
 "est": false,
 "price": 250.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"nm": {
-"date": "2026-09-06",
-"est": false,
-"price": 299.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
+2,
 100.0,
 100.0
 ],
@@ -7303,18 +7625,13 @@
 1,
 250.0,
 250.0
-],
-"nm": [
-1,
-299.99,
-299.99
 ]
 },
-"last": "2026-11-18",
+"last": "2026-12-01",
 "n": 5
 },
 "why": [
-"estimate"
+"top flip"
 ]
 },
 "84209|reverse holofoil": {
@@ -7476,7 +7793,7 @@
 },
 "84217|reverse holofoil": {
 "card": "Charmander (Reverse Holo) — Arceus 59/99",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-22",
@@ -7485,16 +7802,16 @@
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-13",
-"est": false,
-"price": 16.1,
-"src": "TCGplayer market price before an odd $79.00, $59.95 sale (only sales in 90 days)"
+"date": "2026-12-08",
+"est": true,
+"price": 20.5,
+"src": "Estimated from the other conditions' TCGplayer sales (the only LP sales were odd: $79.00, $59.95)"
 },
 "mp": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 16.1,
-"src": "Estimated: TCGplayer sales showed $40.74, above a better condition, so capped"
+"price": 20.5,
+"src": "Estimated: TCGplayer sales showed $41.05, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-10-09",
@@ -7504,7 +7821,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -7512,7 +7829,7 @@
 12.0
 ],
 "hp": [
-4,
+3,
 9.99,
 33.8
 ],
@@ -7532,8 +7849,8 @@
 110.0
 ]
 },
-"last": "2026-11-27",
-"n": 15
+"last": "2026-11-26",
+"n": 14
 },
 "why": [
 "estimate",
@@ -7846,34 +8163,18 @@
 },
 "84483|holofoil": {
 "card": "Crobat (H5) (Holo) — Skyridge H05/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
-"lp": {
-"date": "2026-09-10",
-"est": false,
-"price": 191.2,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
 "mp": {
 "date": "2026-11-11",
-"est": true,
-"price": 191.2,
-"src": "Estimated: TCGplayer sales showed $299.99, above a better condition, so capped"
+"est": false,
+"price": 299.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
-"hp": [
-1,
-189.99,
-189.99
-],
-"lp": [
-1,
-191.2,
-191.2
-],
 "mp": [
 1,
 299.99,
@@ -7881,7 +8182,7 @@
 ]
 },
 "last": "2026-11-11",
-"n": 3
+"n": 1
 },
 "why": [
 "estimate"
@@ -7889,7 +8190,7 @@
 },
 "84484|reverse holofoil": {
 "card": "Crobat (6) (Reverse Holo) — Skyridge 006/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
 "date": "2026-10-22",
@@ -7905,7 +8206,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "mp": [
 1,
@@ -7972,9 +8273,36 @@
 "estimate"
 ]
 },
+"84528|reverse holofoil": {
+"card": "Cubone (Reverse Holo) — Aquapolis 072/147",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-10-02",
+"est": false,
+"price": 100.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+100.0,
+100.0
+]
+},
+"last": "2026-10-02",
+"n": 1
+},
+"why": [
+"Flip Finder"
+]
+},
 "84530|reverse holofoil": {
 "card": "Cubone (Reverse Holo) — EX Team Magma vs Team Aqua 40/95",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-16",
@@ -7990,7 +8318,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -7998,9 +8326,9 @@
 20.0
 ],
 "hp": [
-1,
+2,
 4.0,
-4.0
+49.99
 ],
 "nm": [
 1,
@@ -8008,8 +8336,8 @@
 149.99
 ]
 },
-"last": "2026-10-18",
-"n": 3
+"last": "2026-12-06",
+"n": 4
 },
 "why": [
 "top flip"
@@ -8077,38 +8405,38 @@
 },
 "84532|reverse holofoil": {
 "card": "Cubone (Reverse Holo) — EX Team Rocket Returns 51/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-30",
+"date": "2026-11-28",
 "est": false,
-"price": 44.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $18.25)"
-},
-"lp": {
-"date": "2026-10-14",
-"est": false,
-"price": 139.35,
+"price": 30.0,
 "src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
-"mp": {
-"date": "2026-10-29",
+"lp": {
+"date": "2026-11-06",
 "est": false,
-"price": 104.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $42.62)"
+"price": 140.0,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-10-31",
+"est": false,
+"price": 120.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-10-12",
+"date": "2026-12-03",
 "est": false,
-"price": 275.74,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 251.48,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+5,
 18.25,
 45.0
 ],
@@ -8118,23 +8446,23 @@
 64.99
 ],
 "lp": [
-5,
-100.0,
-140.0
+4,
+139.35,
+199.99
 ],
 "mp": [
-3,
-42.62,
+1,
+120.0,
 120.0
 ],
 "nm": [
-2,
-251.48,
+3,
+249.99,
 299.99
 ]
 },
-"last": "2026-10-30",
-"n": 17
+"last": "2026-12-03",
+"n": 16
 },
 "why": [
 "older card sales"
@@ -8358,40 +8686,40 @@
 },
 "84562|reverse holofoil": {
 "card": "Dark Ampharos (Reverse Holo) — EX Team Rocket Returns 2/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-15",
+"date": "2026-11-26",
 "est": false,
-"price": 28.99,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 31.44,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-28",
+"date": "2026-11-21",
 "est": false,
 "price": 173.99,
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-08-09",
+"date": "2026-11-27",
 "est": false,
-"price": 79.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 154.84,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-09",
+"date": "2026-11-30",
 "est": false,
-"price": 325.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 329.47,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+6,
 25.0,
-32.88
+50.0
 ],
 "hp": [
 1,
@@ -8401,21 +8729,21 @@
 "lp": [
 4,
 141.94,
-200.0
+249.99
 ],
 "mp": [
-1,
-79.99,
-79.99
+2,
+149.7,
+159.99
 ],
 "nm": [
-1,
+2,
 325.0,
-325.0
+333.93
 ]
 },
-"last": "2026-10-28",
-"n": 11
+"last": "2026-11-30",
+"n": 15
 },
 "why": [
 "older card sales"
@@ -8488,10 +8816,10 @@
 },
 "84572|1st edition holofoil": {
 "card": "Dark Charizard (4) (1st Edition Holo) — Team Rocket 04/82",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-16",
+"date": "2026-10-15",
 "est": false,
 "price": 309.99,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
@@ -8502,15 +8830,21 @@
 "price": 524.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
-"nm": {
+"mp": {
 "date": "2026-11-30",
 "est": true,
-"price": 1244.32,
-"src": "Estimated from the other conditions' TCGplayer sales (the only NM sales were odd: $265.83, $40.00, $40.00)"
+"price": 524.99,
+"src": "Estimated: TCGplayer sales showed $600.00, above a better condition, so capped"
+},
+"nm": {
+"date": "2026-12-08",
+"est": true,
+"price": 1534.53,
+"src": "Estimated from the other conditions' TCGplayer sales (the only NM sales were odd: $40.00, $40.00)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -8522,13 +8856,18 @@
 524.99,
 524.99
 ],
+"mp": [
+1,
+600.0,
+600.0
+],
 "nm": [
-3,
+2,
 40.0,
-265.83
+40.0
 ]
 },
-"last": "2026-11-11",
+"last": "2026-11-30",
 "n": 7
 },
 "why": [
@@ -8603,45 +8942,45 @@
 },
 "84577|reverse holofoil": {
 "card": "Dark Crobat (Reverse Holo) — EX Team Rocket Returns 3/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-28",
 "est": false,
-"price": 93.63,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 94.94,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-09-24",
+"date": "2026-11-21",
 "est": false,
-"price": 65.46,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 67.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "hp": [
-1,
+2,
 30.65,
-30.65
+60.0
 ],
 "lp": [
-4,
+3,
 92.33,
 94.95
 ],
 "mp": [
-1,
+3,
 65.46,
-65.46
+77.8
 ]
 },
-"last": "2026-10-28",
-"n": 6
+"last": "2026-11-21",
+"n": 8
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "84582|reverse holofoil": {
@@ -8862,64 +9201,64 @@
 },
 "84592|unlimited holofoil": {
 "card": "Dark Espeon (Unlimited Holofoil) — Neo Destiny 004/105",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-16",
+"date": "2026-11-30",
 "est": false,
-"price": 124.99,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"price": 149.93,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-24",
+"date": "2026-10-25",
 "est": false,
-"price": 324.13,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 362.03,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-31",
+"date": "2026-11-10",
 "est": false,
-"price": 240.98,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"price": 240.49,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-09-15",
 "est": false,
-"price": 649.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 799.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-7,
-116.23,
-150.0
+6,
+123.28,
+156.27
 ],
 "hp": [
-6,
-187.79,
-212.03
+5,
+187.5,
+193.37
 ],
 "lp": [
-3,
-320.0,
+2,
+324.13,
 399.93
 ],
 "mp": [
-7,
+8,
 237.99,
 251.99
 ],
 "nm": [
-2,
-499.99,
+1,
+799.99,
 799.99
 ]
 },
-"last": "2026-10-31",
-"n": 25
+"last": "2026-12-02",
+"n": 22
 },
 "why": [
 "older card sales"
@@ -8992,13 +9331,13 @@
 },
 "84599|unlimited holofoil": {
 "card": "Dark Gengar (Unlimited Holo) — Neo Destiny 006/105",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-07",
+"date": "2026-11-27",
 "est": false,
-"price": 206.79,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 299.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
 "date": "2026-11-09",
@@ -9013,22 +9352,22 @@
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-11",
+"date": "2026-11-25",
 "est": false,
-"price": 1025.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 1012.5,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-193.59,
-219.99
+1,
+299.99,
+299.99
 ],
 "hp": [
-6,
+5,
 240.54,
 388.56
 ],
@@ -9043,13 +9382,13 @@
 799.99
 ],
 "nm": [
-1,
-1025.0,
+2,
+1000.0,
 1025.0
 ]
 },
-"last": "2026-11-09",
-"n": 18
+"last": "2026-11-27",
+"n": 17
 },
 "why": [
 "top flip"
@@ -9057,13 +9396,13 @@
 },
 "84608|reverse holofoil": {
 "card": "Dark Gyarados (Reverse Holo) — EX Team Rocket Returns 36/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-06",
+"date": "2026-12-06",
 "est": false,
-"price": 165.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 160.0,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-16",
@@ -9074,20 +9413,20 @@
 "mp": {
 "date": "2026-10-14",
 "est": false,
-"price": 243.02,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 249.38,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-160.0,
-169.99
+5,
+147.55,
+170.0
 ],
 "hp": [
-3,
+2,
 168.0,
 169.99
 ],
@@ -9097,24 +9436,24 @@
 99.89
 ],
 "mp": [
-3,
-226.86,
+2,
+243.02,
 255.75
 ]
 },
-"last": "2026-10-21",
-"n": 9
+"last": "2026-12-06",
+"n": 10
 },
 "why": [
-"estimate"
+"older card sales"
 ]
 },
 "84610|1st edition holofoil": {
 "card": "Dark Houndoom (1st Edition Holo) — Neo Destiny 007/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -9125,19 +9464,19 @@
 },
 "84611|reverse holofoil": {
 "card": "Dark Houndoom - 005/109 (Reverse Holo) — EX Team Rocket Returns 5/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-20",
+"date": "2026-10-21",
 "est": false,
 "price": 60.0,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-02",
+"date": "2026-12-02",
 "est": false,
-"price": 164.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 275.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
 "date": "2026-10-24",
@@ -9147,7 +9486,7 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -9155,14 +9494,14 @@
 60.0
 ],
 "hp": [
-6,
+3,
 76.68,
-78.99
+77.99
 ],
 "lp": [
-2,
-159.99,
-169.99
+1,
+275.0,
+275.0
 ],
 "mp": [
 3,
@@ -9170,8 +9509,8 @@
 125.0
 ]
 },
-"last": "2026-10-31",
-"n": 13
+"last": "2026-12-02",
+"n": 9
 },
 "why": [
 "older card sales"
@@ -9179,34 +9518,34 @@
 },
 "84627|holofoil": {
 "card": "Dark Marowak (Holo) — EX Team Rocket Returns 7/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-08",
+"date": "2026-11-28",
 "est": false,
-"price": 29.55,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 32.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-28",
+"date": "2026-11-29",
 "est": false,
-"price": 99.63,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 105.78,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-01",
+"date": "2026-11-11",
 "est": false,
-"price": 72.36,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 72.74,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
-29.24,
-32.0
+3,
+23.99,
+33.99
 ],
 "hp": [
 3,
@@ -9214,33 +9553,27 @@
 45.45
 ],
 "lp": [
-5,
+6,
 89.0,
-107.98
+116.98
 ],
 "mp": [
-2,
+3,
 71.99,
-72.74
+74.5
 ]
 },
-"last": "2026-11-01",
-"n": 14
+"last": "2026-11-29",
+"n": 15
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "84627|reverse holofoil": {
 "card": "Dark Marowak (Reverse Holo) — EX Team Rocket Returns 7/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"dmg": {
-"date": "2026-11-03",
-"est": false,
-"price": 59.97,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
-},
 "lp": {
 "date": "2026-10-15",
 "est": false,
@@ -9248,10 +9581,10 @@
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-15",
+"date": "2026-10-14",
 "est": false,
 "price": 119.19,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-17",
@@ -9261,13 +9594,8 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"dmg": [
-2,
-54.98,
-64.96
-],
 "hp": [
 2,
 64.69,
@@ -9279,9 +9607,9 @@
 178.68
 ],
 "mp": [
-4,
+3,
 119.19,
-124.98
+119.2
 ],
 "nm": [
 1,
@@ -9289,8 +9617,8 @@
 250.0
 ]
 },
-"last": "2026-11-03",
-"n": 13
+"last": "2026-11-01",
+"n": 10
 },
 "why": [
 "older card sales"
@@ -9309,6 +9637,71 @@
 "why": [
 "estimate",
 "top flip"
+]
+},
+"84652|unlimited holofoil": {
+"card": "Dark Scizor (Unlimited Holo) — Neo Destiny 009/105",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-12-01",
+"est": false,
+"price": 47.99,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-27",
+"est": false,
+"price": 148.08,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-25",
+"est": false,
+"price": 84.97,
+"src": "TCGplayer sales: median of 12 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-12-06",
+"est": false,
+"price": 200.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+6,
+46.0,
+49.99
+],
+"hp": [
+2,
+60.0,
+60.99
+],
+"lp": [
+2,
+139.5,
+156.66
+],
+"mp": [
+12,
+78.0,
+90.28
+],
+"nm": [
+2,
+190.0,
+209.99
+]
+},
+"last": "2026-12-06",
+"n": 24
+},
+"why": [
+"older card sales"
 ]
 },
 "84653|reverse holofoil": {
@@ -9378,10 +9771,10 @@
 },
 "84659|1st edition holofoil": {
 "card": "Dark Typhlosion (1st Edition Holo) — Neo Destiny 010/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -9425,7 +9818,7 @@
 },
 "84661|reverse holofoil": {
 "card": "Dark Tyranitar - 019/109 (Reverse Holo) — EX Team Rocket Returns 19/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-08",
@@ -9435,21 +9828,16 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 6,
 79.99,
 90.0
-],
-"hp": [
-1,
-124.99,
-124.99
 ]
 },
 "last": "2026-11-08",
-"n": 7
+"n": 6
 },
 "why": [
 "estimate"
@@ -9457,45 +9845,89 @@
 },
 "84662|reverse holofoil": {
 "card": "Dark Tyranitar - 020/109 (Reverse Holo) — EX Team Rocket Returns 20/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"lp": {
-"date": "2026-08-27",
+"dmg": {
+"date": "2026-11-10",
 "est": false,
-"price": 275.89,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 69.98,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-19",
 "est": false,
-"price": 330.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 379.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"hp": [
-1,
-102.9,
-102.9
-],
-"lp": [
-1,
-275.89,
-275.89
+"dmg": [
+3,
+69.98,
+69.99
 ],
 "nm": [
-2,
-280.0,
+1,
+379.99,
 379.99
 ]
 },
-"last": "2026-10-30",
+"last": "2026-11-10",
 "n": 4
 },
 "why": [
 "older card sales"
+]
+},
+"84666|normal": {
+"card": "Dark Venusaur - 7 (Non-Holo) — Best of Promos 007/009",
+"checked": "2026-12-08",
+"prices": {
+"lp": {
+"date": "2026-10-22",
+"est": false,
+"price": 156.86,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-10-10",
+"est": false,
+"price": 68.88,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"nm": {
+"date": "2026-09-12",
+"est": false,
+"price": 175.19,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"lp": [
+3,
+115.07,
+157.85
+],
+"mp": [
+1,
+68.88,
+68.88
+],
+"nm": [
+1,
+175.19,
+175.19
+]
+},
+"last": "2026-10-22",
+"n": 5
+},
+"why": [
+"Flip Finder"
 ]
 },
 "84698|holofoil": {
@@ -9718,7 +10150,7 @@
 },
 "84758|holofoil": {
 "card": "Deoxys (Shiny) (Holo) — Call of Legends SL1",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-03",
@@ -9733,10 +10165,10 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-09-23",
+"date": "2026-09-24",
 "est": false,
 "price": 150.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $134.36)"
 },
 "nm": {
 "date": "2026-11-04",
@@ -9746,7 +10178,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -9764,8 +10196,8 @@
 750.0
 ],
 "mp": [
-1,
-150.0,
+2,
+134.36,
 150.0
 ],
 "nm": [
@@ -9774,8 +10206,8 @@
 1200.0
 ]
 },
-"last": "2026-11-18",
-"n": 10
+"last": "2026-11-29",
+"n": 11
 },
 "why": [
 "top flip"
@@ -9783,19 +10215,25 @@
 },
 "84759|reverse holofoil": {
 "card": "Deoxys (Attack Forme) (Reverse Holo) — EX Deoxys 17/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-19",
 "est": false,
 "price": 69.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $17.00)"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-07",
+"est": false,
+"price": 130.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-24",
-"est": false,
-"price": 138.11,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"date": "2026-12-01",
+"est": true,
+"price": 130.0,
+"src": "Estimated: TCGplayer sales showed $149.99, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-09-30",
@@ -9805,17 +10243,27 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
-17.0,
+3,
+69.99,
 70.97
 ],
-"mp": [
+"hp": [
 2,
-126.23,
-149.99
+70.88,
+72.28
+],
+"lp": [
+1,
+130.0,
+130.0
+],
+"mp": [
+3,
+120.19,
+151.29
 ],
 "nm": [
 1,
@@ -9823,8 +10271,8 @@
 300.0
 ]
 },
-"last": "2026-10-24",
-"n": 7
+"last": "2026-12-01",
+"n": 10
 },
 "why": [
 "older card sales"
@@ -9949,9 +10397,63 @@
 "older card sales"
 ]
 },
+"84762|reverse holofoil": {
+"card": "Deoxys (Delta Species - Defense Forme) (Reverse Holo) — EX Holon Phantoms 4/110",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-25",
+"est": false,
+"price": 25.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-10-21",
+"est": false,
+"price": 105.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-12-05",
+"est": false,
+"price": 97.49,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+3,
+23.8,
+40.0
+],
+"hp": [
+3,
+43.49,
+54.99
+],
+"lp": [
+2,
+100.0,
+110.0
+],
+"mp": [
+6,
+52.19,
+149.99
+]
+},
+"last": "2026-12-05",
+"n": 14
+},
+"why": [
+"older card sales"
+]
+},
 "84763|reverse holofoil": {
 "card": "Deoxys (Normal Forme) (Reverse Holo) — EX Deoxys 16/107",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-15",
@@ -9960,10 +10462,10 @@
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-27",
+"date": "2026-11-29",
 "est": false,
-"price": 224.03,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 250.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-24",
@@ -9974,12 +10476,12 @@
 "nm": {
 "date": "2026-10-07",
 "est": false,
-"price": 347.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 350.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -9992,8 +10494,8 @@
 69.99
 ],
 "lp": [
-4,
-196.05,
+3,
+198.05,
 250.0
 ],
 "mp": [
@@ -10002,13 +10504,13 @@
 139.99
 ],
 "nm": [
-2,
-345.0,
+1,
+350.0,
 350.0
 ]
 },
-"last": "2026-11-27",
-"n": 14
+"last": "2026-11-29",
+"n": 12
 },
 "why": [
 "top flip"
@@ -10098,64 +10600,53 @@
 },
 "84765|holofoil": {
 "card": "Deoxys (Holo · Delta Species) — POP Series 4 002/017",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-27",
+"date": "2026-12-01",
 "est": false,
 "price": 22.12,
-"src": "TCGplayer sales: median of 21 sales in the last 90 days (ignored odd sales: $9.99, $9.98)"
+"src": "TCGplayer sales: median of 18 sales in the last 90 days (ignored odd sale: $9.99)"
 },
 "lp": {
-"date": "2026-10-31",
-"est": true,
-"price": 100.66,
-"src": "Estimated: TCGplayer sales showed $118.19, above a better condition, so capped"
+"date": "2026-12-02",
+"est": false,
+"price": 152.98,
+"src": "TCGplayer sales: median of 9 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-01",
+"date": "2026-11-23",
 "est": false,
-"price": 52.49,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
-},
-"nm": {
-"date": "2026-08-14",
-"est": false,
-"price": 100.66,
-"src": "TCGplayer market price before an odd $350.00 sale (only sale in 90 days)"
+"price": 56.29,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-23,
-9.98,
+19,
+9.99,
 38.48
 ],
 "hp": [
-9,
+11,
 18.48,
 40.0
 ],
 "lp": [
-10,
-68.0,
+9,
+119.61,
 157.58
 ],
 "mp": [
-4,
+6,
 45.37,
 64.9
-],
-"nm": [
-1,
-350.0,
-350.0
 ]
 },
-"last": "2026-11-01",
-"n": 47
+"last": "2026-12-02",
+"n": 45
 },
 "why": [
 "older card sales"
@@ -10173,7 +10664,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -10184,19 +10675,13 @@
 },
 "84770|holofoil": {
 "card": "Deoxys ex (Attack Forme) (Holo) — EX Deoxys 98/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-02",
+"date": "2026-11-15",
 "est": false,
-"price": 65.33,
+"price": 69.98,
 "src": "TCGplayer sales: median of 7 sales in the last 90 days"
-},
-"lp": {
-"date": "2026-09-07",
-"est": false,
-"price": 200.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
 "date": "2026-10-30",
@@ -10207,27 +10692,17 @@
 "nm": {
 "date": "2026-10-21",
 "est": false,
-"price": 400.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 499.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 7,
-59.99,
-75.99
-],
-"hp": [
-1,
-61.42,
-61.42
-],
-"lp": [
-1,
-200.0,
-200.0
+60.0,
+85.0
 ],
 "mp": [
 2,
@@ -10235,13 +10710,13 @@
 174.99
 ],
 "nm": [
-2,
-300.0,
+1,
+499.99,
 499.99
 ]
 },
-"last": "2026-11-02",
-"n": 13
+"last": "2026-11-15",
+"n": 10
 },
 "why": [
 "older card sales"
@@ -10249,33 +10724,27 @@
 },
 "84771|holofoil": {
 "card": "Deoxys ex (Defense Forme) (Holo) — EX Deoxys 99/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-10",
+"date": "2026-11-11",
 "est": false,
-"price": 56.13,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 54.42,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-07",
 "est": false,
 "price": 184.8,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $450.00)"
-},
-"mp": {
-"date": "2026-09-02",
-"est": false,
-"price": 99.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-56.13,
+3,
+53.0,
 56.13
 ],
 "hp": [
@@ -10287,15 +10756,10 @@
 2,
 184.8,
 450.0
-],
-"mp": [
-1,
-99.99,
-99.99
 ]
 },
-"last": "2026-11-03",
-"n": 5
+"last": "2026-11-11",
+"n": 6
 },
 "why": [
 "older card sales"
@@ -10303,13 +10767,13 @@
 },
 "84773|holofoil": {
 "card": "Deoxys ex (Speed Forme) (Holo) — EX Emerald 93/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-27",
 "est": false,
-"price": 93.22,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 96.25,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-12",
@@ -10325,10 +10789,10 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
+2,
 92.5,
 99.99
 ],
@@ -10349,7 +10813,7 @@
 ]
 },
 "last": "2026-11-27",
-"n": 11
+"n": 10
 },
 "why": [
 "estimate"
@@ -10357,7 +10821,7 @@
 },
 "84774|normal": {
 "card": "Deoxys ex (Non-Holo) — POP Series 4 017/017",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-03",
@@ -10367,7 +10831,7 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "lp": [
 1,
@@ -10825,7 +11289,7 @@
 },
 "84830|reverse holofoil": {
 "card": "Ditto (Reverse Holo) — Skyridge 051/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-24",
@@ -10835,7 +11299,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -10938,34 +11402,34 @@
 },
 "84834|reverse holofoil": {
 "card": "Ditto - 037/113 (Charmander) (Reverse Holo) — EX Delta Species 37/113",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-08-10",
+"date": "2026-11-24",
 "est": false,
-"price": 89.99,
+"price": 87.77,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-10-26",
+"date": "2026-10-28",
 "est": false,
 "price": 250.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-31",
+"date": "2026-11-01",
 "est": false,
 "price": 140.89,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
-89.99,
-89.99
+87.77,
+87.77
 ],
 "hp": [
 1,
@@ -10973,8 +11437,8 @@
 135.0
 ],
 "lp": [
-3,
-247.5,
+2,
+250.0,
 250.0
 ],
 "mp": [
@@ -10983,8 +11447,8 @@
 140.9
 ]
 },
-"last": "2026-10-31",
-"n": 7
+"last": "2026-11-24",
+"n": 6
 },
 "why": [
 "older card sales"
@@ -10992,32 +11456,26 @@
 },
 "84837|reverse holofoil": {
 "card": "Ditto - 040/113 (Squirtle) (Reverse Holo) — EX Delta Species 40/113",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-30",
+"date": "2026-11-29",
 "est": false,
-"price": 124.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $30.89)"
+"price": 119.99,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $30.89)"
 },
 "lp": {
-"date": "2026-10-03",
+"date": "2026-11-27",
 "est": false,
 "price": 249.99,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-08-16",
-"est": false,
-"price": 180.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
+3,
 30.89,
 124.99
 ],
@@ -11028,16 +11486,11 @@
 ],
 "lp": [
 3,
-200.0,
+228.59,
 257.99
-],
-"mp": [
-1,
-180.0,
-180.0
 ]
 },
-"last": "2026-11-02",
+"last": "2026-11-29",
 "n": 7
 },
 "why": [
@@ -11505,23 +11958,23 @@
 },
 "84910|reverse holofoil": {
 "card": "Dragonite (9) (Reverse Holo) — Expedition 009/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
-"date": "2026-09-03",
+"date": "2026-10-12",
 "est": false,
-"price": 266.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $2,999.99)"
+"price": 265.25,
+"src": "TCGplayer market price before an odd $2,999.99 sale (only sale in 90 days)"
 },
 "nm": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 2796.22,
+"price": 5093.36,
 "src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $799.95)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -11529,8 +11982,8 @@
 148.15
 ],
 "lp": [
-2,
-266.0,
+1,
+2999.99,
 2999.99
 ],
 "nm": [
@@ -11540,7 +11993,7 @@
 ]
 },
 "last": "2026-10-18",
-"n": 4
+"n": 3
 },
 "why": [
 "estimate",
@@ -11549,29 +12002,67 @@
 },
 "84914|reverse holofoil": {
 "card": "Dragonite (Reverse Holo) — Triumphant 18/102",
-"checked": "2026-10-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-09",
 "est": false,
-"price": 9.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 18.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $7.33)"
 },
 "lp": {
-"date": "2026-10-24",
+"date": "2026-11-03",
 "est": false,
-"price": 75.0,
+"price": 77.0,
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
+"mp": {
+"date": "2026-12-05",
+"est": false,
+"price": 45.9,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
 "nm": {
-"date": "2026-10-26",
-"est": true,
-"price": 90.12,
-"src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $227.98)"
+"date": "2026-11-27",
+"est": false,
+"price": 224.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+2,
+7.33,
+18.0
+],
+"hp": [
+1,
+29.98,
+29.98
+],
+"lp": [
+4,
+75.0,
+79.99
+],
+"mp": [
+3,
+40.0,
+49.99
+],
+"nm": [
+1,
+224.99,
+224.99
+]
+},
+"last": "2026-12-05",
+"n": 11
+},
 "why": [
-"estimate"
+"older card sales"
 ]
 },
 "84916|reverse holofoil": {
@@ -11609,25 +12100,25 @@
 },
 "84917|holofoil": {
 "card": "Dragonite (Holo · Delta Species) — EX Delta Species 3/113",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-19",
+"date": "2026-12-02",
 "est": false,
-"price": 52.79,
-"src": "TCGplayer sales: median of 10 sales in the last 90 days"
+"price": 62.8,
+"src": "TCGplayer sales: median of 12 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-16",
+"date": "2026-12-02",
 "est": false,
-"price": 367.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 361.49,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-11-12",
 "est": false,
-"price": 250.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 253.25,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-12",
@@ -11637,21 +12128,21 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-10,
+12,
 48.75,
 83.99
 ],
 "lp": [
-2,
+3,
 360.0,
 375.0
 ],
 "mp": [
-3,
-139.94,
+2,
+250.0,
 256.5
 ],
 "nm": [
@@ -11660,11 +12151,11 @@
 591.5
 ]
 },
-"last": "2026-11-12",
-"n": 16
+"last": "2026-12-02",
+"n": 18
 },
 "why": [
-"older card sales"
+"top flip"
 ]
 },
 "84917|reverse holofoil": {
@@ -11707,13 +12198,13 @@
 },
 "84918|holofoil": {
 "card": "Dragonite ex (Holo) — EX Dragon 90/97",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-27",
+"date": "2026-12-06",
 "est": false,
 "price": 199.99,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-11-28",
@@ -11735,10 +12226,10 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-7,
+8,
 174.25,
 200.0
 ],
@@ -11763,8 +12254,8 @@
 233.2
 ]
 },
-"last": "2026-11-28",
-"n": 13
+"last": "2026-12-06",
+"n": 14
 },
 "why": [
 "estimate"
@@ -12163,36 +12654,25 @@
 },
 "85080|reverse holofoil": {
 "card": "Eevee (Reverse Holo) — Aquapolis 075/147",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"dmg": {
-"date": "2026-08-27",
-"est": false,
-"price": 42.5,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
 "mp": {
-"date": "2026-10-01",
+"date": "2026-11-05",
 "est": false,
 "price": 107.67,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"dmg": [
-1,
-42.5,
-42.5
-],
 "mp": [
-1,
+2,
 107.67,
 107.67
 ]
 },
-"last": "2026-10-01",
+"last": "2026-11-05",
 "n": 2
 },
 "why": [
@@ -12266,7 +12746,7 @@
 },
 "85082|reverse holofoil": {
 "card": "Eevee - 069/113 (Reverse Holo) — EX Delta Species 69/113",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-16",
@@ -12282,7 +12762,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 4,
@@ -12456,7 +12936,7 @@
 },
 "85203|holofoil": {
 "card": "Empoleon (117 Secret Rare) (Holo) — Plasma Freeze 117/116",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-07",
@@ -12465,14 +12945,14 @@
 "src": "TCGplayer market price before an odd $350.00 sale (only sale in 90 days)"
 },
 "lp": {
-"date": "2026-11-30",
-"est": true,
-"price": 1048.21,
-"src": "Estimated from the other conditions' TCGplayer sales (the only LP sale was odd: $290.00)"
+"date": "2026-12-01",
+"est": false,
+"price": 450.25,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $290.00)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -12485,13 +12965,13 @@
 350.0
 ],
 "lp": [
-1,
+2,
 290.0,
-290.0
+450.25
 ]
 },
-"last": "2026-11-07",
-"n": 4
+"last": "2026-12-01",
+"n": 5
 },
 "why": [
 "estimate",
@@ -12500,7 +12980,7 @@
 },
 "85266|1st edition holofoil": {
 "card": "Entei (6) (1st Edition Holo) — Neo Revelation 06/64",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-17",
@@ -12510,7 +12990,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "lp": [
 1,
@@ -12680,41 +13160,24 @@
 },
 "85290|1st edition holofoil": {
 "card": "Erika's Dragonair (1st Edition Holofoil) — Gym Heroes 004/132",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"dmg": {
-"date": "2026-09-09",
-"est": false,
-"price": 79.85,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
-},
 "lp": {
 "date": "2026-09-26",
 "est": false,
 "price": 185.25,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
-"mp": {
-"date": "2026-08-20",
-"est": false,
-"price": 117.43,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
 "nm": {
 "date": "2026-10-30",
 "est": false,
-"price": 378.71,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 368.94,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"dmg": [
-3,
-79.69,
-79.86
-],
 "hp": [
 1,
 127.0,
@@ -12725,19 +13188,14 @@
 185.25,
 185.25
 ],
-"mp": [
-1,
-117.43,
-117.43
-],
 "nm": [
-4,
+3,
 349.99,
-449.97
+388.47
 ]
 },
 "last": "2026-11-01",
-"n": 10
+"n": 5
 },
 "why": [
 "older card sales"
@@ -12844,6 +13302,38 @@
 },
 "why": [
 "older card sales"
+]
+},
+"85318|reverse holofoil": {
+"card": "Espeon (Reverse Holo) — Aquapolis 011/147",
+"checked": "2026-12-08",
+"prices": {
+"lp": {
+"date": "2026-11-17",
+"est": false,
+"price": 159.98,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"hp": [
+1,
+99.98,
+99.98
+],
+"lp": [
+1,
+159.98,
+159.98
+]
+},
+"last": "2026-11-17",
+"n": 2
+},
+"why": [
+"Flip Finder"
 ]
 },
 "85320|1st edition": {
@@ -13167,7 +13657,7 @@
 },
 "85417|reverse holofoil": {
 "card": "Feraligatr (Reverse Holo) — EX Unseen Forces 4/115",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-11",
@@ -13182,10 +13672,10 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-02",
+"date": "2026-11-28",
 "est": false,
-"price": 179.98,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 179.97,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-17",
@@ -13195,7 +13685,7 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -13213,8 +13703,8 @@
 299.99
 ],
 "mp": [
-2,
-179.98,
+5,
+179.96,
 179.98
 ],
 "nm": [
@@ -13223,8 +13713,8 @@
 399.99
 ]
 },
-"last": "2026-11-11",
-"n": 12
+"last": "2026-11-28",
+"n": 15
 },
 "why": [
 "top flip"
@@ -13629,7 +14119,7 @@
 },
 "85631|holofoil": {
 "card": "Garchomp LV.X (Holo) — Majestic Dawn 97/100",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-23",
@@ -13651,7 +14141,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 5,
@@ -13779,6 +14269,71 @@
 "top flip"
 ]
 },
+"85643|holofoil": {
+"card": "Gardevoir LV.X (Holo) — Secret Wonders 131/132",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-12-05",
+"est": false,
+"price": 40.0,
+"src": "TCGplayer sales: median of 15 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-10-12",
+"est": false,
+"price": 131.74,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-11",
+"est": false,
+"price": 137.69,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days (ignored odd sale: $349.99)"
+},
+"nm": {
+"date": "2026-09-15",
+"est": false,
+"price": 378.65,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+15,
+32.0,
+67.99
+],
+"hp": [
+9,
+34.2,
+79.0
+],
+"lp": [
+5,
+119.98,
+222.0
+],
+"mp": [
+5,
+108.5,
+349.99
+],
+"nm": [
+1,
+378.65,
+378.65
+]
+},
+"last": "2026-12-05",
+"n": 35
+},
+"why": [
+"estimate"
+]
+},
 "85646|reverse holofoil": {
 "card": "Gastly (Reverse Holo) — Skyridge 057/144",
 "checked": "2026-11-17",
@@ -13820,9 +14375,41 @@
 "top flip"
 ]
 },
+"85664|holofoil": {
+"card": "Genesect (Team Plasma) - BW86 (Holo) — Black and White Promos BW86",
+"checked": "2026-12-08",
+"prices": {
+"mp": {
+"date": "2026-11-25",
+"est": false,
+"price": 89.99,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"hp": [
+2,
+64.98,
+64.99
+],
+"mp": [
+3,
+64.27,
+90.52
+]
+},
+"last": "2026-11-27",
+"n": 5
+},
+"why": [
+"Flip Finder"
+]
+},
 "85669|normal": {
 "card": "Gengar (10) (Non-Holo) — Skyridge 010/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-14",
@@ -13831,7 +14418,7 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-06",
+"date": "2026-12-02",
 "est": false,
 "price": 599.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -13850,7 +14437,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -13858,8 +14445,8 @@
 214.99
 ],
 "hp": [
-2,
-239.99,
+3,
+150.0,
 239.99
 ],
 "lp": [
@@ -13878,8 +14465,8 @@
 1200.0
 ]
 },
-"last": "2026-11-03",
-"n": 10
+"last": "2026-12-02",
+"n": 11
 },
 "why": [
 "top flip"
@@ -13887,7 +14474,7 @@
 },
 "85669|reverse holofoil": {
 "card": "Gengar (10) (Reverse Holo) — Skyridge 010/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-22",
@@ -13903,7 +14490,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -13926,7 +14513,7 @@
 },
 "85671|holofoil": {
 "card": "Gengar (13) (Holo) — Expedition 013/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-01",
@@ -13942,7 +14529,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -14023,7 +14610,7 @@
 },
 "85673|reverse holofoil": {
 "card": "Gengar (48) (Reverse Holo) — Expedition 048/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-02",
@@ -14039,7 +14626,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -14061,53 +14648,42 @@
 },
 "85674|reverse holofoil": {
 "card": "Gengar (Reverse Holo) — EX Legend Maker 5/92",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
-"est": false,
-"price": 170.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"est": true,
+"price": 262.97,
+"src": "Estimated: TCGplayer sales showed $299.99, above a better condition, so capped"
 },
 "mp": {
 "date": "2026-11-28",
 "est": false,
 "price": 262.97,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
-},
-"nm": {
-"date": "2026-11-30",
-"est": true,
-"price": 774.78,
-"src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $0.20)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-170.0,
+1,
+299.99,
 299.99
 ],
 "hp": [
-2,
+1,
 34.84,
-219.99
+34.84
 ],
 "mp": [
 2,
 262.97,
 262.97
-],
-"nm": [
-1,
-0.2,
-0.2
 ]
 },
 "last": "2026-11-28",
-"n": 8
+"n": 4
 },
 "why": [
 "estimate",
@@ -14246,53 +14822,42 @@
 },
 "85677|reverse holofoil": {
 "card": "Gengar (16) (Reverse Holo) — Arceus 16/99",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-11",
 "est": false,
-"price": 49.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-08-09",
-"est": false,
-"price": 61.98,
+"price": 58.29,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-09-11",
+"date": "2026-10-03",
 "est": false,
-"price": 191.32,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $399.99)"
+"price": 291.32,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-48.5,
+1,
+58.29,
 58.29
 ],
 "hp": [
-5,
-49.99,
+4,
+51.66,
 57.0
 ],
-"mp": [
-1,
-61.98,
-61.98
-],
 "nm": [
-3,
+2,
 182.65,
 399.99
 ]
 },
-"last": "2026-10-26",
-"n": 12
+"last": "2026-10-28",
+"n": 7
 },
 "why": [
 "older card sales"
@@ -14300,8 +14865,14 @@
 },
 "85678|reverse holofoil": {
 "card": "Gengar (17) (Reverse Holo) — Arceus 17/99",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
+"dmg": {
+"date": "2026-11-26",
+"est": false,
+"price": 72.33,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
 "lp": {
 "date": "2026-10-03",
 "est": false,
@@ -14309,25 +14880,24 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-23",
+"date": "2026-11-27",
 "est": false,
-"price": 125.48,
+"price": 127.0,
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
-},
-"nm": {
-"date": "2026-11-03",
-"est": false,
-"price": 300.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"hp": [
+"dmg": [
 2,
+34.68,
+109.99
+],
+"hp": [
+4,
 53.8,
-89.27
+109.99
 ],
 "lp": [
 1,
@@ -14338,19 +14908,13 @@
 4,
 120.0,
 130.18
-],
-"nm": [
-1,
-300.0,
-300.0
 ]
 },
-"last": "2026-11-03",
-"n": 8
+"last": "2026-11-27",
+"n": 11
 },
 "why": [
-"estimate",
-"top flip"
+"older card sales"
 ]
 },
 "85679|holofoil": {
@@ -14409,37 +14973,37 @@
 },
 "85680|holofoil": {
 "card": "Gengar ex (Holo) — EX FireRed & LeafGreen 108/112",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-01",
 "est": false,
-"price": 606.28,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 750.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-11-23",
+"date": "2026-11-28",
 "est": false,
-"price": 1539.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 3519.99,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-600.0,
+1,
+750.0,
 750.0
 ],
 "nm": [
-1,
+2,
 1539.99,
-1539.99
+5499.99
 ]
 },
-"last": "2026-11-23",
-"n": 4
+"last": "2026-11-28",
+"n": 3
 },
 "why": [
 "top flip"
@@ -14741,8 +15305,14 @@
 },
 "85922|reverse holofoil": {
 "card": "Groudon - 005/106 (Reverse Holo) — EX Emerald 5/106",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
+"dmg": {
+"date": "2026-12-03",
+"est": false,
+"price": 59.99,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
 "lp": {
 "date": "2026-11-02",
 "est": false,
@@ -14757,10 +15327,15 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
+"dmg": [
+3,
+59.5,
+59.99
+],
 "hp": [
-2,
+3,
 83.87,
 99.99
 ],
@@ -14775,8 +15350,8 @@
 299.99
 ]
 },
-"last": "2026-11-02",
-"n": 6
+"last": "2026-12-03",
+"n": 10
 },
 "why": [
 "older card sales"
@@ -14784,28 +15359,28 @@
 },
 "85923|reverse holofoil": {
 "card": "Groudon - 014/106 (Reverse Holo) — EX Emerald 14/106",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-23",
+"date": "2026-11-10",
 "est": false,
-"price": 54.79,
+"price": 69.99,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-01",
 "est": false,
 "price": 199.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
-49.59,
-59.99
+59.99,
+79.99
 ],
 "hp": [
 1,
@@ -14813,13 +15388,13 @@
 79.99
 ],
 "lp": [
-2,
+1,
 199.99,
 199.99
 ]
 },
-"last": "2026-10-23",
-"n": 5
+"last": "2026-11-10",
+"n": 4
 },
 "why": [
 "older card sales"
@@ -14909,19 +15484,19 @@
 },
 "85928|holofoil": {
 "card": "Groudon ex - 002 (Nintendo Power Magazine) (Holo) — Nintendo Promos 002",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-01",
 "est": false,
-"price": 77.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 109.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-10-23",
+"date": "2026-11-27",
 "est": false,
-"price": 200.0,
-"src": "TCGplayer sales: median of 8 sales in the last 90 days"
+"price": 250.0,
+"src": "TCGplayer sales: median of 12 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-09-27",
@@ -14931,17 +15506,17 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-45.0,
+1,
+109.99,
 109.99
 ],
 "lp": [
-8,
+12,
 150.0,
-250.0
+300.0
 ],
 "mp": [
 2,
@@ -14949,11 +15524,11 @@
 178.99
 ]
 },
-"last": "2026-11-01",
-"n": 12
+"last": "2026-11-27",
+"n": 15
 },
 "why": [
-"top flip"
+"older card sales"
 ]
 },
 "85929|holofoil": {
@@ -15186,16 +15761,16 @@
 },
 "85955|reverse holofoil": {
 "card": "Growlithe (Reverse Holo) — EX Legend Maker 55/92",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
-"date": "2026-10-31",
+"date": "2026-11-01",
 "est": false,
 "price": 99.99,
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-05",
+"date": "2026-11-03",
 "est": false,
 "price": 85.0,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
@@ -15208,12 +15783,12 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
-2,
+3,
 39.95,
-39.99
+40.0
 ],
 "lp": [
 4,
@@ -15231,8 +15806,8 @@
 170.0
 ]
 },
-"last": "2026-11-05",
-"n": 10
+"last": "2026-12-04",
+"n": 11
 },
 "why": [
 "top flip"
@@ -15337,42 +15912,37 @@
 },
 "85989|reverse holofoil": {
 "card": "Gyarados (Reverse Holo) — Legendary Collection 012/110",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-14",
+"date": "2026-10-13",
 "est": false,
-"price": 212.5,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 250.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-09-12",
 "est": false,
-"price": 519.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 528.68,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+3,
 175.0,
 299.99
 ],
-"hp": [
-1,
-150.0,
-150.0
-],
 "mp": [
-3,
-519.99,
+1,
+528.68,
 528.68
 ]
 },
-"last": "2026-10-14",
-"n": 8
+"last": "2026-10-13",
+"n": 4
 },
 "why": [
 "estimate"
@@ -15782,12 +16352,12 @@
 },
 "86002|reverse holofoil": {
 "card": "Gyarados (Delta Species) (Reverse Holo) — EX Holon Phantoms 8/110",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-05",
+"date": "2026-11-25",
 "est": false,
-"price": 125.5,
+"price": 143.0,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
@@ -15797,23 +16367,23 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-11-11",
+"date": "2026-11-12",
 "est": false,
 "price": 299.99,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
-115.0,
-135.99
+135.99,
+150.0
 ],
 "hp": [
-2,
-93.75,
+1,
+128.25,
 128.25
 ],
 "lp": [
@@ -15827,8 +16397,8 @@
 341.31
 ]
 },
-"last": "2026-11-11",
-"n": 8
+"last": "2026-11-25",
+"n": 7
 },
 "why": [
 "estimate"
@@ -15890,10 +16460,10 @@
 },
 "86023|reverse holofoil": {
 "card": "Haunter (Reverse Holo) — Skyridge 063/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -16159,53 +16729,64 @@
 },
 "86059|1st edition holofoil": {
 "card": "Heracross (1st Edition Holo) — Neo Genesis 006/111",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"lp": {
-"date": "2026-10-03",
+"dmg": {
+"date": "2026-11-24",
 "est": false,
-"price": 129.5,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-10-25",
-"est": false,
-"price": 72.99,
+"price": 37.49,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
-"nm": {
-"date": "2026-10-31",
+"lp": {
+"date": "2026-10-01",
 "est": false,
-"price": 199.98,
-"src": "TCGplayer sales: median of 10 sales in the last 90 days (ignored odd sale: $998.98)"
+"price": 129.5,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-10-27",
+"est": false,
+"price": 69.72,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-11-16",
+"est": false,
+"price": 219.87,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days (ignored odd sale: $998.98)"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
+"dmg": [
+3,
+29.0,
+59.99
+],
 "hp": [
 2,
 44.99,
 45.0
 ],
 "lp": [
-4,
-119.99,
-136.49
+2,
+129.0,
+129.99
 ],
 "mp": [
-3,
+2,
 66.45,
-73.99
+72.99
 ],
 "nm": [
-11,
-130.0,
+7,
+199.49,
 998.98
 ]
 },
-"last": "2026-10-31",
-"n": 20
+"last": "2026-11-24",
+"n": 16
 },
 "why": [
 "older card sales"
@@ -16265,6 +16846,33 @@
 "estimate"
 ]
 },
+"86091|reverse holofoil": {
+"card": "Hitmonchan (Reverse Holo) — Aquapolis 081/147",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-11",
+"est": false,
+"price": 34.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+34.99,
+34.99
+]
+},
+"last": "2026-11-11",
+"n": 1
+},
+"why": [
+"Flip Finder"
+]
+},
 "86110|1st edition holofoil": {
 "card": "Hitmontop (1st Edition Holo) — Neo Discovery 03/75",
 "checked": "2026-11-17",
@@ -16321,10 +16929,10 @@
 },
 "86118|1st edition holofoil": {
 "card": "Ho-oh (7) (1st Edition Holo) — Neo Revelation 07/64",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -16471,16 +17079,22 @@
 },
 "86122|reverse holofoil": {
 "card": "Ho-Oh (Reverse Holo) — EX Unseen Forces 27/115",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
+"dmg": {
+"date": "2026-12-06",
+"est": false,
+"price": 24.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
 "lp": {
-"date": "2026-10-27",
+"date": "2026-10-28",
 "est": false,
 "price": 200.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-21",
+"date": "2026-10-23",
 "est": false,
 "price": 119.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -16493,8 +17107,13 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
+"dmg": [
+1,
+24.99,
+24.99
+],
 "hp": [
 6,
 30.0,
@@ -16516,8 +17135,8 @@
 285.0
 ]
 },
-"last": "2026-11-21",
-"n": 9
+"last": "2026-12-06",
+"n": 10
 },
 "why": [
 "top flip"
@@ -16591,19 +17210,19 @@
 },
 "86127|holofoil": {
 "card": "Ho-Oh (Holo · Shiny) — Call of Legends SL5",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-31",
+"date": "2026-12-06",
 "est": false,
-"price": 155.0,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 230.0,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-13",
 "est": false,
 "price": 299.99,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-03",
@@ -16613,11 +17232,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-5,
-98.69,
+7,
+142.35,
 300.0
 ],
 "hp": [
@@ -16626,8 +17245,8 @@
 199.99
 ],
 "mp": [
-6,
-239.99,
+5,
+249.99,
 500.0
 ],
 "nm": [
@@ -16636,8 +17255,8 @@
 999.99
 ]
 },
-"last": "2026-11-13",
-"n": 15
+"last": "2026-12-06",
+"n": 16
 },
 "why": [
 "top flip"
@@ -16645,7 +17264,7 @@
 },
 "86197|1st edition holofoil": {
 "card": "Houndoom (4) (1st Edition Holo) — Neo Discovery 04/75",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-19",
@@ -16661,7 +17280,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "lp": [
 2,
@@ -16798,19 +17417,13 @@
 },
 "86199|holofoil": {
 "card": "Houndoom (H11) (Holo) — Aquapolis H11/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
-"dmg": {
-"date": "2026-09-08",
-"est": false,
-"price": 279.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
 "mp": {
-"date": "2026-11-24",
+"date": "2026-12-03",
 "est": false,
-"price": 550.0,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 600.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-09",
@@ -16820,15 +17433,10 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
-"dmg": [
-1,
-279.99,
-279.99
-],
 "mp": [
-2,
+3,
 500.0,
 600.0
 ],
@@ -16838,7 +17446,7 @@
 1571.99
 ]
 },
-"last": "2026-11-24",
+"last": "2026-12-03",
 "n": 4
 },
 "why": [
@@ -16847,10 +17455,10 @@
 },
 "86200|holofoil": {
 "card": "Houndoom (H11) (Holo) — Skyridge H11/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -17095,7 +17703,7 @@
 },
 "86313|reverse holofoil": {
 "card": "Jigglypuff (Reverse Holo) — Skyridge 068/144",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-11",
@@ -17103,15 +17711,15 @@
 "price": 239.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
-"nm": {
-"date": "2026-08-27",
+"mp": {
+"date": "2026-11-25",
 "est": false,
-"price": 299.99,
+"price": 179.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -17123,17 +17731,17 @@
 239.99,
 239.99
 ],
-"nm": [
+"mp": [
 1,
-299.99,
-299.99
+179.99,
+179.99
 ]
 },
-"last": "2026-10-28",
+"last": "2026-11-25",
 "n": 3
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "86325|reverse holofoil": {
@@ -17165,13 +17773,13 @@
 },
 "86327|holofoil": {
 "card": "Jirachi (Holo) — EX Deoxys 9/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-28",
+"date": "2026-11-26",
 "est": false,
-"price": 44.46,
-"src": "TCGplayer sales: median of 10 sales in the last 90 days"
+"price": 47.5,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-09-19",
@@ -17180,24 +17788,24 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-09-20",
+"date": "2026-11-28",
 "est": false,
-"price": 88.27,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 90.46,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-10,
+6,
 41.0,
-54.0
+80.0
 ],
 "hp": [
-3,
+5,
 64.99,
-79.99
+98.9
 ],
 "lp": [
 2,
@@ -17205,13 +17813,13 @@
 311.85
 ],
 "mp": [
-4,
+5,
 85.99,
-120.0
+99.99
 ]
 },
-"last": "2026-10-28",
-"n": 19
+"last": "2026-11-28",
+"n": 18
 },
 "why": [
 "older card sales"
@@ -18039,7 +18647,7 @@
 },
 "86555|holofoil": {
 "card": "Kyogre ex - 001 (Nintendo Power Magazine) (Holo) — Nintendo Promos 001",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-23",
@@ -18047,21 +18655,27 @@
 "price": 94.59,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
+"lp": {
+"date": "2026-11-25",
+"est": false,
+"price": 324.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
 "mp": {
-"date": "2026-09-28",
+"date": "2026-09-29",
 "est": false,
 "price": 164.74,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-09-10",
+"date": "2026-11-08",
 "est": false,
-"price": 344.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 372.5,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -18073,19 +18687,24 @@
 100.99,
 100.99
 ],
+"lp": [
+1,
+324.99,
+324.99
+],
 "mp": [
 1,
 164.74,
 164.74
 ],
 "nm": [
-1,
+2,
 344.99,
-344.99
+400.0
 ]
 },
-"last": "2026-10-23",
-"n": 4
+"last": "2026-11-25",
+"n": 6
 },
 "why": [
 "older card sales"
@@ -18093,7 +18712,7 @@
 },
 "86556|holofoil": {
 "card": "Kyogre ex (Holo) — EX Hidden Legends 94/101",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
@@ -18112,16 +18731,10 @@
 "est": true,
 "price": 83.22,
 "src": "Estimated: TCGplayer sales showed $132.50, above a better condition, so capped"
-},
-"nm": {
-"date": "2026-09-04",
-"est": false,
-"price": 280.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -18142,15 +18755,10 @@
 1,
 132.5,
 132.5
-],
-"nm": [
-1,
-280.0,
-280.0
 ]
 },
 "last": "2026-11-25",
-"n": 11
+"n": 10
 },
 "why": [
 "estimate"
@@ -18569,64 +19177,37 @@
 },
 "86671|reverse holofoil": {
 "card": "Latios (Delta Species · Reverse Holo) — EX Holon Phantoms 22/110",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-15",
+"date": "2026-11-08",
 "est": false,
-"price": 54.92,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"price": 45.95,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-07",
+"date": "2026-11-14",
 "est": false,
-"price": 181.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"mp": {
-"date": "2026-09-08",
-"est": false,
-"price": 79.99,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
-},
-"nm": {
-"date": "2026-09-07",
-"est": false,
-"price": 499.99,
+"price": 299.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-7,
-29.86,
-79.99
-],
-"hp": [
 2,
-54.98,
-54.99
+40.0,
+51.91
 ],
 "lp": [
 1,
-181.99,
-181.99
-],
-"mp": [
-5,
-79.96,
-125.0
-],
-"nm": [
-1,
-499.99,
-499.99
+299.99,
+299.99
 ]
 },
-"last": "2026-09-15",
-"n": 16
+"last": "2026-11-14",
+"n": 3
 },
 "why": [
 "older card sales"
@@ -18834,10 +19415,10 @@
 },
 "86734|1st edition holofoil": {
 "card": "Light Arcanine (1st Edition Holo) — Neo Destiny 012/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -18918,7 +19499,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -19163,25 +19744,19 @@
 },
 "86879|normal": {
 "card": "Lucario (Non-Holo) — Rumble 12",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-14",
 "est": false,
-"price": 147.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 150.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-11-11",
-"est": false,
-"price": 240.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"mp": {
-"date": "2026-09-07",
-"est": false,
-"price": 163.79,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"date": "2026-12-08",
+"est": true,
+"price": 279.99,
+"src": "Estimated: TCGplayer sales showed $1,109.39, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-11-03",
@@ -19191,22 +19766,17 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-144.99,
+1,
+150.0,
 150.0
 ],
 "lp": [
 1,
 240.0,
 240.0
-],
-"mp": [
-1,
-163.79,
-163.79
 ],
 "nm": [
 1,
@@ -19215,7 +19785,7 @@
 ]
 },
 "last": "2026-11-14",
-"n": 5
+"n": 3
 },
 "why": [
 "estimate"
@@ -19260,7 +19830,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -19429,7 +19999,7 @@
 },
 "86908|holofoil": {
 "card": "Lugia (Holo) — Secret Wonders 14/132",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
@@ -19438,16 +20008,16 @@
 "src": "TCGplayer sales: median of 19 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-22",
+"date": "2026-11-23",
 "est": false,
 "price": 334.98,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sales: $149.99, $70.00, $88.99)"
+"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $149.99)"
 },
 "mp": {
 "date": "2026-11-23",
 "est": false,
-"price": 53.75,
-"src": "TCGplayer sales: median of 9 sales in the last 90 days (ignored odd sale: $199.99)"
+"price": 54.25,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days (ignored odd sale: $199.99)"
 },
 "nm": {
 "date": "2026-09-13",
@@ -19457,7 +20027,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 19,
@@ -19470,13 +20040,13 @@
 49.9
 ],
 "lp": [
-8,
-70.0,
+6,
+149.99,
 338.98
 ],
 "mp": [
-10,
-49.99,
+8,
+50.0,
 199.99
 ],
 "nm": [
@@ -19486,10 +20056,10 @@
 ]
 },
 "last": "2026-11-25",
-"n": 50
+"n": 46
 },
 "why": [
-"older card sales"
+"top flip"
 ]
 },
 "86909|holofoil": {
@@ -19624,16 +20194,16 @@
 },
 "86911|holofoil": {
 "card": "Lugia (Holo · Shiny) — Call of Legends SL7",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-13",
 "est": false,
-"price": 229.9,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 236.22,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-17",
+"date": "2026-10-19",
 "est": false,
 "price": 650.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -19646,11 +20216,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-229.89,
+2,
+229.9,
 242.54
 ],
 "hp": [
@@ -19669,8 +20239,8 @@
 599.99
 ]
 },
-"last": "2026-10-17",
-"n": 7
+"last": "2026-10-19",
+"n": 6
 },
 "why": [
 "estimate"
@@ -19678,25 +20248,25 @@
 },
 "86916|holofoil": {
 "card": "Lugia EX (Full Art) — Plasma Storm 134/135",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-05",
+"date": "2026-11-29",
 "est": false,
-"price": 199.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $600.00)"
+"price": 249.49,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days (ignored odd sale: $600.00)"
 },
 "lp": {
-"date": "2026-10-03",
+"date": "2026-10-01",
 "est": false,
-"price": 1849.99,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $899.98)"
+"price": 944.49,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $2,800.00)"
 },
 "mp": {
 "date": "2026-10-05",
-"est": false,
-"price": 1499.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"est": true,
+"price": 944.49,
+"src": "Estimated: TCGplayer sales showed $1,499.99, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-11-28",
@@ -19706,10 +20276,10 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+5,
 199.71,
 600.0
 ],
@@ -19734,8 +20304,8 @@
 3999.99
 ]
 },
-"last": "2026-11-28",
-"n": 17
+"last": "2026-11-29",
+"n": 18
 },
 "why": [
 "top flip"
@@ -19835,7 +20405,7 @@
 },
 "86958|holofoil": {
 "card": "Machamp (H15) (Holo) — Skyridge H15/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
 "date": "2026-10-03",
@@ -19851,7 +20421,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "mp": [
 1,
@@ -19873,16 +20443,16 @@
 },
 "86959|reverse holofoil": {
 "card": "Machamp (16) (Reverse Holo) — Skyridge 016/144",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
 },
 "why": [
-"sleeper"
+"Flip Finder"
 ]
 },
 "87024|reverse holofoil": {
@@ -19990,25 +20560,25 @@
 },
 "87027|reverse holofoil": {
 "card": "Magikarp (Reverse Holo) — EX Team Rocket Returns 65/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-07",
+"date": "2026-12-06",
 "est": false,
 "price": 94.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-22",
+"date": "2026-12-06",
 "est": false,
-"price": 159.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 229.99,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-11",
-"est": true,
-"price": 159.99,
-"src": "Estimated: TCGplayer sales showed $189.98, above a better condition, so capped"
+"date": "2026-12-06",
+"est": false,
+"price": 189.98,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-17",
@@ -20018,25 +20588,25 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
+3,
 94.99,
-94.99
+100.0
 ],
 "hp": [
-3,
+6,
 70.0,
-119.99
+120.0
 ],
 "lp": [
-1,
+2,
 159.99,
-159.99
+299.99
 ],
 "mp": [
-7,
+8,
 124.51,
 205.0
 ],
@@ -20046,8 +20616,8 @@
 599.99
 ]
 },
-"last": "2026-11-21",
-"n": 13
+"last": "2026-12-06",
+"n": 20
 },
 "why": [
 "estimate"
@@ -20055,50 +20625,50 @@
 },
 "87028|reverse holofoil": {
 "card": "Magikarp (Reverse Holo) — EX Deoxys 64/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-08-28",
+"date": "2026-11-12",
 "est": false,
-"price": 49.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 47.33,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-19",
+"date": "2026-11-12",
 "est": false,
 "price": 109.1,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-27",
+"date": "2026-10-29",
 "est": false,
 "price": 89.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-10-10",
+"date": "2026-11-13",
 "est": false,
-"price": 259.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 267.5,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-49.0,
-49.0
+3,
+47.32,
+47.33
 ],
 "hp": [
-3,
-38.8,
-68.98
+2,
+56.99,
+57.98
 ],
 "lp": [
-5,
+3,
 84.17,
-133.99
+199.99
 ],
 "mp": [
 1,
@@ -20106,12 +20676,12 @@
 89.99
 ],
 "nm": [
-1,
+2,
 259.99,
-259.99
+275.0
 ]
 },
-"last": "2026-10-31",
+"last": "2026-11-19",
 "n": 11
 },
 "why": [
@@ -20163,45 +20733,67 @@
 },
 "87038|reverse holofoil": {
 "card": "Magikarp (Delta Species) (Reverse Holo) — EX Holon Phantoms 69/110",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"lp": {
-"date": "2026-10-28",
+"dmg": {
+"date": "2026-11-25",
 "est": false,
-"price": 119.99,
+"price": 42.0,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
+"lp": {
+"date": "2026-11-12",
+"est": false,
+"price": 129.1,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-06",
+"est": false,
+"price": 75.69,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
 "nm": {
-"date": "2026-10-11",
+"date": "2026-10-09",
 "est": false,
 "price": 181.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
+"dmg": [
+3,
+41.99,
+42.0
+],
 "hp": [
-1,
-53.72,
+4,
+49.67,
 53.72
 ],
 "lp": [
 3,
-114.99,
-166.24
+129.1,
+175.0
+],
+"mp": [
+1,
+75.69,
+75.69
 ],
 "nm": [
-3,
-145.4,
-250.0
+1,
+181.0,
+181.0
 ]
 },
-"last": "2026-10-28",
-"n": 7
+"last": "2026-12-06",
+"n": 12
 },
 "why": [
-"top flip"
+"older card sales"
 ]
 },
 "87121|holofoil": {
@@ -20320,10 +20912,10 @@
 },
 "87291|reverse holofoil": {
 "card": "Meganium (Reverse Holo) — EX Unseen Forces 9/115",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
-"date": "2026-10-04",
+"date": "2026-10-02",
 "est": false,
 "price": 31.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -20336,12 +20928,12 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
-19.83,
-19.83
+22.15,
+22.15
 ],
 "mp": [
 1,
@@ -20354,7 +20946,7 @@
 79.99
 ]
 },
-"last": "2026-10-04",
+"last": "2026-11-30",
 "n": 4
 },
 "why": [
@@ -20364,13 +20956,13 @@
 },
 "87325|holofoil": {
 "card": "Meowth (Secret Rare · Holo) — Noble Victories 102/101",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-03",
 "est": false,
-"price": 69.0,
-"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+"price": 82.0,
+"src": "TCGplayer sales: median of 6 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-09-24",
@@ -20381,20 +20973,20 @@
 "nm": {
 "date": "2026-09-22",
 "est": false,
-"price": 96.58,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 96.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
-2,
-54.99,
+3,
+27.4,
 59.99
 ],
 "lp": [
-7,
+6,
 60.79,
 125.98
 ],
@@ -20404,13 +20996,13 @@
 79.99
 ],
 "nm": [
-2,
+1,
 96.0,
-97.15
+96.0
 ]
 },
-"last": "2026-11-03",
-"n": 15
+"last": "2026-12-04",
+"n": 14
 },
 "why": [
 "top flip"
@@ -20548,21 +21140,10 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
-"c": {
-"dmg": [
-1,
-172.1,
-172.1
-],
-"lp": [
-1,
-525.0,
-525.0
-]
-},
-"last": "2026-08-15",
-"n": 2
+"at": "2026-12-08",
+"c": {},
+"last": null,
+"n": 0
 },
 "why": [
 "older card sales"
@@ -20803,7 +21384,7 @@
 },
 "87406|holofoil": {
 "card": "Mew (Promo · Holo) — Black and White Promos BW98",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-20",
@@ -20819,7 +21400,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 2,
@@ -20846,7 +21427,7 @@
 },
 "87407|holofoil": {
 "card": "Mew (Holo · Delta Species) — POP Series 5 003/017",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-11",
@@ -20861,14 +21442,14 @@
 "src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-12",
+"date": "2026-10-13",
 "est": false,
 "price": 300.0,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -20876,8 +21457,8 @@
 225.0
 ],
 "hp": [
-3,
-244.99,
+2,
+259.59,
 265.0
 ],
 "lp": [
@@ -20886,13 +21467,13 @@
 699.99
 ],
 "mp": [
-6,
-278.08,
+5,
+283.75,
 429.99
 ]
 },
 "last": "2026-11-16",
-"n": 18
+"n": 16
 },
 "why": [
 "estimate"
@@ -20900,7 +21481,7 @@
 },
 "87407|normal": {
 "card": "Mew (Delta Species) (Non-Holo) — POP Series 5 003/017",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-10",
@@ -20915,18 +21496,18 @@
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-19",
+"date": "2026-10-21",
 "est": false,
 "price": 309.94,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-60.01,
+1,
+374.99,
 374.99
 ],
 "hp": [
@@ -20946,7 +21527,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 8
+"n": 7
 },
 "why": [
 "estimate"
@@ -21008,42 +21589,53 @@
 },
 "87412|holofoil": {
 "card": "Mew EX (120 Full Art) (Holo) — Dragons Exalted 120/124",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-05",
+"date": "2026-11-27",
 "est": false,
 "price": 129.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-11-17",
+"est": false,
+"price": 445.49,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-12",
+"date": "2026-11-28",
 "est": false,
-"price": 273.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 275.99,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+7,
 128.99,
-150.0
+179.99
 ],
 "hp": [
 1,
-241.49,
-241.49
+241.97,
+241.97
+],
+"lp": [
+1,
+445.49,
+445.49
 ],
 "mp": [
-2,
+4,
 260.0,
 286.99
 ]
 },
-"last": "2026-10-12",
-"n": 7
+"last": "2026-11-28",
+"n": 13
 },
 "why": [
 "estimate"
@@ -21051,7 +21643,7 @@
 },
 "87418|holofoil": {
 "card": "Mewtwo (20) (Holo) — Expedition 020/165",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-24",
@@ -21073,7 +21665,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -21382,7 +21974,7 @@
 },
 "87425|reverse holofoil": {
 "card": "Mewtwo (Delta Species) (Reverse Holo) — EX Delta Species 12/113",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-18",
@@ -21397,14 +21989,14 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-12",
+"date": "2026-10-13",
 "est": false,
 "price": 243.33,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -21426,12 +22018,12 @@
 "n": 6
 },
 "why": [
-"top flip"
+"estimate"
 ]
 },
 "87426|reverse holofoil": {
 "card": "Mewtwo (Delta Species) (Reverse Holo) — EX Holon Phantoms 24/110",
-"checked": "2026-11-12",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-25",
@@ -21440,20 +22032,20 @@
 "src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-24",
+"date": "2026-12-01",
 "est": false,
-"price": 307.65,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 267.96,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-09",
-"est": false,
-"price": 320.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"date": "2026-11-21",
+"est": true,
+"price": 267.96,
+"src": "Estimated: TCGplayer sales showed $315.00, above a better condition, so capped"
 }
 },
 "sales": {
-"at": "2026-11-12",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -21461,26 +22053,26 @@
 140.49
 ],
 "lp": [
-2,
+3,
 215.31,
 399.99
 ],
 "mp": [
-4,
-300.0,
+5,
+289.99,
 325.99
 ]
 },
-"last": "2026-11-09",
-"n": 10
+"last": "2026-12-01",
+"n": 12
 },
 "why": [
-"older card sales"
+"estimate"
 ]
 },
 "87427|holofoil": {
 "card": "Mewtwo Star (Holo) — EX Holon Phantoms 103/110",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "nm": {
 "date": "2026-10-05",
@@ -21490,7 +22082,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "nm": [
 1,
@@ -21507,19 +22099,19 @@
 },
 "87428|holofoil": {
 "card": "Mewtwo ex (Holo) — EX Ruby and Sapphire 101/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-28",
+"date": "2026-12-01",
 "est": false,
-"price": 89.68,
-"src": "TCGplayer sales: median of 13 sales in the last 90 days (ignored odd sale: $272.98)"
+"price": 99.99,
+"src": "TCGplayer sales: median of 10 sales in the last 90 days (ignored odd sale: $272.98)"
 },
 "lp": {
-"date": "2026-11-27",
+"date": "2026-11-29",
 "est": false,
-"price": 325.56,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"price": 301.12,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-11-18",
@@ -21535,20 +22127,20 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-14,
+11,
 79.99,
 272.98
 ],
 "hp": [
-6,
+5,
 80.0,
 192.5
 ],
 "lp": [
-6,
+5,
 290.0,
 498.5
 ],
@@ -21563,8 +22155,8 @@
 1167.22
 ]
 },
-"last": "2026-11-28",
-"n": 32
+"last": "2026-12-01",
+"n": 27
 },
 "why": [
 "top flip"
@@ -21772,6 +22364,71 @@
 },
 "why": [
 "older card sales"
+]
+},
+"87456|reverse holofoil": {
+"card": "Milotic (Shiny) (Reverse Holo) — Supreme Victors SH7",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-02",
+"est": false,
+"price": 98.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-10-05",
+"est": false,
+"price": 199.98,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"mp": {
+"date": "2026-11-20",
+"est": false,
+"price": 100.13,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-11-25",
+"est": false,
+"price": 306.62,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+2,
+76.0,
+120.0
+],
+"hp": [
+3,
+89.78,
+97.08
+],
+"lp": [
+3,
+127.17,
+199.99
+],
+"mp": [
+5,
+92.75,
+100.56
+],
+"nm": [
+2,
+299.49,
+313.76
+]
+},
+"last": "2026-11-27",
+"n": 15
+},
+"why": [
+"estimate"
 ]
 },
 "87460|holofoil": {
@@ -21999,10 +22656,10 @@
 },
 "87556|holofoil": {
 "card": "Moltres (H20) (Holo) — Skyridge H20/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -22461,7 +23118,7 @@
 },
 "87770|reverse holofoil": {
 "card": "Ninetales (Reverse Holo) — EX Emerald 38/106",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-13",
@@ -22476,20 +23133,20 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-10-27",
+"date": "2026-11-25",
 "est": true,
 "price": 110.0,
-"src": "Estimated: TCGplayer sales showed $124.99, above a better condition, so capped"
+"src": "Estimated: TCGplayer sales showed $135.00, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-09-29",
 "est": false,
-"price": 176.49,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 200.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -22498,8 +23155,8 @@
 ],
 "hp": [
 1,
-105.0,
-105.0
+104.99,
+104.99
 ],
 "lp": [
 1,
@@ -22507,21 +23164,21 @@
 110.0
 ],
 "mp": [
-1,
+3,
 124.99,
-124.99
+139.99
 ],
 "nm": [
-2,
-152.98,
+1,
+200.0,
 200.0
 ]
 },
-"last": "2026-10-27",
-"n": 6
+"last": "2026-11-28",
+"n": 7
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "87771|reverse holofoil": {
@@ -22901,37 +23558,26 @@
 },
 "88011|1st edition holofoil": {
 "card": "Pichu (1st Edition Holo) — Neo Genesis 012/111",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
-"date": "2026-11-30",
-"est": true,
-"price": 14.74,
-"src": "Estimated from the other conditions' TCGplayer sales (the only MP sale was odd: $213.64)"
-},
-"nm": {
-"date": "2026-11-30",
-"est": true,
-"price": 550.62,
-"src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $38.00)"
+"date": "2026-09-19",
+"est": false,
+"price": 213.64,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "mp": [
 1,
 213.64,
 213.64
-],
-"nm": [
-1,
-38.0,
-38.0
 ]
 },
-"last": "2026-09-20",
-"n": 2
+"last": "2026-09-19",
+"n": 1
 },
 "why": [
 "estimate",
@@ -23194,25 +23840,25 @@
 },
 "88073|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — EX Sandstorm 72/100",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-25",
+"date": "2026-10-24",
 "est": false,
-"price": 30.11,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 30.23,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-19",
+"date": "2026-10-20",
 "est": false,
-"price": 79.98,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days (ignored odd sale: $37.49)"
+"price": 88.86,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-16",
 "est": false,
-"price": 80.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 80.2,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-09-29",
@@ -23222,21 +23868,21 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+3,
 29.99,
 39.97
 ],
 "lp": [
-6,
-37.49,
+2,
+70.72,
 107.0
 ],
 "mp": [
-3,
-50.0,
+2,
+80.0,
 80.4
 ],
 "nm": [
@@ -23245,8 +23891,8 @@
 320.0
 ]
 },
-"last": "2026-10-25",
-"n": 15
+"last": "2026-10-24",
+"n": 9
 },
 "why": [
 "older card sales"
@@ -23254,16 +23900,16 @@
 },
 "88074|normal": {
 "card": "Pikachu (Non-Holo) — Skyridge 084/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-11",
+"date": "2026-12-03",
 "est": false,
-"price": 117.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 105.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-09-10",
+"date": "2026-09-12",
 "est": false,
 "price": 129.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -23272,7 +23918,7 @@
 "date": "2026-10-18",
 "est": true,
 "price": 129.99,
-"src": "Estimated: TCGplayer sales showed $160.00, above a better condition, so capped"
+"src": "Estimated: TCGplayer sales showed $170.00, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-11-04",
@@ -23282,11 +23928,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
-105.0,
+3,
+104.99,
 130.0
 ],
 "hp": [
@@ -23300,8 +23946,8 @@
 129.99
 ],
 "mp": [
-5,
-99.99,
+4,
+159.99,
 180.98
 ],
 "nm": [
@@ -23310,7 +23956,7 @@
 350.75
 ]
 },
-"last": "2026-11-13",
+"last": "2026-12-03",
 "n": 16
 },
 "why": [
@@ -23329,7 +23975,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -23340,10 +23986,10 @@
 },
 "88077|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — EX Team Magma vs Team Aqua 43/95",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-29",
+"date": "2026-09-30",
 "est": false,
 "price": 123.28,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -23356,17 +24002,12 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
 123.28,
 123.28
-],
-"hp": [
-1,
-44.1,
-44.1
 ],
 "lp": [
 3,
@@ -23375,52 +24016,41 @@
 ]
 },
 "last": "2026-10-14",
-"n": 5
+"n": 4
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "88078|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — EX FireRed & LeafGreen 74/112",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-09-27",
 "est": false,
-"price": 182.57,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sales: $29.99, $54.15)"
-},
-"mp": {
-"date": "2026-09-08",
-"est": false,
-"price": 99.98,
+"price": 190.16,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-10-17",
+"date": "2026-10-16",
 "est": false,
 "price": 394.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "hp": [
-1,
+3,
 45.0,
-45.0
+50.4
 ],
 "lp": [
-4,
-29.99,
-190.16
-],
-"mp": [
 1,
-99.98,
-99.98
+190.16,
+190.16
 ],
 "nm": [
 1,
@@ -23428,28 +24058,28 @@
 394.99
 ]
 },
-"last": "2026-10-17",
-"n": 7
+"last": "2026-12-05",
+"n": 5
 },
 "why": [
-"estimate"
+"older card sales"
 ]
 },
 "88080|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — EX Emerald 60/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-17",
 "est": false,
-"price": 130.83,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 129.99,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "mp": {
 "date": "2026-10-24",
 "est": false,
-"price": 199.39,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 198.78,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
 "date": "2026-09-18",
@@ -23459,17 +24089,17 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+3,
 129.99,
 140.0
 ],
 "mp": [
-2,
+1,
 198.78,
-200.0
+198.78
 ],
 "nm": [
 1,
@@ -23478,7 +24108,7 @@
 ]
 },
 "last": "2026-11-17",
-"n": 7
+"n": 5
 },
 "why": [
 "estimate"
@@ -23486,40 +24116,40 @@
 },
 "88082|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — EX Holon Phantoms 78/110",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-28",
+"date": "2026-11-27",
 "est": false,
-"price": 55.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 64.86,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-27",
+"date": "2026-11-13",
 "est": false,
-"price": 160.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 164.0,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-29",
+"date": "2026-11-09",
 "est": false,
 "price": 81.33,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-10",
+"date": "2026-10-09",
 "est": false,
 "price": 379.97,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
+8,
 55.0,
-55.0
+71.5
 ],
 "hp": [
 1,
@@ -23527,14 +24157,14 @@
 91.0
 ],
 "lp": [
-3,
+4,
 160.0,
-168.0
+175.0
 ],
 "mp": [
-5,
-45.62,
-110.0
+3,
+77.0,
+92.95
 ],
 "nm": [
 3,
@@ -23542,8 +24172,8 @@
 415.0
 ]
 },
-"last": "2026-10-29",
-"n": 13
+"last": "2026-11-27",
+"n": 19
 },
 "why": [
 "older card sales"
@@ -23670,27 +24300,27 @@
 },
 "88085|holofoil": {
 "card": "Pikachu (Holo) — POP Series 5 012/017",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-14",
+"date": "2026-11-15",
 "est": false,
 "price": 250.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $123.74)"
 },
 "lp": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 748.72,
+"price": 755.13,
 "src": "Estimated from the other conditions' TCGplayer sales (the only LP sale was odd: $155.00)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-249.98,
+4,
+123.74,
 250.0
 ],
 "hp": [
@@ -23704,8 +24334,8 @@
 155.0
 ]
 },
-"last": "2026-11-14",
-"n": 5
+"last": "2026-12-03",
+"n": 6
 },
 "why": [
 "estimate",
@@ -23822,40 +24452,29 @@
 },
 "88097|reverse holofoil": {
 "card": "Pikachu (Reverse Holo) — Undaunted 61/90",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"dmg": {
-"date": "2026-11-05",
-"est": true,
-"price": 50.26,
-"src": "Estimated from the other conditions' TCGplayer sales (the only DMG sale was odd: $20.00)"
-},
 "mp": {
 "date": "2026-10-27",
 "est": false,
-"price": 100.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 102.99,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"dmg": [
-1,
-20.0,
-20.0
-],
 "mp": [
-4,
-75.0,
+2,
+99.99,
 105.99
 ]
 },
 "last": "2026-10-27",
-"n": 5
+"n": 2
 },
 "why": [
-"estimate"
+"older card sales"
 ]
 },
 "88108|reverse holofoil": {
@@ -24147,7 +24766,7 @@
 },
 "88432|reverse holofoil": {
 "card": "Psyduck (Reverse Holo) — EX Sandstorm 73/100",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-04",
@@ -24169,7 +24788,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 5,
@@ -24201,7 +24820,7 @@
 },
 "88436|reverse holofoil": {
 "card": "Psyduck (Reverse Holo) — EX Team Magma vs Team Aqua 44/95",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-18",
@@ -24223,7 +24842,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -24250,7 +24869,7 @@
 },
 "88437|reverse holofoil": {
 "card": "Psyduck (Reverse Holo) — EX Team Rocket Returns 70/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-15",
@@ -24259,14 +24878,14 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-11-09",
+"date": "2026-11-29",
 "est": false,
-"price": 275.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 312.5,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -24279,13 +24898,13 @@
 133.0
 ],
 "mp": [
-1,
+2,
 275.0,
-275.0
+349.99
 ]
 },
-"last": "2026-11-09",
-"n": 3
+"last": "2026-11-29",
+"n": 4
 },
 "why": [
 "estimate"
@@ -24700,10 +25319,10 @@
 },
 "88502|holofoil": {
 "card": "Raichu (H25) (Holo) — Skyridge H25/H32",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -24714,10 +25333,10 @@
 },
 "88503|reverse holofoil": {
 "card": "Raichu (27) (Reverse Holo) — Skyridge 027/144",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -24972,7 +25591,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -25223,7 +25842,7 @@
 },
 "88626|normal": {
 "card": "Rayquaza (Non-Holo) — EX Emerald 9/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-10-23",
@@ -25245,7 +25864,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "lp": [
 2,
@@ -25272,7 +25891,7 @@
 },
 "88626|reverse holofoil": {
 "card": "Rayquaza (Reverse Holo) — EX Emerald 9/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
 "date": "2026-10-04",
@@ -25282,7 +25901,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "mp": [
 1,
@@ -25300,63 +25919,63 @@
 },
 "88627|holofoil": {
 "card": "Rayquaza (Holo) — Legends Awakened 14/146",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-25",
+"date": "2026-12-06",
 "est": false,
-"price": 31.29,
-"src": "TCGplayer sales: median of 15 sales in the last 90 days"
+"price": 32.5,
+"src": "TCGplayer sales: median of 17 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-23",
-"est": false,
-"price": 223.99,
-"src": "TCGplayer sales: median of 8 sales in the last 90 days (ignored odd sale: $60.37)"
+"date": "2026-11-06",
+"est": true,
+"price": 191.82,
+"src": "Estimated: TCGplayer sales showed $223.74, above a better condition, so capped"
 },
 "mp": {
-"date": "2026-10-11",
+"date": "2026-12-01",
 "est": false,
-"price": 59.0,
-"src": "TCGplayer sales: median of 10 sales in the last 90 days"
+"price": 75.0,
+"src": "TCGplayer sales: median of 13 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-09-29",
-"est": false,
-"price": 450.0,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"date": "2026-12-08",
+"est": true,
+"price": 191.82,
+"src": "Estimated from the other conditions' TCGplayer sales (the only NM sales were odd: $599.99, $599.99)"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-15,
+17,
 22.33,
 48.0
 ],
 "hp": [
-8,
+7,
 38.44,
 65.29
 ],
 "lp": [
-9,
+7,
 60.37,
 279.99
 ],
 "mp": [
-10,
+13,
 50.0,
 100.0
 ],
 "nm": [
-4,
-290.0,
+2,
+599.99,
 599.99
 ]
 },
-"last": "2026-11-02",
+"last": "2026-12-06",
 "n": 46
 },
 "why": [
@@ -25365,19 +25984,19 @@
 },
 "88628|holofoil": {
 "card": "Rayquaza (Holo) — Call of Legends 20/95",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-17",
+"date": "2026-10-16",
 "est": false,
 "price": 40.97,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days (ignored odd sales: $133.40, $135.00, $134.20)"
+"src": "TCGplayer sales: median of 4 sales in the last 90 days (ignored odd sales: $133.40, $133.71, $135.00)"
 },
 "lp": {
 "date": "2026-09-14",
 "est": false,
-"price": 274.06,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $107.24)"
+"price": 277.03,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $107.24)"
 },
 "mp": {
 "date": "2026-11-25",
@@ -25386,14 +26005,14 @@
 "src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-11-15",
+"date": "2026-11-14",
 "est": false,
 "price": 888.87,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 9,
@@ -25401,7 +26020,7 @@
 150.0
 ],
 "lp": [
-4,
+3,
 107.24,
 280.0
 ],
@@ -25411,22 +26030,21 @@
 425.0
 ],
 "nm": [
-6,
+5,
 888.87,
-903.99
+888.88
 ]
 },
 "last": "2026-11-25",
-"n": 26
+"n": 24
 },
 "why": [
-"estimate",
 "top flip"
 ]
 },
 "88628|reverse holofoil": {
 "card": "Rayquaza (Reverse Holo) — Call of Legends 20/95",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-25",
@@ -25448,7 +26066,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -25523,7 +26141,7 @@
 },
 "88633|holofoil": {
 "card": "Rayquaza (Delta Species) (Holo) — EX Delta Species 13/113",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-02",
@@ -25545,17 +26163,12 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 7,
 45.49,
 139.99
-],
-"hp": [
-1,
-89.99,
-89.99
 ],
 "mp": [
 4,
@@ -25569,7 +26182,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 13
+"n": 12
 },
 "why": [
 "top flip"
@@ -25642,25 +26255,19 @@
 },
 "88634|reverse holofoil": {
 "card": "Rayquaza (Reverse Holo · Delta Species) — EX Holon Phantoms 16/110",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-20",
 "est": false,
-"price": 199.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 210.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-09-14",
 "est": false,
 "price": 388.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
-},
-"mp": {
-"date": "2026-09-05",
-"est": true,
-"price": 388.0,
-"src": "Estimated: TCGplayer sales showed $499.99, above a better condition, so capped"
 },
 "nm": {
 "date": "2026-10-01",
@@ -25670,11 +26277,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-120.0,
+2,
+199.99,
 220.0
 ],
 "hp": [
@@ -25687,11 +26294,6 @@
 388.0,
 388.0
 ],
-"mp": [
-1,
-499.99,
-499.99
-],
 "nm": [
 1,
 961.99,
@@ -25699,7 +26301,7 @@
 ]
 },
 "last": "2026-10-20",
-"n": 9
+"n": 7
 },
 "why": [
 "estimate",
@@ -25708,7 +26310,7 @@
 },
 "88635|reverse holofoil": {
 "card": "Rayquaza (Reverse Holo · Delta Species) — EX Holon Phantoms 26/110",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-23",
@@ -25723,14 +26325,14 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-09-27",
+"date": "2026-09-26",
 "est": false,
 "price": 274.95,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 4,
@@ -26011,13 +26613,13 @@
 },
 "88642|holofoil": {
 "card": "Rayquaza ex (Holo) — EX Dragon 97/97",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
 "est": false,
-"price": 199.99,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 201.99,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-30",
@@ -26033,15 +26635,15 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-5,
+4,
 173.38,
 225.0
 ],
 "hp": [
-2,
+3,
 230.0,
 241.99
 ],
@@ -26056,7 +26658,7 @@
 699.99
 ]
 },
-"last": "2026-11-25",
+"last": "2026-12-01",
 "n": 12
 },
 "why": [
@@ -26065,7 +26667,7 @@
 },
 "88643|holofoil": {
 "card": "Rayquaza ex (Holo) — EX Deoxys 102/107",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-09",
@@ -26086,14 +26688,14 @@
 "src": "Estimated: TCGplayer sales showed $449.95, above a better condition, so capped"
 },
 "nm": {
-"date": "2026-11-23",
+"date": "2026-12-02",
 "est": false,
-"price": 843.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 818.75,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -26111,13 +26713,13 @@
 499.99
 ],
 "nm": [
-1,
-843.0,
+2,
+794.5,
 843.0
 ]
 },
-"last": "2026-11-28",
-"n": 9
+"last": "2026-12-02",
+"n": 10
 },
 "why": [
 "estimate",
@@ -26191,53 +26793,53 @@
 },
 "88647|holofoil": {
 "card": "Rayquaza ex (Delta Species) (Holo) — EX Dragon Frontiers 97/101",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-01",
+"date": "2026-11-25",
 "est": false,
 "price": 144.24,
-"src": "TCGplayer sales: median of 9 sales in the last 90 days"
+"src": "TCGplayer sales: median of 10 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-16",
+"date": "2026-11-28",
 "est": false,
-"price": 380.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 375.44,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-11",
+"date": "2026-11-27",
 "est": false,
-"price": 299.99,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"price": 287.49,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-9,
+10,
 107.27,
-167.99
+175.0
 ],
 "hp": [
-2,
-14.88,
+1,
+93.93,
 93.93
 ],
 "lp": [
-3,
+4,
 305.0,
 499.99
 ],
 "mp": [
-6,
+8,
 269.54,
 325.0
 ]
 },
-"last": "2026-11-11",
-"n": 20
+"last": "2026-11-28",
+"n": 23
 },
 "why": [
 "estimate"
@@ -26245,13 +26847,13 @@
 },
 "88648|holofoil": {
 "card": "Rayquaza EX (123 Full Art) (Holo) — Dragons Exalted 123/124",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-09",
 "est": false,
-"price": 149.99,
-"src": "TCGplayer sales: median of 5 sales in the last 90 days"
+"price": 162.5,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-11-16",
@@ -26267,15 +26869,15 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-5,
-106.97,
+4,
+140.0,
 179.2
 ],
 "hp": [
-3,
+4,
 150.0,
 203.31
 ],
@@ -26290,7 +26892,7 @@
 338.49
 ]
 },
-"last": "2026-11-25",
+"last": "2026-11-29",
 "n": 12
 },
 "why": [
@@ -26577,13 +27179,13 @@
 },
 "88785|holofoil": {
 "card": "Rocket's Raikou ex (Holo) — EX Deoxys 108/107",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-08",
+"date": "2026-11-25",
 "est": false,
-"price": 117.5,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 119.99,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-11-03",
@@ -26593,12 +27195,12 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+5,
 104.99,
-125.99
+139.99
 ],
 "hp": [
 2,
@@ -26611,8 +27213,8 @@
 339.97
 ]
 },
-"last": "2026-11-08",
-"n": 9
+"last": "2026-11-25",
+"n": 10
 },
 "why": [
 "estimate"
@@ -26620,7 +27222,7 @@
 },
 "88787|holofoil": {
 "card": "Rocket's Scizor ex (Holo) — EX Team Rocket Returns 101/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-26",
@@ -26636,7 +27238,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -26775,7 +27377,7 @@
 },
 "88800|1st edition holofoil": {
 "card": "Rocket's Zapdos (1st Edition Holo) — Gym Challenge 015/132",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-16",
@@ -26790,14 +27392,14 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-11-30",
+"date": "2026-12-08",
 "est": true,
-"price": 709.91,
+"price": 707.36,
 "src": "Estimated from the other conditions' TCGplayer sales (the only NM sale was odd: $226.11)"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
@@ -26824,13 +27426,13 @@
 },
 "88801|holofoil": {
 "card": "Rocket's Zapdos ex (Holo) — EX Team Rocket Returns 106/109",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-11-02",
+"date": "2026-11-03",
 "est": false,
-"price": 179.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 195.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
 "date": "2026-09-25",
@@ -26840,11 +27442,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-179.99,
+1,
+195.99,
 195.99
 ],
 "nm": [
@@ -26853,8 +27455,8 @@
 1079.99
 ]
 },
-"last": "2026-11-02",
-"n": 4
+"last": "2026-11-03",
+"n": 2
 },
 "why": [
 "top flip"
@@ -26895,10 +27497,10 @@
 },
 "88866|1st edition holofoil": {
 "card": "Sabrina's Alakazam (1st Edition Holo) — Gym Challenge 016/132",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
-"date": "2026-11-06",
+"date": "2026-11-08",
 "est": false,
 "price": 258.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -26917,7 +27519,7 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "lp": [
 1,
@@ -26935,7 +27537,7 @@
 350.0
 ]
 },
-"last": "2026-11-06",
+"last": "2026-11-08",
 "n": 6
 },
 "why": [
@@ -26944,7 +27546,7 @@
 },
 "88875|1st edition": {
 "card": "Sabrina's Gengar (1st Edition) — Gym Challenge 029/132",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "nm": {
 "date": "2026-10-18",
@@ -26954,7 +27556,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 2,
@@ -26971,7 +27573,7 @@
 "n": 3
 },
 "why": [
-"estimate"
+"top flip"
 ]
 },
 "88895|holofoil": {
@@ -27036,19 +27638,19 @@
 },
 "88902|reverse holofoil": {
 "card": "Salamence (Delta Species) (Reverse Holo) — EX Delta Species 14/113",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-28",
+"date": "2026-11-28",
 "est": false,
-"price": 34.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days (ignored odd sale: $18.00)"
+"price": 32.5,
+"src": "TCGplayer sales: median of 8 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-03",
+"date": "2026-11-06",
 "est": false,
-"price": 78.67,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 79.88,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-15",
@@ -27058,22 +27660,22 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-2,
+8,
 18.0,
 34.99
 ],
 "hp": [
-1,
+4,
 36.99,
-36.99
+48.0
 ],
 "mp": [
-1,
+3,
 78.67,
-78.67
+90.0
 ],
 "nm": [
 1,
@@ -27081,8 +27683,8 @@
 300.0
 ]
 },
-"last": "2026-11-03",
-"n": 5
+"last": "2026-11-28",
+"n": 16
 },
 "why": [
 "older card sales"
@@ -27090,45 +27692,57 @@
 },
 "88903|holofoil": {
 "card": "Salamence ex (Holo) — EX Deoxys 103/107",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-09-08",
+"date": "2026-11-25",
 "est": false,
-"price": 44.59,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days (ignored odd sale: $20.99)"
+"price": 40.0,
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-09-20",
 "est": false,
 "price": 180.0,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"mp": {
+"date": "2026-11-26",
+"est": false,
+"price": 180.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
+7,
 20.99,
-44.59
+43.96
 ],
 "hp": [
 2,
 89.25,
-95.0
+99.99
 ],
 "lp": [
 1,
 180.0,
 180.0
+],
+"mp": [
+2,
+180.0,
+180.0
 ]
 },
-"last": "2026-10-29",
-"n": 7
+"last": "2026-11-27",
+"n": 12
 },
 "why": [
-"estimate"
+"estimate",
+"top flip"
 ]
 },
 "88950|holofoil": {
@@ -27229,6 +27843,56 @@
 "older card sales"
 ]
 },
+"88956|1st edition holofoil": {
+"card": "Scizor (10) (1st Edition Holo) — Neo Discovery 10/75",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-09",
+"est": false,
+"price": 98.79,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"lp": {
+"date": "2026-10-29",
+"est": true,
+"price": 246.0,
+"src": "Estimated: TCGplayer sales showed $293.99, above a better condition, so capped"
+},
+"nm": {
+"date": "2026-11-18",
+"est": false,
+"price": 246.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+3,
+75.0,
+99.95
+],
+"lp": [
+1,
+293.99,
+293.99
+],
+"nm": [
+1,
+246.0,
+246.0
+]
+},
+"last": "2026-11-18",
+"n": 5
+},
+"why": [
+"estimate",
+"top flip"
+]
+},
 "88963|reverse holofoil": {
 "card": "Scizor (Reverse Holo) — Undaunted 7/90",
 "checked": "2026-10-26",
@@ -27258,29 +27922,51 @@
 },
 "88997|reverse holofoil": {
 "card": "Scyther (106) (Reverse Holo) — Aquapolis 106/147",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
-"mp": {
-"date": "2026-08-15",
+"dmg": {
+"date": "2026-12-05",
 "est": false,
-"price": 84.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 39.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"lp": {
+"date": "2026-12-03",
+"est": false,
+"price": 174.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"nm": {
+"date": "2026-11-04",
+"est": false,
+"price": 229.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
-"mp": [
-2,
-84.99,
-84.99
+"dmg": [
+1,
+39.99,
+39.99
+],
+"lp": [
+1,
+174.0,
+174.0
+],
+"nm": [
+1,
+229.99,
+229.99
 ]
 },
-"last": "2026-08-15",
-"n": 2
+"last": "2026-12-05",
+"n": 3
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "88999|reverse holofoil": {
@@ -27372,10 +28058,10 @@
 },
 "89162|1st edition holofoil": {
 "card": "Shining Celebi (1st Edition Holo) — Neo Destiny 106/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -27461,16 +28147,36 @@
 },
 "89163|unlimited holofoil": {
 "card": "Shining Charizard (Unlimited Holo) — Neo Destiny 107/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
 },
 "why": [
 "estimate",
+"top flip"
+]
+},
+"89164|1st edition holofoil": {
+"card": "Shining Gyarados (1st Edition Holo) — Neo Revelation 65/64",
+"checked": "2026-12-08",
+"prices": {},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"hp": [
+1,
+1400.0,
+1400.0
+]
+},
+"last": "2026-12-02",
+"n": 1
+},
+"why": [
 "top flip"
 ]
 },
@@ -27486,7 +28192,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -27498,23 +28204,23 @@
 },
 "89167|unlimited holofoil": {
 "card": "Shining Mewtwo (Unlimited Holo) — Neo Destiny 109/105",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-28",
-"est": true,
-"price": 613.5,
-"src": "Estimated: TCGplayer sales showed $699.99, above a better condition, so capped"
+"est": false,
+"price": 699.99,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-06",
+"date": "2026-12-04",
 "est": false,
-"price": 613.5,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $235.00)"
+"price": 650.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
@@ -27528,11 +28234,11 @@
 ],
 "mp": [
 3,
-235.0,
-650.0
+577.0,
+759.25
 ]
 },
-"last": "2026-10-28",
+"last": "2026-12-04",
 "n": 6
 },
 "why": [
@@ -27541,13 +28247,13 @@
 },
 "89169|unlimited holofoil": {
 "card": "Shining Raichu (Unlimited Holo) — Neo Destiny 111/105",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-19",
+"date": "2026-12-05",
 "est": false,
-"price": 299.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 299.35,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-09-30",
@@ -27556,24 +28262,24 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-09-13",
+"date": "2026-11-30",
 "est": false,
-"price": 335.76,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 382.14,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-299.99,
+2,
+298.71,
 299.99
 ],
 "hp": [
-4,
+2,
 324.0,
-357.27
+324.97
 ],
 "lp": [
 1,
@@ -27581,12 +28287,12 @@
 597.4
 ],
 "mp": [
-2,
-330.98,
-340.55
+3,
+340.55,
+499.99
 ]
 },
-"last": "2026-10-19",
+"last": "2026-12-05",
 "n": 8
 },
 "why": [
@@ -27960,7 +28666,7 @@
 },
 "89395|reverse holofoil": {
 "card": "Snorlax (Delta Species) (Reverse Holo) — EX Dragon Frontiers 10/101",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-17",
@@ -27977,8 +28683,8 @@
 "mp": {
 "date": "2026-11-06",
 "est": false,
-"price": 240.25,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 240.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-10-10",
@@ -27988,7 +28694,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 3,
@@ -28006,7 +28712,7 @@
 349.95
 ],
 "mp": [
-4,
+3,
 178.79,
 249.99
 ],
@@ -28017,7 +28723,7 @@
 ]
 },
 "last": "2026-11-21",
-"n": 15
+"n": 14
 },
 "why": [
 "top flip"
@@ -28085,13 +28791,13 @@
 },
 "89397|holofoil": {
 "card": "Snorlax Lv.X (Holo) — Rising Rivals 111/111",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-24",
+"date": "2026-11-25",
 "est": false,
-"price": 299.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 299.97,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-05",
@@ -28107,11 +28813,11 @@
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
-299.99,
+2,
+299.95,
 299.99
 ],
 "hp": [
@@ -28130,11 +28836,11 @@
 450.0
 ]
 },
-"last": "2026-10-25",
-"n": 6
+"last": "2026-11-25",
+"n": 7
 },
 "why": [
-"top flip"
+"estimate"
 ]
 },
 "89487|reverse holofoil": {
@@ -28193,39 +28899,33 @@
 },
 "89488|reverse holofoil": {
 "card": "Squirtle (Reverse Holo) — EX Team Magma vs Team Aqua 46/95",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-02",
 "est": false,
-"price": 89.99,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 109.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
 "date": "2026-10-17",
 "est": false,
-"price": 330.94,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-08-25",
-"est": false,
-"price": 129.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 327.97,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
-"date": "2026-10-19",
+"date": "2026-11-27",
 "est": false,
 "price": 384.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
-89.99,
+1,
+109.99,
 109.99
 ],
 "hp": [
@@ -28234,23 +28934,18 @@
 112.99
 ],
 "lp": [
-4,
+3,
 280.0,
 400.0
 ],
-"mp": [
-1,
-129.99,
-129.99
-],
 "nm": [
-1,
-384.99,
-384.99
+3,
+380.0,
+400.0
 ]
 },
-"last": "2026-10-19",
-"n": 10
+"last": "2026-11-27",
+"n": 8
 },
 "why": [
 "older card sales"
@@ -28258,7 +28953,7 @@
 },
 "89489|reverse holofoil": {
 "card": "Squirtle - 082/112 (Reverse Holo) — EX FireRed & LeafGreen 82/112",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-27",
@@ -28267,13 +28962,13 @@
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "lp": {
-"date": "2026-10-02",
+"date": "2026-11-25",
 "est": false,
-"price": 142.49,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 151.81,
+"src": "TCGplayer sales: median of 5 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-02",
+"date": "2026-11-03",
 "est": false,
 "price": 94.99,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
@@ -28281,25 +28976,20 @@
 "nm": {
 "date": "2026-10-17",
 "est": false,
-"price": 339.49,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"price": 499.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 1,
 39.99,
 39.99
 ],
-"hp": [
-1,
-79.99,
-79.99
-],
 "lp": [
-4,
+5,
 129.46,
 199.99
 ],
@@ -28309,45 +28999,56 @@
 94.99
 ],
 "nm": [
-2,
-178.99,
+1,
+499.99,
 499.99
 ]
 },
-"last": "2026-11-02",
-"n": 9
+"last": "2026-11-25",
+"n": 8
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "89490|reverse holofoil": {
 "card": "Squirtle - 083/112 (Reverse Holo) — EX FireRed & LeafGreen 83/112",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
+"dmg": {
+"date": "2026-11-28",
+"est": false,
+"price": 200.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
 "lp": {
-"date": "2026-11-05",
+"date": "2026-11-28",
 "est": false,
 "price": 419.99,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
+"dmg": [
+1,
+200.0,
+200.0
+],
 "hp": [
 1,
 99.99,
 99.99
 ],
 "lp": [
-2,
+3,
 419.99,
-419.99
+449.98
 ]
 },
-"last": "2026-11-05",
-"n": 3
+"last": "2026-11-28",
+"n": 5
 },
 "why": [
 "estimate"
@@ -28545,7 +29246,7 @@
 },
 "89597|1st edition holofoil": {
 "card": "Suicune (14) (1st Edition Holo) — Neo Revelation 14/64",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-25",
@@ -28561,7 +29262,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "lp": [
 1,
@@ -28578,7 +29279,7 @@
 "n": 2
 },
 "why": [
-"estimate"
+"top flip"
 ]
 },
 "89598|holofoil": {
@@ -28622,6 +29323,49 @@
 },
 "why": [
 "estimate"
+]
+},
+"89600|reverse holofoil": {
+"card": "Suicune (Reverse Holo) — Aquapolis 037/147",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-11-03",
+"est": false,
+"price": 30.18,
+"src": "TCGplayer market price before an odd $9.60 sale (only sale in 90 days)"
+},
+"mp": {
+"date": "2026-11-27",
+"est": false,
+"price": 101.47,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+9.6,
+9.6
+],
+"hp": [
+1,
+12.8,
+12.8
+],
+"mp": [
+4,
+99.99,
+129.99
+]
+},
+"last": "2026-11-27",
+"n": 6
+},
+"why": [
+"Flip Finder"
 ]
 },
 "89606|holofoil": {
@@ -28680,10 +29424,10 @@
 },
 "89608|holofoil": {
 "card": "Suicune Star (Holo) — EX Unseen Forces 115/115",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {},
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -28930,6 +29674,60 @@
 "estimate"
 ]
 },
+"89828|holofoil": {
+"card": "Team Magma's Houndoom - 10/95 (Holo) — EX Team Magma vs Team Aqua 10/95",
+"checked": "2026-12-08",
+"prices": {
+"dmg": {
+"date": "2026-10-18",
+"est": false,
+"price": 49.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+},
+"lp": {
+"date": "2026-11-02",
+"est": false,
+"price": 220.0,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+},
+"nm": {
+"date": "2026-10-10",
+"est": false,
+"price": 365.0,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+}
+},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"dmg": [
+1,
+49.99,
+49.99
+],
+"hp": [
+2,
+69.99,
+125.0
+],
+"lp": [
+3,
+150.0,
+399.99
+],
+"nm": [
+1,
+365.0,
+365.0
+]
+},
+"last": "2026-11-02",
+"n": 7
+},
+"why": [
+"sleeper"
+]
+},
 "89930|1st edition": {
 "card": "Togepi (1st Edition) — Neo Destiny 056/105",
 "checked": "2026-10-22",
@@ -29047,56 +29845,56 @@
 },
 "89933|reverse holofoil": {
 "card": "Togepi (Reverse Holo) — EX Team Rocket Returns 50/109",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-12",
+"date": "2026-12-01",
 "est": false,
-"price": 39.97,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 39.98,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-08-17",
+"date": "2026-11-03",
 "est": false,
-"price": 150.0,
+"price": 173.25,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
-"date": "2026-09-08",
+"date": "2026-11-28",
 "est": false,
-"price": 250.0,
+"price": 213.75,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
+4,
 39.69,
-40.0
+51.01
 ],
 "hp": [
-7,
+6,
 58.49,
 59.99
 ],
 "lp": [
 1,
-150.0,
-150.0
+173.25,
+173.25
 ],
 "nm": [
 1,
-250.0,
-250.0
+213.75,
+213.75
 ]
 },
-"last": "2026-10-24",
+"last": "2026-12-01",
 "n": 12
 },
 "why": [
-"sleeper"
+"older card sales"
 ]
 },
 "89935|reverse holofoil": {
@@ -29406,18 +30204,12 @@
 },
 "90099|1st edition holofoil": {
 "card": "Typhlosion (18) (1st Edition Holo) — Neo Genesis 018/111",
-"checked": "2026-11-05",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-09-22",
 "est": false,
-"price": 100.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-08-25",
-"est": false,
-"price": 348.0,
+"price": 107.5,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "nm": {
@@ -29428,10 +30220,10 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
+2,
 100.0,
 115.0
 ],
@@ -29440,11 +30232,6 @@
 241.35,
 241.35
 ],
-"mp": [
-2,
-345.99,
-350.0
-],
 "nm": [
 1,
 499.99,
@@ -29452,10 +30239,10 @@
 ]
 },
 "last": "2026-10-31",
-"n": 7
+"n": 4
 },
 "why": [
-"Flip Finder"
+"older card sales"
 ]
 },
 "90103|holofoil": {
@@ -29535,16 +30322,10 @@
 }
 },
 "sales": {
-"at": "2026-11-05",
-"c": {
-"lp": [
-1,
-449.99,
-449.99
-]
-},
-"last": "2026-08-25",
-"n": 1
+"at": "2026-12-08",
+"c": {},
+"last": null,
+"n": 0
 },
 "why": [
 "Flip Finder"
@@ -29552,13 +30333,13 @@
 },
 "90115|holofoil": {
 "card": "Tyranitar (29) (Holo) — Expedition 029/165",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-16",
+"date": "2026-11-29",
 "est": false,
-"price": 125.0,
-"src": "TCGplayer sales: median of 3 sales in the last 90 days"
+"price": 129.12,
+"src": "TCGplayer sales: median of 4 sales in the last 90 days"
 },
 "lp": {
 "date": "2026-10-18",
@@ -29567,23 +30348,23 @@
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-10-05",
+"date": "2026-10-04",
 "est": false,
 "price": 350.49,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-3,
+4,
 124.99,
-133.24
+139.99
 ],
 "hp": [
-2,
-169.99,
+1,
+199.99,
 199.99
 ],
 "lp": [
@@ -29597,7 +30378,7 @@
 350.98
 ]
 },
-"last": "2026-10-18",
+"last": "2026-11-29",
 "n": 9
 },
 "why": [
@@ -29806,7 +30587,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {},
 "last": null,
 "n": 0
@@ -29914,7 +30695,7 @@
 },
 "90148|reverse holofoil": {
 "card": "Umbreon (60) (Reverse Holo) — Dark Explorers 60/108",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "mp": {
 "date": "2026-10-13",
@@ -29930,7 +30711,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -30076,13 +30857,13 @@
 },
 "90151|reverse holofoil": {
 "card": "Umbreon (Delta Species) (Reverse Holo) — EX Delta Species 17/113",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-10-25",
 "est": false,
-"price": 150.54,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 199.99,
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
 "date": "2026-10-09",
@@ -30092,11 +30873,11 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-4,
-148.51,
+1,
+199.99,
 199.99
 ],
 "hp": [
@@ -30111,7 +30892,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 7
+"n": 4
 },
 "why": [
 "top flip"
@@ -30119,19 +30900,13 @@
 },
 "90278|reverse holofoil": {
 "card": "Vaporeon (Reverse Holo) — EX Sandstorm 25/100",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "lp": {
 "date": "2026-11-25",
 "est": false,
 "price": 124.99,
 "src": "TCGplayer sales: median of 3 sales in the last 90 days"
-},
-"mp": {
-"date": "2026-09-04",
-"est": false,
-"price": 79.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "nm": {
 "date": "2026-11-17",
@@ -30141,7 +30916,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "hp": [
 1,
@@ -30153,11 +30928,6 @@
 99.99,
 134.99
 ],
-"mp": [
-1,
-79.99,
-79.99
-],
 "nm": [
 3,
 127.89,
@@ -30165,7 +30935,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 8
+"n": 7
 },
 "why": [
 "top flip"
@@ -30505,40 +31275,40 @@
 },
 "90320|holofoil": {
 "card": "Venusaur (Holo) — Rumble 1",
-"checked": "2026-11-26",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-29",
+"date": "2026-11-25",
 "est": false,
-"price": 99.99,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 105.0,
+"src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-10-27",
+"date": "2026-10-28",
 "est": false,
 "price": 199.65,
 "src": "TCGplayer sales: median of 1 sale in the last 90 days"
 },
 "mp": {
-"date": "2026-09-03",
+"date": "2026-10-18",
 "est": false,
-"price": 138.06,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days (ignored odd sale: $449.00)"
+"price": 140.33,
+"src": "TCGplayer market price before an odd $449.00 sale (only sale in 90 days)"
 },
 "nm": {
 "date": "2026-09-12",
 "est": false,
 "price": 279.89,
-"src": "TCGplayer sales: median of 2 sales in the last 90 days"
+"src": "TCGplayer sales: median of 1 sale in the last 90 days"
 }
 },
 "sales": {
-"at": "2026-11-26",
+"at": "2026-12-08",
 "c": {
 "dmg": [
-1,
+2,
 99.99,
-99.99
+110.0
 ],
 "hp": [
 1,
@@ -30551,18 +31321,18 @@
 199.65
 ],
 "mp": [
-3,
-130.0,
+1,
+449.0,
 449.0
 ],
 "nm": [
-2,
+1,
 279.89,
 279.89
 ]
 },
-"last": "2026-10-29",
-"n": 8
+"last": "2026-11-25",
+"n": 6
 },
 "why": [
 "estimate"
@@ -30856,6 +31626,26 @@
 "older card sales"
 ]
 },
+"90716|reverse holofoil": {
+"card": "Zapdos (Reverse Holo) — Aquapolis 044/147",
+"checked": "2026-12-08",
+"prices": {},
+"sales": {
+"at": "2026-12-08",
+"c": {
+"hp": [
+2,
+40.0,
+45.0
+]
+},
+"last": "2026-11-06",
+"n": 2
+},
+"why": [
+"Flip Finder"
+]
+},
 "90717|reverse holofoil": {
 "card": "Zapdos (Reverse Holo) — Majestic Dawn 14/100",
 "checked": "2026-10-26",
@@ -30879,7 +31669,7 @@
 },
 "90723|holofoil": {
 "card": "Zapdos ex (Holo) — EX FireRed & LeafGreen 116/112",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
@@ -30895,7 +31685,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 7,
@@ -30903,7 +31693,7 @@
 69.99
 ],
 "hp": [
-4,
+5,
 99.95,
 114.99
 ],
@@ -30913,8 +31703,8 @@
 278.24
 ]
 },
-"last": "2026-11-28",
-"n": 15
+"last": "2026-12-05",
+"n": 16
 },
 "why": [
 "estimate"
@@ -31074,7 +31864,7 @@
 },
 "91246|holofoil": {
 "card": "M Charizard EX (X (Secret Rare)) — Flashfire 108/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-25",
@@ -31096,17 +31886,12 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 11,
 50.0,
 135.0
-],
-"hp": [
-1,
-205.01,
-205.01
 ],
 "lp": [
 2,
@@ -31120,7 +31905,7 @@
 ]
 },
 "last": "2026-11-25",
-"n": 18
+"n": 17
 },
 "why": [
 "top flip"
@@ -31286,7 +32071,7 @@
 },
 "94689|holofoil": {
 "card": "Dialga EX (Secret Rare Holo) — Phantom Forces 122/119",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
 "date": "2026-11-22",
@@ -31295,16 +32080,16 @@
 "src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "lp": {
-"date": "2026-11-18",
+"date": "2026-12-02",
 "est": false,
 "price": 525.0,
-"src": "TCGplayer sales: median of 6 sales in the last 90 days"
+"src": "TCGplayer sales: median of 7 sales in the last 90 days"
 },
 "mp": {
-"date": "2026-11-10",
+"date": "2026-11-09",
 "est": false,
-"price": 391.23,
-"src": "TCGplayer sales: median of 4 sales in the last 90 days"
+"price": 391.24,
+"src": "TCGplayer sales: median of 3 sales in the last 90 days"
 },
 "nm": {
 "date": "2026-11-11",
@@ -31314,7 +32099,7 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 7,
@@ -31322,18 +32107,18 @@
 249.99
 ],
 "hp": [
-1,
+2,
 265.92,
-265.92
+265.98
 ],
 "lp": [
-6,
+7,
 524.0,
 598.01
 ],
 "mp": [
-4,
-390.0,
+3,
+391.22,
 459.99
 ],
 "nm": [
@@ -31342,8 +32127,8 @@
 1221.83
 ]
 },
-"last": "2026-11-22",
-"n": 23
+"last": "2026-12-05",
+"n": 24
 },
 "why": [
 "top flip"
@@ -31671,25 +32456,19 @@
 },
 "97731|reverse holofoil": {
 "card": "Swampert (Reverse Holo) — EX Emerald 11/106",
-"checked": "2026-11-30",
+"checked": "2026-12-08",
 "prices": {
 "dmg": {
-"date": "2026-10-07",
+"date": "2026-11-29",
 "est": false,
-"price": 29.99,
+"price": 35.32,
 "src": "TCGplayer sales: median of 2 sales in the last 90 days"
 },
-"lp": {
-"date": "2026-09-10",
-"est": true,
-"price": 122.0,
-"src": "Estimated: TCGplayer sales showed $158.95, above a better condition, so capped"
-},
 "mp": {
-"date": "2026-09-08",
+"date": "2026-12-05",
 "est": false,
-"price": 120.0,
-"src": "TCGplayer sales: median of 1 sale in the last 90 days"
+"price": 114.0,
+"src": "TCGplayer market price before an odd $149.99 sale (only sale in 90 days)"
 },
 "nm": {
 "date": "2026-10-05",
@@ -31699,22 +32478,17 @@
 }
 },
 "sales": {
-"at": "2026-11-30",
+"at": "2026-12-08",
 "c": {
 "dmg": [
 2,
 29.99,
-30.0
-],
-"lp": [
-1,
-158.95,
-158.95
+40.65
 ],
 "mp": [
 1,
-120.0,
-120.0
+149.99,
+149.99
 ],
 "nm": [
 1,
@@ -31722,10 +32496,11 @@
 122.0
 ]
 },
-"last": "2026-10-07",
-"n": 5
+"last": "2026-12-05",
+"n": 4
 },
 "why": [
+"estimate",
 "top flip"
 ]
 },
@@ -31850,5 +32625,5 @@
 ]
 }
 },
-"last_run": "2026-11-30"
+"last_run": "2026-12-08"
 }
