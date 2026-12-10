@@ -1525,70 +1525,70 @@
 "found": 0,
 "name": "EX Holon Phantoms",
 "records": 213,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-legend-maker": {
-"found": 2,
+"found": 0,
 "name": "EX Legend Maker",
 "records": 177,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-power-keepers": {
-"found": 2,
+"found": 0,
 "name": "EX Power Keepers",
 "records": 203,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-ruby-and-sapphire": {
 "found": 0,
 "name": "EX Ruby and Sapphire",
 "records": 213,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-sandstorm": {
 "found": 0,
 "name": "EX Sandstorm",
 "records": 196,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-team-magma-vs-team-aqua": {
-"found": 1,
+"found": 2,
 "name": "EX Team Magma vs Team Aqua",
 "records": 190,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 1
 },
 "pokemon--ex-team-rocket-returns": {
-"found": 1,
+"found": 0,
 "name": "EX Team Rocket Returns",
 "records": 234,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--ex-unseen-forces": {
-"found": 2,
+"found": 0,
 "name": "EX Unseen Forces",
 "records": 249,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--expedition": {
 "found": 1,
 "name": "Expedition",
 "records": 327,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--fossil": {
 "found": 0,
 "name": "Fossil",
 "records": 131,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 1
 },
 "pokemon--generations": {
@@ -1602,21 +1602,21 @@
 "found": 0,
 "name": "Great Encounters",
 "records": 213,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--gym-challenge": {
 "found": 0,
 "name": "Gym Challenge",
 "records": 274,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--gym-heroes": {
-"found": 2,
+"found": 0,
 "name": "Gym Heroes",
 "records": 273,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--heartgold-soulsilver": {
@@ -1643,14 +1643,14 @@
 "found": 0,
 "name": "Jungle",
 "records": 135,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--kids-wb-promos": {
 "found": 0,
 "name": "Kids WB Promos",
 "records": 6,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--legendary-treasures": {
@@ -1661,24 +1661,24 @@
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
-"found": 1,
+"found": 0,
 "name": "Legends Awakened",
 "records": 288,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--majestic-dawn": {
-"found": 0,
+"found": 1,
 "name": "Majestic Dawn",
 "records": 200,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--mysterious-treasures": {
 "found": 0,
 "name": "Mysterious Treasures",
 "records": 248,
-"scanned": "2026-12-03",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--neo-destiny": {
@@ -1720,7 +1720,7 @@
 "found": 0,
 "name": "Nintendo Promos",
 "records": 101,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--noble-victories": {
@@ -1748,7 +1748,7 @@
 "found": 0,
 "name": "Plasma Storm",
 "records": 265,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--platinum": {
@@ -1893,21 +1893,21 @@
 "found": 0,
 "name": "Triumphant",
 "records": 196,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--undaunted": {
 "found": 0,
 "name": "Undaunted",
 "records": 173,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--unleashed": {
 "found": 0,
 "name": "Unleashed",
 "records": 181,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--wotc-promo": {
@@ -1928,7 +1928,7 @@
 "found": 0,
 "name": "XY Base Set",
 "records": 321,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 },
 "pokemon--xy-breakpoint": {
@@ -2005,7 +2005,7 @@
 "found": 0,
 "name": "XY - Steam Siege",
 "records": 253,
-"scanned": "2026-12-02",
+"scanned": "2026-12-09",
 "sleepers": 0
 }
 },
