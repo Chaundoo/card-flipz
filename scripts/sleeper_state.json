@@ -3,55 +3,6 @@
 "cands": [
 {
 "era": "wotc",
-"found": "2026-11-26",
-"hid": {
-"cp": 46.51,
-"cv": "Non-Holo",
-"r": 4.9
-},
-"id": "slp-machamp-16-016-144-86959-reverse-ho",
-"image": "https://cdn.tcgpricelookup.com/cards/59497d354613024d.webp",
-"low": null,
-"name": "Machamp (16)",
-"number": "016/144",
-"pkey": "019c976e-bcfb-7a8a-84a8-893209c35313",
-"pop": true,
-"raw": {
-"dmg": {
-"date": "2026-12-07",
-"est": false,
-"price": 35.0,
-"src": "TCGplayer market (via TCG Price Lookup)"
-},
-"lp": {
-"date": "2026-12-07",
-"est": false,
-"price": 147.99,
-"src": "TCGplayer market (via TCG Price Lookup)"
-},
-"mp": {
-"date": "2026-12-07",
-"est": false,
-"price": 69.99,
-"src": "TCGplayer market (via TCG Price Lookup)"
-},
-"nm": {
-"date": "2026-12-07",
-"est": false,
-"price": 229.99,
-"src": "TCGplayer market (via TCG Price Lookup)"
-}
-},
-"score": 44.9,
-"set": "Skyridge",
-"setSlug": "pokemon--skyridge",
-"tcgId": 86959,
-"tcgVariant": "Reverse Holofoil",
-"updated": "2026-12-07",
-"variant": "Reverse Holo"
-},
-{
-"era": "wotc",
 "found": "2026-12-07",
 "hid": {
 "cp": 157.29,
@@ -343,6 +294,55 @@
 "tcgVariant": "1st Edition",
 "updated": "2026-12-07",
 "variant": "1st Edition"
+},
+{
+"era": "wotc",
+"found": "2026-12-10",
+"hid": {
+"cp": 105.58,
+"cv": "Unlimited Holo",
+"r": 3.0
+},
+"id": "slp-meganium-11-011-111-87287-1st-editio",
+"image": "https://cdn.tcgpricelookup.com/cards/0b3b189f3cd14a46.webp",
+"low": null,
+"name": "Meganium (11)",
+"number": "011/111",
+"pkey": "019c9770-c914-7894-b8de-309e4f52b6f5",
+"pop": true,
+"raw": {
+"dmg": {
+"date": "2026-12-09",
+"est": false,
+"price": 79.95,
+"src": "TCGplayer market (via TCG Price Lookup)"
+},
+"lp": {
+"date": "2026-12-09",
+"est": false,
+"price": 220.42,
+"src": "TCGplayer market (via TCG Price Lookup)"
+},
+"mp": {
+"date": "2026-12-09",
+"est": false,
+"price": 137.49,
+"src": "TCGplayer market (via TCG Price Lookup)"
+},
+"nm": {
+"date": "2026-12-09",
+"est": false,
+"price": 321.28,
+"src": "TCGplayer market (via TCG Price Lookup)"
+}
+},
+"score": 38.6,
+"set": "Neo Genesis",
+"setSlug": "pokemon--neo-genesis",
+"tcgId": 87287,
+"tcgVariant": "1st Edition Holofoil",
+"updated": "2026-12-10",
+"variant": "1st Edition Holo"
 }
 ],
 "hidden": {
@@ -690,11 +690,11 @@
 "r": 6.5
 },
 "83678|1st edition holofoil": {
-"cp": 30.27,
+"cp": 30.04,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
-"p": 132.08,
-"r": 4.4
+"d": "2026-12-10",
+"p": 110.95,
+"r": 3.7
 },
 "83804|reverse holofoil": {
 "cp": 19.8,
@@ -732,11 +732,11 @@
 "r": 3.6
 },
 "83891|holofoil": {
-"cp": 125.0,
+"cp": 155.65,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 526.32,
-"r": 4.2
+"r": 3.4
 },
 "83892|reverse holofoil": {
 "cp": 23.34,
@@ -1019,11 +1019,11 @@
 "r": 8.4
 },
 "84579|1st edition holofoil": {
-"cp": 56.06,
+"cp": 60.05,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 216.98,
-"r": 3.9
+"r": 3.6
 },
 "84582|reverse holofoil": {
 "cp": 10.57,
@@ -1056,7 +1056,7 @@
 "84592|unlimited holofoil": {
 "cp": 200.0,
 "cv": "1st Edition Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 649.99,
 "r": 3.2
 },
@@ -1133,16 +1133,16 @@
 "84652|unlimited holofoil": {
 "cp": 48.0,
 "cv": "1st Edition Holo",
-"d": "2026-12-03",
-"p": 192.65,
+"d": "2026-12-10",
+"p": 192.39,
 "r": 4.0
 },
 "84659|1st edition holofoil": {
-"cp": 91.63,
+"cp": 91.11,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 296.99,
-"r": 3.2
+"r": 3.3
 },
 "84661|reverse holofoil": {
 "cp": 76.42,
@@ -1210,7 +1210,7 @@
 "84765|holofoil": {
 "cp": 47.11,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 350.0,
 "r": 7.4
 },
@@ -1231,14 +1231,14 @@
 "84774|normal": {
 "cp": 0.26,
 "cv": "Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 299.0,
 "r": 1150.0
 },
 "84825|normal": {
 "cp": 26.63,
 "cv": "Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 133.35,
 "r": 5.0
 },
@@ -1439,11 +1439,11 @@
 "r": 3.9
 },
 "85320|1st edition": {
-"cp": 32.51,
+"cp": 32.73,
 "cv": "Unlimited",
-"d": "2026-12-03",
-"p": 169.99,
-"r": 5.2
+"d": "2026-12-10",
+"p": 195.0,
+"r": 6.0
 },
 "85321|reverse holofoil": {
 "cp": 17.21,
@@ -1462,7 +1462,7 @@
 "85413|1st edition holofoil": {
 "cp": 134.96,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 503.94,
 "r": 3.7
 },
@@ -1663,9 +1663,9 @@
 "r": 16.9
 },
 "86059|1st edition holofoil": {
-"cp": 63.31,
+"cp": 63.86,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 279.87,
 "r": 4.4
 },
@@ -1677,18 +1677,18 @@
 "r": 9.0
 },
 "86110|1st edition holofoil": {
-"cp": 21.05,
+"cp": 21.3,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 161.44,
-"r": 7.7
+"r": 7.6
 },
 "86119|1st edition": {
-"cp": 33.46,
+"cp": 32.4,
 "cv": "Unlimited",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 126.63,
-"r": 3.8
+"r": 3.9
 },
 "86122|reverse holofoil": {
 "cp": 9.46,
@@ -1712,9 +1712,9 @@
 "r": 12.7
 },
 "86216|1st edition holofoil": {
-"cp": 100.11,
+"cp": 101.46,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 435.0,
 "r": 4.3
 },
@@ -1789,10 +1789,10 @@
 "r": 7.2
 },
 "86440|1st edition holofoil": {
-"cp": 20.52,
+"cp": 20.76,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
-"p": 141.5,
+"d": "2026-12-10",
+"p": 143.66,
 "r": 6.9
 },
 "86443|reverse holofoil": {
@@ -1880,9 +1880,9 @@
 "r": 22.3
 },
 "86735|1st edition holofoil": {
-"cp": 37.68,
+"cp": 37.37,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 225.0,
 "r": 6.0
 },
@@ -1896,7 +1896,7 @@
 "86750|1st edition holofoil": {
 "cp": 80.0,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 350.0,
 "r": 4.4
 },
@@ -2011,6 +2011,13 @@
 "d": "2026-12-08",
 "p": 150.0,
 "r": 82.0
+},
+"87287|1st edition holofoil": {
+"cp": 105.58,
+"cv": "Unlimited Holo",
+"d": "2026-12-10",
+"p": 321.28,
+"r": 3.0
 },
 "87314|normal": {
 "cp": 69.99,
@@ -2293,11 +2300,11 @@
 "r": 28.6
 },
 "88083|holofoil": {
-"cp": 46.4,
+"cp": 47.25,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 369.63,
-"r": 8.0
+"r": 7.8
 },
 "88084|reverse holofoil": {
 "cp": 19.61,
@@ -2307,11 +2314,11 @@
 "r": 21.9
 },
 "88085|holofoil": {
-"cp": 91.12,
+"cp": 96.12,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 400.0,
-"r": 4.4
+"r": 4.2
 },
 "88090|reverse holofoil": {
 "cp": 10.26,
@@ -2372,7 +2379,7 @@
 "88269|1st edition holofoil": {
 "cp": 36.93,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 155.97,
 "r": 4.2
 },
@@ -2398,9 +2405,9 @@
 "r": 10.0
 },
 "88322|1st edition holofoil": {
-"cp": 51.39,
+"cp": 51.65,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 180.0,
 "r": 3.5
 },
@@ -2426,18 +2433,18 @@
 "r": 10.6
 },
 "88438|reverse holofoil": {
-"cp": 13.85,
+"cp": 13.91,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 121.1,
 "r": 8.7
 },
 "88439|reverse holofoil": {
-"cp": 24.49,
+"cp": 24.07,
 "cv": "Non-Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 350.0,
-"r": 14.3
+"r": 14.5
 },
 "88440|reverse holofoil": {
 "cp": 14.82,
@@ -2615,9 +2622,9 @@
 "r": 4.5
 },
 "88956|1st edition holofoil": {
-"cp": 77.83,
+"cp": 77.81,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 246.0,
 "r": 3.2
 },
@@ -2652,28 +2659,28 @@
 "89163|unlimited holofoil": {
 "cp": 132.75,
 "cv": "1st Edition Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 3998.99,
 "r": 30.1
 },
 "89164|1st edition holofoil": {
 "cp": 602.77,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 2105.26,
 "r": 3.5
 },
 "89167|1st edition holofoil": {
 "cp": 998.0,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 3000.0,
 "r": 3.0
 },
 "89169|1st edition holofoil": {
 "cp": 595.0,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 2105.26,
 "r": 3.5
 },
@@ -2685,11 +2692,11 @@
 "r": 3.3
 },
 "89232|1st edition holofoil": {
-"cp": 34.9,
+"cp": 35.12,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 141.65,
-"r": 4.1
+"r": 4.0
 },
 "89234|holofoil": {
 "cp": 48.99,
@@ -2706,10 +2713,10 @@
 "r": 3.2
 },
 "89311|1st edition holofoil": {
-"cp": 97.32,
+"cp": 96.55,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
-"p": 296.24,
+"d": "2026-12-10",
+"p": 292.8,
 "r": 3.0
 },
 "89315|reverse holofoil": {
@@ -2839,10 +2846,10 @@
 "r": 5.6
 },
 "89555|1st edition holofoil": {
-"cp": 55.21,
+"cp": 54.93,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
-"p": 203.87,
+"d": "2026-12-10",
+"p": 200.5,
 "r": 3.7
 },
 "89702|reverse holofoil": {
@@ -2888,9 +2895,9 @@
 "r": 12.9
 },
 "89939|1st edition holofoil": {
-"cp": 47.21,
+"cp": 47.37,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 147.88,
 "r": 3.1
 },
@@ -2925,7 +2932,7 @@
 "90099|1st edition holofoil": {
 "cp": 191.14,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 599.99,
 "r": 3.1
 },
@@ -2953,7 +2960,7 @@
 "90142|1st edition": {
 "cp": 126.37,
 "cv": "Unlimited",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 399.99,
 "r": 3.2
 },
@@ -2967,16 +2974,16 @@
 "90196|1st edition holofoil": {
 "cp": 21.4,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 117.49,
 "r": 5.5
 },
 "90249|1st edition holofoil": {
-"cp": 47.33,
+"cp": 47.11,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 176.98,
-"r": 3.7
+"r": 3.8
 },
 "90251|reverse holofoil": {
 "cp": 27.26,
@@ -3051,7 +3058,7 @@
 "90612|1st edition holofoil": {
 "cp": 50.87,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 248.67,
 "r": 4.9
 },
@@ -3086,7 +3093,7 @@
 "90680|1st edition holofoil": {
 "cp": 38.53,
 "cv": "Unlimited Holo",
-"d": "2026-12-03",
+"d": "2026-12-10",
 "p": 169.99,
 "r": 4.4
 },
