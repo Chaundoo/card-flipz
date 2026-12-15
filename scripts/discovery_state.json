@@ -5,6 +5,11 @@
 "card": "Garchomp Spirit Link (Non-Holo) XY Promos XY169",
 "until": "2027-01-23"
 },
+"019c9759-27a3-78de-8c14-59e90fa9c09c": {
+"auto": true,
+"card": "Ampharos (Delta Species) (Reverse Holo) EX Dragon Frontiers 1/101",
+"until": "2027-01-14"
+},
 "019c975b-48df-7359-bc81-72be8391ef00": {
 "auto": true,
 "card": "Blastoise (Holo) Platinum 2/127",
@@ -22,6 +27,11 @@
 "auto": true,
 "card": "Charizard (Reverse Holo) EX Power Keepers 6/108",
 "until": "2027-01-06"
+},
+"019c975d-6003-742f-93ec-9f09e257ccb8": {
+"auto": true,
+"card": "Chikorita (99) (Reverse Holo) Expedition 099/165",
+"until": "2027-01-14"
 },
 "019c975d-60b9-7eb6-a791-de37c9c530ec": {
 "card": "Clefairy (Reverse Holo) Call of Legends 54/95",
@@ -167,15 +177,35 @@
 "card": "Larvitar (51) (Reverse Holo) Unleashed 51/95",
 "until": "2027-01-23"
 },
+"019c9791-e4c6-7e2b-ac9f-67eba93337a0": {
+"auto": true,
+"card": "Leafeon LV.X (Holo) Majestic Dawn 99/100",
+"until": "2027-01-14"
+},
 "019c9792-c103-7ce4-9e94-404112fc68d4": {
 "auto": true,
 "card": "Mew (Reverse Holo) EX Legend Maker 10/92",
 "until": "2027-01-06"
 },
+"019c9794-50ee-7953-ae40-cf16f10ad9ea": {
+"auto": true,
+"card": "Raichu (Reverse Holo) EX Team Magma vs Team Aqua 13/95",
+"until": "2027-01-14"
+},
+"019c9796-84cb-70d4-983a-f2dca6b10c3d": {
+"auto": true,
+"card": "Team Magma's Houndoom - 10/95 (Holo) EX Team Magma vs Team Aqua 10/95",
+"until": "2027-01-14"
+},
 "019c979b-2258-7dea-aa1c-04dcaaf93c6f": {
 "auto": true,
 "card": "Tyranitar ex (Non-Holo) (Non-Holo) POP Series 1 017/017",
 "until": "2027-01-06"
+},
+"019c979b-225b-76d1-80d7-1ecc752b19f1": {
+"auto": true,
+"card": "Ho-Oh ex (Holo) (Holo) POP Series 3 017/017",
+"until": "2027-01-14"
 },
 "019c97a1-f231-72ed-898c-77b45f53d069": {
 "auto": true,
@@ -1326,6 +1356,7 @@
 },
 "sets": {
 "pokemon--aquapolis": {
+"error": "2026-12-15",
 "found": 5,
 "name": "Aquapolis",
 "records": 339,
@@ -1333,6 +1364,7 @@
 "sleepers": 1
 },
 "pokemon--arceus": {
+"error": "2026-12-15",
 "found": 0,
 "name": "Arceus",
 "records": 216,
@@ -1340,6 +1372,7 @@
 "sleepers": 0
 },
 "pokemon--base-set": {
+"error": "2026-12-15",
 "found": 0,
 "name": "Base Set",
 "records": 110,
@@ -7168,6 +7201,66 @@
 "set:Skyridge",
 "kind:reverse holo",
 "price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:raichu",
+"set:EX Team Magma vs Team Aqua",
+"kind:reverse holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:chikorita",
+"set:Expedition",
+"kind:reverse holo",
+"price:under $20"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:ampharos",
+"set:EX Dragon Frontiers",
+"kind:reverse holo",
+"price:$20-50"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:team magma's houndoom",
+"set:EX Team Magma vs Team Aqua",
+"kind:holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:ho-oh",
+"set:POP Series 3",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-15",
+"f": [
+"pokemon:leafeon",
+"set:Majestic Dawn",
+"kind:holo",
+"price:$100+"
 ],
 "v": -0.5
 }
