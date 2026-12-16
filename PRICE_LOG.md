@@ -2,6 +2,55 @@
 
 Newest first. Written automatically by the daily GitHub job.
 
+## ✅ OK — price update 2026-12-15
+
+- Cards refreshed: **2374** of 2374 in 2m 15s · all matched cards are up to date
+- API requests used: **39** (prices 25, matching new cards 12, set list 2; max 60) · API says **62** left today
+- Kept free for adding cards: 10 requests
+- 🔗 Newly matched cards: **0** · still unmatched: 4
+- ✅ Prices changed: **2369**
+- ➖ Checked, prices unchanged: 1
+- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
+- ❔ Couldn't match (tried again in 7 days): 4
+- ⚠️ Errors: 0
+- Era files saved: **10**
+
+**Biggest NM moves (15%+):**
+- Latias (Holo · HGSS10 (Cracked Ice Holo) — HGSS Promos HGSS10: $99.66 → $461.41
+- Cubone (Reverse Holo) — Expedition 103/165: $156.15 → $356.65
+- Larvitar (Reverse Holo) — EX Emerald 52/106: $45.30 → $102.33
+- Gyarados (Red) (Reverse Holo) — HeartGold SoulSilver 123/123: $226.62 → $499.99
+- Zapdos G (Reverse Holo) — Arceus 12/99: $25.78 → $53.78
+- Inkay (Promo · Holo) — McDonald's Promos 2014 006/012: $9.66 → $15.96
+- Yveltal (Promo · Holo) — XY Promos XY06: $11.81 → $19.23
+- Kyogre EX (104 Full Art) (Holo) — Dark Explorers 104/108: $690.00 → $318.96
+- Reshiram (Reverse Holo) — Plasma Freeze 17/116: $18.93 → $9.46
+- Clefable (Reverse Holo) — Call of Legends 1/95: $21.58 → $11.03
+
+**Outlier prices fixed (322):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
+- Dark Typhlosion (Unlimited Holo) — Neo Destiny 010/105: NM $213.22 → $89.49
+- Light Togetic (Unlimited Holo) — Neo Destiny 015/105: LP $99.80 → $77.64
+- Donphan (Reverse Holo) — Aquapolis 007/147: LP $45.79 → $35.17
+- Jigglypuff (1st Edition) — Neo Destiny 044/105: MP $28.30 → $27.87
+- Wooper (1st Edition) — Neo Discovery 71/75: DMG $5.00 → $4.44
+- Gyarados (Unlimited Holofoil) — Base Set (Shadowless) 006/102: LP $118.55 → $116.59
+- Haunter (Unlimited) — Base Set (Shadowless) 029/102: NM $26.21 → $11.72
+- Ampharos (Non-Holo) — Aquapolis 001/147: LP $36.66 → $28.38
+- Gyarados (Reverse Holo) — Legendary Collection 012/110: NM $179.45 → $700.00
+- Light Arcanine (Unlimited Holofoil) — Neo Destiny 012/105: MP $268.23 → $184.36
+- Venusaur (Unlimited Holofoil) — Base Set (Shadowless) 015/102: LP $490.00 → $480.00
+- Cubone (1st Edition) — Jungle 50/64: DMG $2.24 → $2.09
+- Porygon (1st Edition) — Neo Destiny 078/105: DMG $6.37 → $2.21
+- Girafarig (1st Edition) — Neo Destiny 066/105: MP $8.57 → $8.49
+- Sneasel (1st Edition) — Neo Revelation 24/64: DMG $6.25 → $3.62
+- …and 307 more
+
+**Problem cards (4):**
+- nomatch: Charizard (Cosmos Holo) — Legendary Treasures 19/113 — couldn't find this card on TCG Price Lookup
+- nomatch: Pikachu (Radiant Collection) — Legendary Treasures RC7/RC25 — couldn't find this card on TCG Price Lookup
+- nomatch: Pikachu (Full Art) — Generations RC29/RC32 — couldn't find this card on TCG Price Lookup
+- nomatch: Gyarados (Cosmos Holo) — Ancient Origins 21/98 — couldn't find this card on TCG Price Lookup
+
 ## ✅ OK — TCGplayer sales check 2026-12-15
 
 - Cards looked up on TCGplayer: **206** in 23m 21s (another 170 waited for next week)
@@ -1137,46 +1186,3 @@ Stopped early: request budget for this run used (the rest is kept free).
 - Koga's Pidgeotto (1st Edition) — Gym Challenge 027/132: DMG $10.00 → $9.67
 - Diglett (Non-Holo) — Skyridge 050/144: MP $38.46 → $23.38
 - …and 282 more
-
-## ✅ OK — price update 2026-11-10
-
-- Cards refreshed: **2339** of 2343 in 1m 22s · all matched cards are up to date
-- API requests used: **24** (prices 24, matching new cards 0, set list 0; max 60) · API says **68** left today
-- Kept free for adding cards: 10 requests
-- 🔗 Newly matched cards: **0** · still unmatched: 4
-- ✅ Prices changed: **1709**
-- ➖ Checked, prices unchanged: 630
-- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
-- ❔ Couldn't match (tried again in 7 days): 0
-- ⚠️ Errors: 0
-- Era files saved: **9**
-
-**Biggest NM moves (15%+):**
-- Inkay (Promo · Holo) — McDonald's Promos 2014 006/012: $9.47 → $19.75
-- Haunter (Unlimited) — Base Set (Shadowless) 029/102: $11.69 → $23.76
-- Torchic (Non-Holo · 017 (Target Promo) — Nintendo Promos 017: $16.07 → $31.25
-- Garchomp LV.X (Holo) — Majestic Dawn 97/100: $343.50 → $102.66
-- Dragonair (Reverse Holo) — Triumphant 32/102: $40.15 → $25.43
-- Mightyena (Reverse Holo · Delta Species) — EX Delta Species 24/113: $61.69 → $73.21
-- Mudkip (Non-Holo) — Great Encounters 80/106: $13.22 → $10.82
-- Lugia (Holo · XY Fates Collide) — Deck Exclusives 078/124: $73.73 → $86.80
-- Psyduck (1st Edition) — Fossil 53/62: $12.69 → $14.85
-- Pikachu (Red Cheeks) (1st Edition) — Base Set (Shadowless) 058/102: $429.98 → $500.00
-
-**Outlier prices fixed (303):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
-- Dark Typhlosion (Unlimited Holo) — Neo Destiny 010/105: NM $202.36 → $92.54
-- Light Togetic (Unlimited Holo) — Neo Destiny 015/105: LP $107.65 → $74.08
-- Togepi (1st Edition) — Neo Destiny 056/105: MP $42.12 → $33.38
-- Donphan (Reverse Holo) — Aquapolis 007/147: LP $46.63 → $34.42
-- Jigglypuff (1st Edition) — Neo Destiny 044/105: MP $25.20 → $23.92
-- Dark Slowbro (Reverse Holo) — Legendary Collection 008/110: DMG $146.55 → $140.57
-- Primeape (Non-Holo) — Aquapolis 029/147: DMG $34.99 → $19.24
-- Ampharos (Non-Holo) — Aquapolis 001/147: LP $37.06 → $28.30
-- Gyarados (Reverse Holo) — Legendary Collection 012/110: LP $299.99 → $179.45, MP $522.89 → $179.45, DMG $213.27 → $179.45
-- Sneasel (Reverse Holo) — Aquapolis 110/147: DMG $17.65 → $17.32
-- Porygon (1st Edition) — Neo Destiny 078/105: DMG $6.37 → $2.20
-- Erika's Clefairy (1st Edition) — Gym Heroes 025/132: MP $17.83 → $17.79
-- Sneasel (1st Edition) — Neo Revelation 24/64: DMG $8.05 → $3.63
-- Feraligatr (Reverse Holo · 46) — Expedition 046/165: LP $63.69 → $62.50
-- Beedrill (Reverse Holo) — Legendary Collection 020/110: DMG $74.18 → $41.87
-- …and 288 more
