@@ -207,6 +207,12 @@
 "card": "Ho-Oh ex (Holo) (Holo) POP Series 3 017/017",
 "until": "2027-01-14"
 },
+"019c97a1-f1d8-7657-9923-96517391d68c": {
+"auto": true,
+"card": "Ditto (3) (1st Edition Holo) Fossil 03/62",
+"sleeper": true,
+"until": "2027-01-16"
+},
 "019c97a1-f231-72ed-898c-77b45f53d069": {
 "auto": true,
 "card": "Gyarados (1st Edition Holo) Base Set (Shadowless) 006/102",
@@ -220,7 +226,7 @@
 },
 "dismissed": [],
 "setlist": {
-"fetched": "2026-11-16",
+"fetched": "2026-12-17",
 "sets": [
 {
 "game": "pokemon",
@@ -641,6 +647,11 @@
 "game": "pokemon",
 "name": "ME06: Delta Reign",
 "slug": "pokemon--me06-delta-reign"
+},
+{
+"game": "pokemon",
+"name": "ME07: Flowing Fists",
+"slug": "pokemon--me07-flowing-fists"
 },
 {
 "game": "pokemon",
@@ -1462,7 +1473,7 @@
 "found": 0,
 "name": "Diamond and Pearl Promos",
 "records": 66,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--double-crisis": {
@@ -1502,64 +1513,64 @@
 "pokemon--ex-battle-stadium": {
 "found": 0,
 "name": "EX Battle Stadium",
-"records": 52,
-"scanned": "2026-12-08",
+"records": 48,
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-crystal-guardians": {
 "found": 0,
 "name": "EX Crystal Guardians",
 "records": 191,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-delta-species": {
 "found": 0,
 "name": "EX Delta Species",
 "records": 225,
-"scanned": "2026-12-08",
-"sleepers": 0
+"scanned": "2026-12-17",
+"sleepers": 1
 },
 "pokemon--ex-deoxys": {
-"found": 0,
+"found": 1,
 "name": "EX Deoxys",
 "records": 230,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-dragon": {
 "found": 0,
 "name": "EX Dragon",
 "records": 191,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-dragon-frontiers": {
 "found": 1,
 "name": "EX Dragon Frontiers",
 "records": 193,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-emerald": {
-"found": 1,
+"found": 0,
 "name": "EX Emerald",
 "records": 226,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-firered-and-leafgreen": {
 "found": 0,
 "name": "EX FireRed & LeafGreen",
 "records": 252,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-hidden-legends": {
 "found": 0,
 "name": "EX Hidden Legends",
 "records": 199,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--ex-holon-phantoms": {
@@ -1698,7 +1709,7 @@
 "found": 0,
 "name": "Legendary Treasures",
 "records": 220,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
@@ -1754,7 +1765,7 @@
 "found": 0,
 "name": "Next Destinies",
 "records": 207,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--nintendo-promos": {
@@ -1768,21 +1779,21 @@
 "found": 0,
 "name": "Noble Victories",
 "records": 215,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--plasma-blast": {
 "found": 0,
 "name": "Plasma Blast",
 "records": 201,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--plasma-freeze": {
 "found": 0,
 "name": "Plasma Freeze",
 "records": 228,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--plasma-storm": {
@@ -1913,21 +1924,21 @@
 "found": 0,
 "name": "Stormfront",
 "records": 203,
-"scanned": "2026-12-07",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--supreme-victors": {
 "found": 0,
 "name": "Supreme Victors",
 "records": 297,
-"scanned": "2026-12-07",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--team-rocket": {
 "found": 0,
 "name": "Team Rocket",
 "records": 174,
-"scanned": "2026-12-07",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--triumphant": {
@@ -1955,14 +1966,14 @@
 "found": 0,
 "name": "WoTC Promo",
 "records": 72,
-"scanned": "2026-12-07",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--xy-ancient-origins": {
 "found": 0,
 "name": "XY - Ancient Origins",
 "records": 206,
-"scanned": "2026-12-07",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--xy-base-set": {
@@ -1976,14 +1987,14 @@
 "found": 0,
 "name": "XY - BREAKpoint",
 "records": 252,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--xy-breakthrough": {
 "found": 0,
 "name": "XY - BREAKthrough",
 "records": 365,
-"scanned": "2026-12-08",
+"scanned": "2026-12-17",
 "sleepers": 0
 },
 "pokemon--xy-evolutions": {
