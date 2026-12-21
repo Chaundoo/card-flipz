@@ -42,6 +42,11 @@
 "card": "Cubone (Reverse Holo) Aquapolis 072/147",
 "until": "2027-01-09"
 },
+"019c9761-9777-7af9-ad11-31331955ffeb": {
+"auto": true,
+"card": "Deoxys ex (Normal Forme) (Non-Holo) EX Deoxys 97/107",
+"until": "2027-01-20"
+},
 "019c9763-c022-749a-b29e-753c0897dcfc": {
 "auto": true,
 "card": "Espeon (Reverse Holo) Aquapolis 011/147",
@@ -113,6 +118,11 @@
 "card": "Reshiram EX (Holo) Next Destinies 22/99",
 "until": "2027-01-23"
 },
+"019c9779-1181-7e6c-8a21-3f3b062c57c5": {
+"auto": true,
+"card": "Riolu - BW33 (Cosmos Holo) (Holo) Black and White Promos BW33",
+"until": "2027-01-20"
+},
 "019c9779-11b3-74cd-a2fa-4acbf6eb0e4f": {
 "auto": true,
 "card": "Rocket's Moltres (1st Edition Holo) Gym Heroes 012/132",
@@ -177,6 +187,11 @@
 "card": "Larvitar (51) (Reverse Holo) Unleashed 51/95",
 "until": "2027-01-23"
 },
+"019c9791-e48f-741f-acfd-4d85580cda3f": {
+"auto": true,
+"card": "Latias ex (Delta Species) (Holo) EX Dragon Frontiers 95/101",
+"until": "2027-01-20"
+},
 "019c9791-e4c6-7e2b-ac9f-67eba93337a0": {
 "auto": true,
 "card": "Leafeon LV.X (Holo) Majestic Dawn 99/100",
@@ -217,6 +232,18 @@
 "auto": true,
 "card": "Gyarados (1st Edition Holo) Base Set (Shadowless) 006/102",
 "until": "2027-01-09"
+},
+"019c97a1-f234-72fe-936e-dc4d92a814d8": {
+"auto": true,
+"card": "Clefairy (1st Edition Holo) Base Set (Shadowless) 005/102",
+"sleeper": true,
+"until": "2027-01-20"
+},
+"019c97a1-f263-7030-8311-6e7323a9489e": {
+"auto": true,
+"card": "Arcanine (1st Edition) Base Set (Shadowless) 023/102",
+"sleeper": true,
+"until": "2027-01-20"
 },
 "019fbe7e-cecd-7094-97de-27f32804a565": {
 "auto": true,
@@ -1577,71 +1604,71 @@
 "found": 0,
 "name": "EX Holon Phantoms",
 "records": 213,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--ex-legend-maker": {
 "found": 0,
 "name": "EX Legend Maker",
 "records": 177,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--ex-power-keepers": {
 "found": 0,
 "name": "EX Power Keepers",
 "records": 203,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--ex-ruby-and-sapphire": {
-"found": 0,
+"found": 1,
 "name": "EX Ruby and Sapphire",
 "records": 213,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--ex-sandstorm": {
-"found": 0,
+"found": 2,
 "name": "EX Sandstorm",
 "records": 196,
-"scanned": "2026-12-09",
-"sleepers": 0
+"scanned": "2026-12-21",
+"sleepers": 1
 },
 "pokemon--ex-team-magma-vs-team-aqua": {
-"found": 2,
+"found": 0,
 "name": "EX Team Magma vs Team Aqua",
 "records": 190,
-"scanned": "2026-12-09",
-"sleepers": 1
+"scanned": "2026-12-21",
+"sleepers": 0
 },
 "pokemon--ex-team-rocket-returns": {
 "found": 0,
 "name": "EX Team Rocket Returns",
 "records": 234,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--ex-unseen-forces": {
 "found": 0,
 "name": "EX Unseen Forces",
 "records": 249,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--expedition": {
 "found": 1,
 "name": "Expedition",
 "records": 327,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--fossil": {
 "found": 0,
 "name": "Fossil",
 "records": 131,
-"scanned": "2026-12-09",
-"sleepers": 1
+"scanned": "2026-12-21",
+"sleepers": 0
 },
 "pokemon--generations": {
 "found": 0,
@@ -1654,21 +1681,21 @@
 "found": 0,
 "name": "Great Encounters",
 "records": 213,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--gym-challenge": {
-"found": 0,
+"found": 1,
 "name": "Gym Challenge",
 "records": 274,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--gym-heroes": {
 "found": 0,
 "name": "Gym Heroes",
 "records": 273,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--heartgold-soulsilver": {
@@ -1695,7 +1722,7 @@
 "found": 0,
 "name": "Jungle",
 "records": 135,
-"scanned": "2026-12-09",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--kids-wb-promos": {
@@ -2001,42 +2028,42 @@
 "found": 0,
 "name": "XY - Evolutions",
 "records": 259,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-fates-collide": {
 "found": 0,
 "name": "XY - Fates Collide",
 "records": 264,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-flashfire": {
 "found": 0,
 "name": "XY - Flashfire",
 "records": 238,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-furious-fists": {
 "found": 0,
 "name": "XY - Furious Fists",
 "records": 255,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-phantom-forces": {
 "found": 0,
 "name": "XY - Phantom Forces",
 "records": 259,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-primal-clash": {
 "found": 0,
 "name": "XY - Primal Clash",
 "records": 328,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-promos": {
@@ -2050,7 +2077,7 @@
 "found": 0,
 "name": "XY - Roaring Skies",
 "records": 231,
-"scanned": "2026-12-08",
+"scanned": "2026-12-21",
 "sleepers": 0
 },
 "pokemon--xy-steam-siege": {
@@ -7269,6 +7296,36 @@
 "set:Majestic Dawn",
 "kind:holo",
 "price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-21",
+"f": [
+"pokemon:latias",
+"set:EX Dragon Frontiers",
+"kind:holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-21",
+"f": [
+"pokemon:riolu",
+"set:Black and White Promos",
+"kind:promo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-21",
+"f": [
+"pokemon:deoxys",
+"set:EX Deoxys",
+"kind:holo",
+"price:$50-100"
 ],
 "v": -0.5
 }
