@@ -1729,7 +1729,7 @@
 "found": 0,
 "name": "Kids WB Promos",
 "records": 6,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--legendary-treasures": {
@@ -1740,52 +1740,52 @@
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
-"found": 0,
+"found": 1,
 "name": "Legends Awakened",
 "records": 288,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--majestic-dawn": {
-"found": 1,
+"found": 0,
 "name": "Majestic Dawn",
 "records": 200,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--mysterious-treasures": {
-"found": 0,
+"found": 1,
 "name": "Mysterious Treasures",
 "records": 248,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--neo-destiny": {
 "found": 0,
 "name": "Neo Destiny",
 "records": 232,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--neo-discovery": {
 "found": 0,
 "name": "Neo Discovery",
 "records": 155,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--neo-genesis": {
 "found": 0,
 "name": "Neo Genesis",
 "records": 229,
-"scanned": "2026-12-10",
-"sleepers": 1
+"scanned": "2026-12-22",
+"sleepers": 0
 },
 "pokemon--neo-revelation": {
 "found": 0,
 "name": "Neo Revelation",
 "records": 136,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--next-destinies": {
@@ -1799,7 +1799,7 @@
 "found": 0,
 "name": "Nintendo Promos",
 "records": 101,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--noble-victories": {
@@ -1827,7 +1827,7 @@
 "found": 0,
 "name": "Plasma Storm",
 "records": 265,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--platinum": {
@@ -1838,66 +1838,66 @@
 "sleepers": 0
 },
 "pokemon--pop-series-1": {
-"found": 0,
+"found": 1,
 "name": "POP Series 1",
 "records": 25,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-2": {
 "found": 0,
 "name": "POP Series 2",
 "records": 25,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-3": {
-"found": 1,
+"found": 0,
 "name": "POP Series 3",
 "records": 25,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-4": {
 "found": 0,
 "name": "POP Series 4",
 "records": 26,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-5": {
 "found": 0,
 "name": "POP Series 5",
 "records": 25,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-6": {
 "found": 0,
 "name": "POP Series 6",
 "records": 26,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-7": {
 "found": 0,
 "name": "POP Series 7",
 "records": 24,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-8": {
 "found": 0,
 "name": "POP Series 8",
 "records": 31,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--pop-series-9": {
 "found": 0,
 "name": "POP Series 9",
 "records": 24,
-"scanned": "2026-12-10",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--rising-rivals": {
@@ -1972,21 +1972,21 @@
 "found": 0,
 "name": "Triumphant",
 "records": 196,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--undaunted": {
 "found": 0,
 "name": "Undaunted",
 "records": 173,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--unleashed": {
 "found": 0,
 "name": "Unleashed",
 "records": 181,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--wotc-promo": {
@@ -2007,7 +2007,7 @@
 "found": 0,
 "name": "XY Base Set",
 "records": 321,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 },
 "pokemon--xy-breakpoint": {
@@ -2084,7 +2084,7 @@
 "found": 0,
 "name": "XY - Steam Siege",
 "records": 253,
-"scanned": "2026-12-09",
+"scanned": "2026-12-22",
 "sleepers": 0
 }
 },
