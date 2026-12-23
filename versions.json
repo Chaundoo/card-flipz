@@ -1,21 +1,21 @@
 {
  "files": {
-  "candidates.json": "ec56ff92969e",
-  "eras/bw/bw.json": "04b3794ad27f",
-  "eras/dp-hgss/dp-hgss.json": "4d9c607c7ad5",
+  "candidates.json": "734918b1803a",
+  "eras/bw/bw.json": "0719ff925ce4",
+  "eras/dp-hgss/dp-hgss.json": "616d961a9e38",
   "eras/eras.json": "69305f4aa2b7",
-  "eras/ex/ex.json": "a415b2ea9199",
+  "eras/ex/ex.json": "a8f5f2f06f05",
   "eras/me/me.json": "b7af9c30f6a3",
-  "eras/other/other.json": "df5653941f61",
-  "eras/sm/sm.json": "23fb6b787627",
+  "eras/other/other.json": "f68b1c856494",
+  "eras/sm/sm.json": "5c3b7a28c072",
   "eras/sv/sv.json": "aa2f6bdc473c",
-  "eras/swsh/swsh.json": "c2cef8df1978",
-  "eras/wotc/wotc.json": "af077a6860dc",
-  "eras/xy/xy.json": "20a4ad035d66",
+  "eras/swsh/swsh.json": "ba0b8b838a68",
+  "eras/wotc/wotc.json": "fac90130b5dc",
+  "eras/xy/xy.json": "d79e94b093bd",
   "graded/charts.json": "fa354afbb8cf",
   "graded/heat.json": "44d5e3c7df13",
   "pairings.json": "07e5d8a7892e",
   "profitlog.json": "2aee20806e06",
-  "sleepers.json": "0015f5132559"
+  "sleepers.json": "909147af4fc3"
  }
 }
