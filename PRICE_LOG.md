@@ -2,6 +2,49 @@
 
 Newest first. Written automatically by the daily GitHub job.
 
+## ✅ OK — price update 2026-12-23
+
+- Cards refreshed: **2370** of 2374 in 1m 26s · all matched cards are up to date
+- API requests used: **25** (prices 25, matching new cards 0, set list 0; max 60) · API says **68** left today
+- Kept free for adding cards: 10 requests
+- 🔗 Newly matched cards: **0** · still unmatched: 4
+- ✅ Prices changed: **1845**
+- ➖ Checked, prices unchanged: 525
+- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
+- ❔ Couldn't match (tried again in 7 days): 0
+- ⚠️ Errors: 0
+- Era files saved: **10**
+
+**Biggest NM moves (15%+):**
+- Mewtwo LV.X (Promo · Holo) — Diamond and Pearl Promos DP28: $212.14 → $445.45
+- Dialga (Holo) — Majestic Dawn 4/100: $52.65 → $105.36
+- Sceptile (Holo) — Stormfront 10/100: $76.96 → $37.10
+- Lugia (Unlimited Holo) — Neo Genesis 9/111: $513.48 → $763.49
+- Latias ex (Holo) — EX Dragon 93/97: $177.00 → $262.23
+- Delcatty ex (Holo) — EX Crystal Guardians 91/100: $111.66 → $139.99
+- Dialga (Holo) — Diamond and Pearl Promos DP49: $38.02 → $47.36
+- Infernape LV.X (Promo · Holo) — Diamond and Pearl Promos DP10: $183.74 → $226.67
+- Slowbro (Reverse Holo) — Undaunted 38/90: $72.92 → $87.99
+- Gyarados (Holo · DP Stormfront) — Deck Exclusives 019/100: $51.46 → $61.41
+
+**Outlier prices fixed (319):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
+- Dark Typhlosion (Unlimited Holo) — Neo Destiny 010/105: NM $223.20 → $89.66
+- Light Togetic (Unlimited Holo) — Neo Destiny 015/105: LP $101.52 → $77.88
+- Donphan (Reverse Holo) — Aquapolis 007/147: LP $45.89 → $36.25
+- Jigglypuff (1st Edition) — Neo Destiny 044/105: MP $30.31 → $27.87
+- Wooper (1st Edition) — Neo Discovery 71/75: DMG $5.00 → $4.36
+- Gyarados (Unlimited Holofoil) — Base Set (Shadowless) 006/102: LP $118.55 → $116.59
+- Haunter (Unlimited) — Base Set (Shadowless) 029/102: NM $25.33 → $11.77
+- Ampharos (Non-Holo) — Aquapolis 001/147: LP $38.03 → $35.73
+- Gyarados (Reverse Holo) — Legendary Collection 012/110: NM $179.45 → $700.00
+- Light Arcanine (Unlimited Holofoil) — Neo Destiny 012/105: MP $268.23 → $184.04
+- Venusaur (Unlimited Holofoil) — Base Set (Shadowless) 015/102: LP $490.00 → $480.00
+- Cubone (1st Edition) — Jungle 50/64: DMG $2.10 → $2.05
+- Porygon (1st Edition) — Neo Destiny 078/105: DMG $6.37 → $2.20
+- Sneasel (1st Edition) — Neo Revelation 24/64: DMG $6.25 → $3.80
+- Arbok (Reverse Holo · 35) — Expedition 035/165: MP $29.11 → $29.00
+- …and 304 more
+
 ## ✅ OK — TCGplayer sales check 2026-12-22
 
 - Cards looked up on TCGplayer: **211** in 23m 58s (another 196 waited for next week)
@@ -1127,44 +1170,3 @@ Stopped early: request budget for this run used (the rest is kept free).
 - Feraligatr (Reverse Holo · 46) — Expedition 046/165: LP $63.36 → $62.50
 - Beedrill (Reverse Holo) — Legendary Collection 020/110: DMG $85.58 → $41.58
 - …and 318 more
-
-## ✅ OK — TCGplayer sales check 2026-11-17
-
-- Cards looked up on TCGplayer: **209** in 23m 40s (another 197 waited for next week)
-- ✅ Prices checked against real sales: **187**
-- ➖ No sales in 90 days (kept old prices): 20
-- ❌ Blocked by TCGplayer: **0**
-- ⚠️ Errors: 0 · no history: 0 · printing unclear: 2
-- 🐢 Sales counted for sleepers / Low sales flags: **207** cards (59 were picked just for that)
-
-**Prices that moved 15%+ after checking real sales (70):**
-- Sabrina's Gengar (1st Edition) — Gym Challenge 029/132 [estimate, top flip]: NM $1,054.99 → $149.55 est., LP $244.41 → $149.55 est.
-- Pikachu (Holo) — POP Series 5 012/017 [estimate, top flip]: DMG $86.70 → $250.00
-- Eevee - 069/113 (Reverse Holo) — EX Delta Species 69/113 [estimate, top flip]: LP $110.87 → $130.00, MP $80.58 → $67.50, DMG $15.00 → $38.54 est.
-- Solosis (Illustration Rare) — Black Bolt 118/086 [estimate, top flip]: MP $5.00 → $12.82
-- Dark Dragonite (Reverse Holo) — EX Team Rocket Returns 15/109 [top flip]: LP $1,999.99 → $1,149.99
-- Mewtwo (20) (Reverse Holo) — Expedition 020/165 [top flip]: LP $749.99 → $424.99
-- Mewtwo (Delta Species) (Reverse Holo) — EX Delta Species 12/113 [top flip]: NM $1,049.99 → $739.02 est., LP $499.00 → $599.00, DMG $193.02 → $143.37
-- Cubone (Reverse Holo) — EX Delta Species 60/113 [top flip]: NM $114.70 → $149.99
-- Cubone (Reverse Holo) — EX FireRed & LeafGreen 60/112 [top flip]: LP $127.62 → $161.22, MP $82.41 → $52.25
-- Ho-Oh (Holo · Cosmos Holo) — Deck Exclusives 027/115 [top flip]: NM $65.21 → $97.99
-- Shining Celebi (Unlimited Holo) — Neo Destiny 106/105 [estimate]: NM $749.99 → $949.99, MP $298.28 → $385.34
-- Blastoise (4) (Holo) — Expedition 004/165 [estimate]: NM $646.99 → $1,111.67 est., DMG $191.92 → $150.00
-- Deoxys (Delta Species - Normal Forme) (Reverse Holo) — EX Holon Phantoms 5/110 [estimate]: LP $175.00 → $295.00, MP $123.83 → $189.93, DMG $38.13 → $51.25
-- Crobat (H5) (Holo) — Skyridge H05/H32 [estimate]: LP $281.47 → $191.20, MP $281.47 → $191.20 est.
-- Suicune (H25) (Holo) — Aquapolis H25/H32 [estimate]: MP $225.00 → $280.98
-- Houndoom (1st Edition Holo) — Neo Revelation 08/64 [estimate]: NM $539.99 → $700.00, LP $447.70 → $600.00
-- Mew ex (Holo) — EX Holon Phantoms 100/110 [estimate]: LP $347.83 → $700.00
-- Suicune (14) (1st Edition Holo) — Neo Revelation 14/64 [estimate]: MP $167.90 → $399.95
-- Empoleon (117 Secret Rare) (Holo) — Plasma Freeze 117/116 [estimate]: LP $786.16 → $1,050.00 est.
-- Snorlax (Delta Species) (Reverse Holo) — EX Dragon Frontiers 10/101 [estimate]: NM $496.33 → $999.97, LP $282.91 → $333.61, MP $201.15 → $240.25
-- Mew (Delta Species) (Non-Holo) — POP Series 5 003/017 [estimate]: DMG $153.14 → $309.94 est.
-- Gengar (Reverse Holo) — Stormfront 18/100 [estimate]: MP $63.40 → $123.33, DMG $63.40 → $79.99
-- Tyranitar (29) (Holo) — Expedition 029/165 [estimate]: MP $199.77 → $311.00 est.
-- Alakazam E4 Lv.X (Holo) — Rising Rivals 103/111 [estimate]: DMG $93.00 → $75.00
-- Dark Slowbro (Reverse Holo) — Legendary Collection 008/110 [estimate]: MP $140.57 → $275.99
-- …and 45 more
-
-**Problem cards (2):**
-- printing: Shining Gyarados (1st Edition Holo) — Neo Revelation 65/64 — couldn't tell which TCGplayer printing this card is
-- printing: Shining Raichu (1st Edition Holo) — Neo Destiny 111/105 — couldn't tell which TCGplayer printing this card is
