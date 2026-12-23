@@ -1394,80 +1394,80 @@
 },
 "sets": {
 "pokemon--aquapolis": {
-"found": 0,
+"found": 1,
 "name": "Aquapolis",
 "records": 339,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--arceus": {
 "found": 0,
 "name": "Arceus",
 "records": 216,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--base-set": {
 "found": 0,
 "name": "Base Set",
 "records": 110,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--base-set-2": {
 "found": 0,
 "name": "Base Set 2",
 "records": 138,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--base-set-shadowless": {
-"found": 0,
+"found": 1,
 "name": "Base Set (Shadowless)",
 "records": 213,
-"scanned": "2026-12-15",
-"sleepers": 2
+"scanned": "2026-12-23",
+"sleepers": 0
 },
 "pokemon--best-of-promos": {
 "found": 0,
 "name": "Best of Promos",
 "records": 15,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--black-and-white": {
 "found": 0,
 "name": "Black and White",
 "records": 242,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--black-and-white-promos": {
 "found": 1,
 "name": "Black and White Promos",
 "records": 150,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--boundaries-crossed": {
 "found": 0,
 "name": "Boundaries Crossed",
 "records": 292,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--burger-king-promos": {
 "found": 0,
 "name": "Burger King Promos",
 "records": 24,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--call-of-legends": {
 "found": 0,
 "name": "Call of Legends",
 "records": 205,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--champions-path": {
@@ -1477,10 +1477,10 @@
 "scanned": "2026-10-26"
 },
 "pokemon--dark-explorers": {
-"found": 0,
+"found": 1,
 "name": "Dark Explorers",
 "records": 213,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--detective-pikachu": {
@@ -1493,7 +1493,7 @@
 "found": 0,
 "name": "Diamond and Pearl",
 "records": 261,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--diamond-and-pearl-promos": {
@@ -1507,7 +1507,7 @@
 "found": 0,
 "name": "Double Crisis",
 "records": 71,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--dragon-majesty": {
@@ -1520,21 +1520,21 @@
 "found": 0,
 "name": "Dragon Vault",
 "records": 24,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--dragons-exalted": {
 "found": 0,
 "name": "Dragons Exalted",
 "records": 243,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--emerging-powers": {
 "found": 0,
 "name": "Emerging Powers",
 "records": 217,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--ex-battle-stadium": {
@@ -1674,7 +1674,7 @@
 "found": 0,
 "name": "Generations",
 "records": 188,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--great-encounters": {
@@ -1709,7 +1709,7 @@
 "found": 0,
 "name": "HGSS Promos",
 "records": 38,
-"scanned": "2026-12-15",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--hidden-fates": {
@@ -1834,7 +1834,7 @@
 "found": 0,
 "name": "Platinum",
 "records": 262,
-"scanned": "2026-12-10",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--pop-series-1": {
@@ -1904,21 +1904,21 @@
 "found": 0,
 "name": "Rising Rivals",
 "records": 224,
-"scanned": "2026-12-10",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--rumble": {
-"found": 0,
+"found": 1,
 "name": "Rumble",
 "records": 17,
-"scanned": "2026-12-10",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--secret-wonders": {
 "found": 0,
 "name": "Secret Wonders",
 "records": 266,
-"scanned": "2026-12-10",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--shining-legends": {
@@ -2070,7 +2070,7 @@
 "found": 0,
 "name": "XY Promos",
 "records": 273,
-"scanned": "2026-12-10",
+"scanned": "2026-12-23",
 "sleepers": 0
 },
 "pokemon--xy-roaring-skies": {
