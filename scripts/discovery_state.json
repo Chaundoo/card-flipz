@@ -47,10 +47,20 @@
 "card": "Deoxys ex (Normal Forme) (Non-Holo) EX Deoxys 97/107",
 "until": "2027-01-20"
 },
+"019c9761-98bf-75e7-9875-dc4959ffe82f": {
+"auto": true,
+"card": "Dragonite (43) (Reverse Holo) Expedition 043/165",
+"until": "2027-01-23"
+},
 "019c9763-c022-749a-b29e-753c0897dcfc": {
 "auto": true,
 "card": "Espeon (Reverse Holo) Aquapolis 011/147",
 "until": "2027-01-09"
+},
+"019c9763-c024-780a-8091-205a1a1b60f6": {
+"auto": true,
+"card": "Espeon (Reverse Holo) EX Sandstorm 16/100",
+"until": "2027-01-23"
 },
 "019c9763-c02b-7c20-a817-1104c041f241": {
 "card": "Espeon (Reverse Holo) Dark Explorers 48/108",
@@ -123,6 +133,11 @@
 "card": "Riolu - BW33 (Cosmos Holo) (Holo) Black and White Promos BW33",
 "until": "2027-01-20"
 },
+"019c9779-11a8-74f9-ba92-ada0ff688f06": {
+"auto": true,
+"card": "Rocket's Mewtwo (1st Edition Holo) Gym Challenge 014/132",
+"until": "2027-01-23"
+},
 "019c9779-11b3-74cd-a2fa-4acbf6eb0e4f": {
 "auto": true,
 "card": "Rocket's Moltres (1st Edition Holo) Gym Heroes 012/132",
@@ -137,6 +152,11 @@
 "auto": true,
 "card": "Salamence ex (Delta Species) (Holo) EX Dragon Frontiers 98/101",
 "until": "2027-01-06"
+},
+"019c977b-1ec2-7a49-8bfe-846c83cf59e5": {
+"auto": true,
+"card": "Sceptile - 11/109 (Reverse Holo) EX Ruby and Sapphire 11/109",
+"until": "2027-01-23"
 },
 "019c977f-817d-799a-83c6-726874f1b197": {
 "auto": true,
@@ -1500,7 +1520,7 @@
 "found": 0,
 "name": "Diamond and Pearl Promos",
 "records": 66,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--double-crisis": {
@@ -1541,63 +1561,63 @@
 "found": 0,
 "name": "EX Battle Stadium",
 "records": 48,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-crystal-guardians": {
 "found": 0,
 "name": "EX Crystal Guardians",
 "records": 191,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-delta-species": {
 "found": 0,
 "name": "EX Delta Species",
 "records": 225,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 1
 },
 "pokemon--ex-deoxys": {
-"found": 1,
+"found": 0,
 "name": "EX Deoxys",
 "records": 230,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-dragon": {
 "found": 0,
 "name": "EX Dragon",
 "records": 191,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-dragon-frontiers": {
-"found": 1,
+"found": 0,
 "name": "EX Dragon Frontiers",
 "records": 193,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-emerald": {
-"found": 0,
+"found": 1,
 "name": "EX Emerald",
 "records": 226,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-firered-and-leafgreen": {
-"found": 0,
+"found": 1,
 "name": "EX FireRed & LeafGreen",
 "records": 252,
-"scanned": "2026-12-17",
-"sleepers": 0
+"scanned": "2026-12-24",
+"sleepers": 1
 },
 "pokemon--ex-hidden-legends": {
 "found": 0,
 "name": "EX Hidden Legends",
 "records": 199,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--ex-holon-phantoms": {
@@ -1702,7 +1722,7 @@
 "found": 0,
 "name": "HeartGold SoulSilver",
 "records": 237,
-"scanned": "2026-12-15",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--hgss-promos": {
@@ -1736,7 +1756,7 @@
 "found": 0,
 "name": "Legendary Treasures",
 "records": 220,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
@@ -1792,7 +1812,7 @@
 "found": 0,
 "name": "Next Destinies",
 "records": 207,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--nintendo-promos": {
@@ -1806,21 +1826,21 @@
 "found": 0,
 "name": "Noble Victories",
 "records": 215,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--plasma-blast": {
 "found": 0,
 "name": "Plasma Blast",
 "records": 201,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--plasma-freeze": {
 "found": 0,
 "name": "Plasma Freeze",
 "records": 228,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--plasma-storm": {
@@ -1928,10 +1948,10 @@
 "scanned": "2026-10-28"
 },
 "pokemon--skyridge": {
-"found": 0,
+"found": 1,
 "name": "Skyridge",
 "records": 335,
-"scanned": "2026-12-15",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--sm-promos": {
@@ -1944,28 +1964,28 @@
 "found": 0,
 "name": "Southern Islands",
 "records": 19,
-"scanned": "2026-12-15",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--stormfront": {
 "found": 0,
 "name": "Stormfront",
 "records": 203,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--supreme-victors": {
 "found": 0,
 "name": "Supreme Victors",
 "records": 297,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--team-rocket": {
 "found": 0,
 "name": "Team Rocket",
 "records": 174,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--triumphant": {
@@ -1993,14 +2013,14 @@
 "found": 0,
 "name": "WoTC Promo",
 "records": 72,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--xy-ancient-origins": {
 "found": 0,
 "name": "XY - Ancient Origins",
 "records": 206,
-"scanned": "2026-12-17",
+"scanned": "2026-12-24",
 "sleepers": 0
 },
 "pokemon--xy-base-set": {
@@ -7326,6 +7346,46 @@
 "set:EX Deoxys",
 "kind:holo",
 "price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-24",
+"f": [
+"pokemon:espeon",
+"set:EX Sandstorm",
+"kind:reverse holo",
+"price:$50-100"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-24",
+"f": [
+"pokemon:sceptile",
+"set:EX Ruby and Sapphire",
+"kind:reverse holo",
+"price:$20-50"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-24",
+"f": [
+"pokemon:dragonite",
+"set:Expedition",
+"kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-24",
+"f": [
+"pokemon:rocket's mewtwo",
+"set:Gym Challenge",
+"kind:holo",
+"price:$100+"
 ],
 "v": -0.5
 }
