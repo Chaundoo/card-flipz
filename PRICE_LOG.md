@@ -2,6 +2,27 @@
 
 Newest first. Written automatically by the daily GitHub job.
 
+## ⚠️ PARTIAL — price update 2026-12-30
+
+Stopped early: too many errors in a row; stopped to be safe.
+
+- Cards refreshed: **0** of 2374 in 0m 56s · 2370 matched cards still waiting
+- API requests used: **16** (prices 16, matching new cards 0, set list 0; max 60)
+- Kept free for adding cards: 10 requests
+- 🔗 Newly matched cards: **0** · still unmatched: 4
+- ✅ Prices changed: **0**
+- ➖ Checked, prices unchanged: 0
+- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
+- ❔ Couldn't match (tried again in 7 days): 0
+- ⚠️ Errors: 4
+- Era files saved: **0**
+
+**Problem cards (4):**
+- error: batch of 100 cards — gave up after retries
+- error: batch of 100 cards — gave up after retries
+- error: batch of 100 cards — gave up after retries
+- error: batch of 100 cards — gave up after retries
+
 ## ✅ OK — TCGplayer sales check 2026-12-29
 
 - Cards looked up on TCGplayer: **210** in 24m 0s (another 172 waited for next week)
@@ -1156,46 +1177,3 @@ Stopped early: too many errors in a row; stopped to be safe.
 - nomatch: Pikachu (Radiant Collection) — Legendary Treasures RC7/RC25 — couldn't find this card on TCG Price Lookup
 - nomatch: Pikachu (Full Art) — Generations RC29/RC32 — couldn't find this card on TCG Price Lookup
 - nomatch: Gyarados (Cosmos Holo) — Ancient Origins 21/98 — couldn't find this card on TCG Price Lookup
-
-## ✅ OK — price update 2026-11-25
-
-- Cards refreshed: **2368** of 2374 in 1m 21s · all matched cards are up to date
-- API requests used: **24** (prices 24, matching new cards 0, set list 0; max 60) · API says **68** left today
-- Kept free for adding cards: 10 requests
-- 🔗 Newly matched cards: **0** · still unmatched: 4
-- ✅ Prices changed: **85**
-- ➖ Checked, prices unchanged: 2283
-- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
-- ❔ Couldn't match (tried again in 7 days): 0
-- ⚠️ Errors: 0
-- Era files saved: **5**
-
-**Biggest NM moves (15%+):**
-- Pikachu (Holo) — POP Series 4 013/017: $62.16 → $369.63
-- Blastoise (36) (Reverse Holo) — Expedition 036/165: $165.00 → $300.17
-- Deoxys (Shiny) (Holo) — Call of Legends SL1: $500.00 → $850.00
-- Latios (Delta Species) (Reverse Holo) — EX Delta Species 9/113: $240.00 → $385.93
-- Gyarados (Red) (Reverse Holo) — HeartGold SoulSilver 123/123: $499.99 → $225.01
-- Lucario (Non-Holo) — Rumble 12: $279.99 → $414.34
-- Raichu (14) (1st Edition Holo) — Fossil 14/62: $149.00 → $208.87
-- Rocket's Snorlax (1st Edition) — Gym Heroes 033/132: $299.98 → $194.51
-- Squirtle (132) (Reverse Holo) — Expedition 132/165: $699.99 → $458.24
-- Charmander (Delta Species) (Reverse Holo) — EX Crystal Guardians 49/100: $281.94 → $202.18
-
-**Outlier prices fixed (328):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
-- Ampharos (Non-Holo) — Aquapolis 001/147: LP $38.41 → $28.30
-- Gyarados (Reverse Holo) — Legendary Collection 012/110: LP $299.99 → $179.45, MP $522.89 → $179.45, DMG $213.27 → $179.45
-- Sneasel (Reverse Holo) — Aquapolis 110/147: DMG $17.65 → $17.32
-- Porygon (1st Edition) — Neo Destiny 078/105: DMG $6.37 → $2.22
-- Erika's Clefairy (1st Edition) — Gym Heroes 025/132: MP $17.76 → $17.50
-- Sneasel (1st Edition) — Neo Revelation 24/64: DMG $8.05 → $3.54
-- Feraligatr (Reverse Holo · 46) — Expedition 046/165: LP $63.36 → $62.50
-- Beedrill (Reverse Holo) — Legendary Collection 020/110: DMG $85.58 → $41.59
-- Koga's Pidgeotto (1st Edition) — Gym Challenge 027/132: DMG $10.00 → $9.81
-- Rapidash (Holo · 26) — Expedition 026/165: LP $137.18 → $133.14
-- Diglett (Non-Holo) — Skyridge 050/144: MP $39.05 → $23.53
-- Venomoth (Non-Holo) — Skyridge 111/144: MP $8.46 → $8.40
-- Poliwhirl (Non-Holo) — Skyridge 088/144: MP $28.99 → $26.99
-- Suicune (H25) (Holo) — Aquapolis H25/H32: MP $240.48 → $225.00
-- Pikachu (Red Cheeks) (1st Edition) — Base Set (Shadowless) 058/102: LP $510.95 → $392.76
-- …and 313 more
