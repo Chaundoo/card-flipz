@@ -1,6 +1,6 @@
 {
  "files": {
-  "candidates.json": "86a200cae458",
+  "candidates.json": "1f0a420f988a",
   "eras/bw/bw.json": "d8ce8ce162ad",
   "eras/dp-hgss/dp-hgss.json": "813a5d96ed6f",
   "eras/eras.json": "69305f4aa2b7",
@@ -16,6 +16,6 @@
   "graded/heat.json": "617ab7ae336b",
   "pairings.json": "07e5d8a7892e",
   "profitlog.json": "2aee20806e06",
-  "sleepers.json": "53fbff014f9c"
+  "sleepers.json": "7d4117d6b64e"
  }
 }
