@@ -2,6 +2,55 @@
 
 Newest first. Written automatically by the daily GitHub job.
 
+## ✅ OK — price update 2026-12-31
+
+- Cards refreshed: **2374** of 2374 in 2m 50s · all matched cards are up to date
+- API requests used: **39** (prices 25, matching new cards 12, set list 2; max 60) · API says **55** left today
+- Kept free for adding cards: 10 requests
+- 🔗 Newly matched cards: **0** · still unmatched: 4
+- ✅ Prices changed: **2362**
+- ➖ Checked, prices unchanged: 8
+- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
+- ❔ Couldn't match (tried again in 7 days): 4
+- ⚠️ Errors: 0
+- Era files saved: **10**
+
+**Biggest NM moves (15%+):**
+- Dragonair (Reverse Holo) — Triumphant 32/102: $30.59 → $65.98
+- Kingdra (Delta Species) (Reverse Holo) — EX Holon Phantoms 10/110: $189.87 → $399.99
+- Rayquaza EX (123 Full Art) (Holo) — Dragons Exalted 123/124: $833.31 → $359.00
+- Palkia (Reverse Holo) — Call of Legends 19/95: $35.74 → $16.39
+- Luxray GL Lv.X (Holo) — Rising Rivals 109/111: $98.21 → $128.79
+- Electivire FB Lv.X (Holo) — Supreme Victors 144/147: $82.44 → $59.93
+- Kyogre - SM129 (Prerelease) [Staff] (Holo) — SM Promos SM129: $399.50 → $499.00
+- Squirtle - 082/112 (Reverse Holo) — EX FireRed & LeafGreen 82/112: $272.99 → $339.49
+- Torterra (Promo · Cracked Ice · Holo) — League & Championship Cards 010/095: $20.70 → $17.25
+- Kingdra (1st Edition Holo) — Neo Genesis 008/111: $143.66 → $165.50
+
+**Outlier prices fixed (317):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
+- Charizard (Classic Collection) — Celebrations 4/102: MP $103.31 → $73.83
+- Aerodactyl V (Holo · Alternate Full Art) — SWSH11: Lost Origin 180/196: MP $155.72 → $152.00
+- Rayquaza VMAX (Holo) — SWSH12: Silver Tempest Trainer Gallery TG20/TG30: LP $144.24 → $134.39, MP $139.71 → $134.39
+- Lugia V (Holo · Alternate Full Art) — SWSH12: Silver Tempest 186/195: LP $444.35 → $435.24
+- Regidrago V (Holo · Alternate Full Art) — SWSH12: Silver Tempest 184/195: LP $20.91 → $19.63, DMG $15.98 → $15.44
+- Sprigatito (Illustration Rare) — Paldea Evolved 196/193: MP $38.49 → $32.99, DMG $34.20 → $32.99
+- Marill (Illustration Rare) — Paldea Evolved 204/193: MP $35.52 → $34.63
+- Krookodile (Illustration Rare) — Black Bolt 137/086: MP $48.22 → $28.15, LP $37.67 → $34.89
+- Lilligant (Illustration Rare) — Black Bolt 092/086: LP $46.30 → $35.85
+- Dwebble (Illustration Rare) — Black Bolt 129/086: LP $41.39 → $24.75, MP $34.99 → $24.75, DMG $26.55 → $24.75
+- Volcarona (Illustration Rare) — Black Bolt 100/086: MP $42.28 → $42.22
+- Haxorus (Illustration Rare) — Black Bolt 147/086: LP $56.98 → $46.88, MP $68.97 → $46.88
+- Solosis (Illustration Rare) — Black Bolt 118/086: LP $26.85 → $19.29
+- Armarouge (Illustration Rare) — Scarlet & Violet 203/198: MP $11.55 → $10.49
+- Dondozo (Illustration Rare) — Scarlet & Violet 207/198: MP $11.04 → $10.57
+- …and 302 more
+
+**Problem cards (4):**
+- nomatch: Charizard (Cosmos Holo) — Legendary Treasures 19/113 — couldn't find this card on TCG Price Lookup
+- nomatch: Pikachu (Radiant Collection) — Legendary Treasures RC7/RC25 — couldn't find this card on TCG Price Lookup
+- nomatch: Pikachu (Full Art) — Generations RC29/RC32 — couldn't find this card on TCG Price Lookup
+- nomatch: Gyarados (Cosmos Holo) — Ancient Origins 21/98 — couldn't find this card on TCG Price Lookup
+
 ## ⚠️ PARTIAL — price update 2026-12-30
 
 Stopped early: too many errors in a row; stopped to be safe.
@@ -1140,40 +1189,3 @@ Stopped early: too many errors in a row; stopped to be safe.
 **Problem cards (2):**
 - printing: Shining Gyarados (1st Edition Holo) — Neo Revelation 65/64 — couldn't tell which TCGplayer printing this card is
 - printing: Shining Raichu (1st Edition Holo) — Neo Destiny 111/105 — couldn't tell which TCGplayer printing this card is
-
-## ✅ OK — price update 2026-11-26
-
-- Cards refreshed: **2374** of 2374 in 2m 11s · all matched cards are up to date
-- API requests used: **38** (prices 24, matching new cards 12, set list 2; max 60) · API says **54** left today
-- Kept free for adding cards: 10 requests
-- 🔗 Newly matched cards: **0** · still unmatched: 4
-- ✅ Prices changed: **67**
-- ➖ Checked, prices unchanged: 2303
-- ❔ No TCGplayer price on TCG Price Lookup (kept old prices): 0
-- ❔ Couldn't match (tried again in 7 days): 4
-- ⚠️ Errors: 0
-- Era files saved: **9**
-
-**Outlier prices fixed (328):** a lower condition was priced above a higher one, or NM sat far above LP (usually one odd sale), so that price was replaced with an estimate marked "est." on the site. The weekly TCGplayer sales check replaces these estimates with real sales.
-- Mewtwo (Holo) — Base Set 2 010/130: NM $164.96 → $80.51
-- Dark Typhlosion (Unlimited Holo) — Neo Destiny 010/105: NM $210.58 → $91.99
-- Light Togetic (Unlimited Holo) — Neo Destiny 015/105: LP $107.65 → $74.20
-- Togepi (1st Edition) — Neo Destiny 056/105: MP $42.12 → $34.19
-- Donphan (Reverse Holo) — Aquapolis 007/147: LP $46.63 → $34.63
-- Jigglypuff (1st Edition) — Neo Destiny 044/105: MP $25.20 → $23.92
-- Dark Slowbro (Reverse Holo) — Legendary Collection 008/110: DMG $146.55 → $140.57
-- Ampharos (Non-Holo) — Aquapolis 001/147: LP $38.41 → $28.30
-- Gyarados (Reverse Holo) — Legendary Collection 012/110: LP $299.99 → $179.45, MP $522.89 → $179.45, DMG $213.27 → $179.45
-- Sneasel (Reverse Holo) — Aquapolis 110/147: DMG $17.65 → $17.32
-- Porygon (1st Edition) — Neo Destiny 078/105: DMG $6.37 → $2.22
-- Erika's Clefairy (1st Edition) — Gym Heroes 025/132: MP $17.76 → $17.50
-- Sneasel (1st Edition) — Neo Revelation 24/64: DMG $8.05 → $3.53
-- Feraligatr (Reverse Holo · 46) — Expedition 046/165: LP $63.36 → $62.50
-- Beedrill (Reverse Holo) — Legendary Collection 020/110: DMG $85.58 → $41.55
-- …and 313 more
-
-**Problem cards (4):**
-- nomatch: Charizard (Cosmos Holo) — Legendary Treasures 19/113 — couldn't find this card on TCG Price Lookup
-- nomatch: Pikachu (Radiant Collection) — Legendary Treasures RC7/RC25 — couldn't find this card on TCG Price Lookup
-- nomatch: Pikachu (Full Art) — Generations RC29/RC32 — couldn't find this card on TCG Price Lookup
-- nomatch: Gyarados (Cosmos Holo) — Ancient Origins 21/98 — couldn't find this card on TCG Price Lookup
