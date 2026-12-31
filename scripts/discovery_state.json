@@ -62,6 +62,12 @@
 "card": "Ditto (Non-Holo) EX FireRed & LeafGreen 4/112",
 "until": "2027-01-27"
 },
+"019c9761-98b3-74c6-b51b-48b235e475b3": {
+"auto": true,
+"card": "Dragonair - 41/113 (Delta Species) (Reverse Holo) EX Delta Species 041/113",
+"sleeper": true,
+"until": "2027-01-30"
+},
 "019c9761-98bf-75e7-9875-dc4959ffe82f": {
 "auto": true,
 "card": "Dragonite (43) (Reverse Holo) Expedition 043/165",
@@ -105,6 +111,11 @@
 "auto": true,
 "card": "Genesect (Team Plasma) - BW86 (Holo) Black and White Promos BW86",
 "until": "2027-01-27"
+},
+"019c9765-dafc-7efd-b87b-67182e7c41ba": {
+"auto": true,
+"card": "Giovanni's Gyarados (1st Edition Holo) Gym Challenge 005/132",
+"until": "2027-01-30"
 },
 "019c9768-6e07-7500-bd2f-2816ff8a6a67": {
 "card": "Growlithe (11) (Reverse Holo) Next Destinies 11/99",
@@ -1570,7 +1581,7 @@
 "found": 0,
 "name": "Diamond and Pearl Promos",
 "records": 66,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--double-crisis": {
@@ -1611,63 +1622,63 @@
 "found": 0,
 "name": "EX Battle Stadium",
 "records": 48,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-crystal-guardians": {
-"found": 0,
+"found": 1,
 "name": "EX Crystal Guardians",
 "records": 191,
-"scanned": "2026-12-24",
-"sleepers": 0
+"scanned": "2026-12-31",
+"sleepers": 1
 },
 "pokemon--ex-delta-species": {
-"found": 0,
+"found": 1,
 "name": "EX Delta Species",
 "records": 225,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 1
 },
 "pokemon--ex-deoxys": {
 "found": 0,
 "name": "EX Deoxys",
 "records": 230,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-dragon": {
 "found": 0,
 "name": "EX Dragon",
 "records": 191,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-dragon-frontiers": {
 "found": 0,
 "name": "EX Dragon Frontiers",
 "records": 193,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-emerald": {
-"found": 1,
+"found": 0,
 "name": "EX Emerald",
 "records": 226,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-firered-and-leafgreen": {
-"found": 1,
+"found": 0,
 "name": "EX FireRed & LeafGreen",
 "records": 252,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 1
 },
 "pokemon--ex-hidden-legends": {
 "found": 0,
 "name": "EX Hidden Legends",
 "records": 199,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--ex-holon-phantoms": {
@@ -1771,8 +1782,8 @@
 "pokemon--heartgold-soulsilver": {
 "found": 0,
 "name": "HeartGold SoulSilver",
-"records": 237,
-"scanned": "2026-12-24",
+"records": 239,
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--hgss-promos": {
@@ -1806,7 +1817,7 @@
 "found": 0,
 "name": "Legendary Treasures",
 "records": 220,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--legends-awakened": {
@@ -1862,7 +1873,7 @@
 "found": 0,
 "name": "Next Destinies",
 "records": 207,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--nintendo-promos": {
@@ -1876,21 +1887,21 @@
 "found": 0,
 "name": "Noble Victories",
 "records": 215,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--plasma-blast": {
 "found": 0,
 "name": "Plasma Blast",
 "records": 201,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--plasma-freeze": {
 "found": 0,
 "name": "Plasma Freeze",
 "records": 228,
-"scanned": "2026-12-24",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--plasma-storm": {
@@ -2140,7 +2151,7 @@
 "found": 0,
 "name": "XY Promos",
 "records": 273,
-"scanned": "2026-12-23",
+"scanned": "2026-12-31",
 "sleepers": 0
 },
 "pokemon--xy-roaring-skies": {
@@ -7535,6 +7546,16 @@
 "pokemon:dragonite",
 "set:Legends Awakened",
 "kind:reverse holo",
+"price:$100+"
+],
+"v": -0.5
+},
+{
+"d": "2026-12-31",
+"f": [
+"pokemon:giovanni's gyarados",
+"set:Gym Challenge",
+"kind:holo",
 "price:$100+"
 ],
 "v": -0.5
